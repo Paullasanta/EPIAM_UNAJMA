@@ -1,0 +1,103 @@
+/* ==========================================================================
+   ESTILOS INSTITUCIONALES UNAJMA - EPIAM
+   Universidad Nacional José María Arguedas • Facultad de Ingeniería
+   Escuela Profesional de Ingeniería Ambiental
+   ========================================================================== */
+
+:root {
+    --unajma-primary: #00459a;       /* Azul Arguedino Oficial */
+    --unajma-primary-dark: #002855;  /* Azul Marino Institucional */
+    --unajma-primary-darker: #001833;/* Azul Noche Profundo */
+    --unajma-primary-hover: #003d7a;
+    --unajma-primary-light: #046bd2;
+    --unajma-accent: #f58634;        /* Naranja Institucional UNAJMA */
+    --unajma-accent-hover: #ef7d00;
+    --unajma-bg-soft: #F0F5FA;       /* Fondo Gris Azulado Oficial */
+    --unajma-text-dark: #1e293b;
+    --epiam-green: #15803d;          /* Verde Especialidad Ambiental */
+    --epiam-green-light: #22c55e;
+}
+
+/* Tipografía y Base */
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: var(--unajma-text-dark);
+    background-color: var(--unajma-bg-soft);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Outfit', sans-serif;
+}
+
+/* Efecto Vidrio / Glassmorphism para Barra de Navegación */
+.glass-nav {
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+/* Fondo Hero Institucional */
+.hero-unajma {
+    background: linear-gradient(135deg, rgba(0, 40, 85, 0.94) 0%, rgba(0, 69, 154, 0.88) 55%, rgba(15, 81, 39, 0.82) 100%),
+        url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=2000&q=85') center/cover no-repeat fixed;
+}
+
+/* Tarjetas y Efectos Hover */
+.card-premium {
+    transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card-premium:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 16px 30px -8px rgba(0, 69, 154, 0.18);
+}
+
+.badge-glow {
+    box-shadow: 0 0 16px rgba(245, 134, 52, 0.45);
+}
+
+/* Títulos con el estilo de firma de unajma.edu.pe */
+.unajma-title-mark {
+    background-color: transparent !important;
+    color: var(--unajma-accent) !important;
+}
+
+/* Scrollbar Institucional */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #F0F5FA;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--unajma-primary);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--unajma-primary-dark);
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-in {
+    animation: fadeIn 0.35s ease-out forwards;
+}
+
+/* Dropdown Menu Desktop */
+.nav-item-dropdown:hover .nav-dropdown-menu {
+    display: block;
+}

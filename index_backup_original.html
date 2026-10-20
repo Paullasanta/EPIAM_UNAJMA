@@ -1,0 +1,1967 @@
+<!DOCTYPE html>
+<html lang="es-PE" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portal oficial de la Escuela Profesional de Ingeniería Ambiental (EPIAM) - Universidad Nacional José María Arguedas (UNAJMA). Primera escuela profesional acreditada en Apurímac. Formación científica y tecnológica de excelencia en Campus Ayabacas, Andahuaylas.">
+    <meta name="keywords"
+        content="EPIAM, UNAJMA, Ingeniería Ambiental, Andahuaylas, Apurímac, Universidad Nacional José María Arguedas, Malla Curricular, Acreditación, Laboratorios Ambientales, Recursos Hídricos, Evaluación de Impacto Ambiental">
+    <meta name="author" content="EPIAM - UNAJMA">
+    <meta property="og:title" content="EPIAM | Escuela Profesional de Ingeniería Ambiental - UNAJMA">
+    <meta property="og:description"
+        content="Primera Escuela Profesional de Ingeniería Ambiental acreditada en Apurímac. Innovación, ciencia y sustentabilidad desde el corazón de los Andes.">
+    <meta property="og:type" content="website">
+    <title>EPIAM | Ingeniería Ambiental - UNAJMA | Primera Carrera Acreditada</title>
+
+    <!-- Tailwind CSS CDN con configuración personalizada -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Outfit & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome 6 Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'epiam': {
+                            'primary': '#15803d',     // Verde Bosque Andino
+                            'primary-dark': '#0f5127',// Verde Oscuro Institucional
+                            'primary-light': '#22c55e',// Verde Esmeralda
+                            'secondary': '#0ea5e9',  // Azul Agua / Glaciares
+                            'accent': '#f59e0b',     // Dorado UNAJMA
+                            'dark': '#0b1320',       // Azul Noche Fondo
+                            'surface': '#111b2b',    // Fondo tarjetas oscuras
+                            'light-bg': '#f8fafc',   // Fondo claro suave
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Outfit', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Estilos y Micro-animaciones Personalizadas */
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(11, 19, 32, 0.88) 0%, rgba(15, 81, 39, 0.82) 60%, rgba(21, 128, 61, 0.75) 100%),
+                url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=2000&q=85') center/cover no-repeat fixed;
+        }
+
+        .text-gradient-gold {
+            background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 50%, #f97316 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .text-gradient-green {
+            background: linear-gradient(135deg, #4ade80 0%, #22c55e 50%, #15803d 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .card-premium {
+            transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .card-premium:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 30px -10px rgba(21, 128, 61, 0.2);
+        }
+
+        .badge-glow {
+            box-shadow: 0 0 15px rgba(74, 222, 128, 0.45);
+        }
+
+        /* Scrollbar estética */
+        ::-webkit-scrollbar {
+            width: 9px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #15803d;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #0f5127;
+        }
+
+        /* Animación suave de aparición */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-fade-in {
+            animation: fadeIn 0.4s ease-out forwards;
+        }
+    </style>
+</head>
+
+<body class="font-sans text-slate-800 bg-slate-50 antialiased selection:bg-green-600 selection:text-white">
+
+    <!-- 1. TOP BAR INSTITUCIONAL (Accesos Universitarios UNAJMA) -->
+    <header class="bg-slate-900 text-slate-200 text-xs py-2 border-b border-slate-800 tracking-wide">
+        <div
+            class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-2">
+            <div class="flex items-center space-x-4">
+                <span class="inline-flex items-center text-amber-400 font-semibold">
+                    <i class="fa-solid fa-award mr-1.5 text-xs"></i> 1.ª Carrera Acreditada en Apurímac
+                </span>
+                <span class="hidden lg:inline text-slate-500">|</span>
+                <span class="hidden lg:flex items-center text-slate-300">
+                    <i class="fa-solid fa-location-dot mr-1.5 text-green-400"></i> Campus Ayabacas, Andahuaylas
+                </span>
+                <span class="hidden sm:inline text-slate-500">|</span>
+                <a href="mailto:epiam@unajma.edu.pe" class="hover:text-green-400 transition-colors flex items-center">
+                    <i class="fa-solid fa-envelope mr-1 text-slate-400"></i> epiam@unajma.edu.pe
+                </a>
+            </div>
+            <!-- Enlaces directos a Portales UNAJMA -->
+            <div class="flex items-center space-x-3 text-xs">
+                <a href="https://siga.unajma.edu.pe/" target="_blank" rel="noopener"
+                    class="bg-slate-800 hover:bg-green-700 text-slate-200 hover:text-white px-2.5 py-1 rounded transition-colors flex items-center gap-1 font-medium">
+                    <i class="fa-solid fa-graduation-cap text-green-400"></i> SIGA Web
+                </a>
+                <a href="https://unajma.edu.pe/" target="_blank" rel="noopener"
+                    class="hover:text-amber-400 transition-colors">Portal UNAJMA</a>
+                <span class="text-slate-600">•</span>
+                <a href="https://repositorio.unajma.edu.pe/" target="_blank" rel="noopener"
+                    class="hover:text-green-400 transition-colors">Repositorio</a>
+                <span class="text-slate-600">•</span>
+                <a href="https://admision.unajma.edu.pe/" target="_blank" rel="noopener"
+                    class="text-amber-400 font-bold hover:underline">Admisión</a>
+                <div class="flex items-center space-x-2 pl-2 border-l border-slate-700">
+                    <a href="https://www.facebook.com/epiam.unajma" target="_blank" rel="noopener"
+                        aria-label="Facebook EPIAM" class="text-slate-400 hover:text-blue-400 transition-colors"><i
+                            class="fa-brands fa-facebook"></i></a>
+                    <a href="https://www.youtube.com/@UNAJMAoficial" target="_blank" rel="noopener"
+                        aria-label="YouTube UNAJMA" class="text-slate-400 hover:text-red-500 transition-colors"><i
+                            class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. NAVBAR PRINCIPAL MODERNO & STICKY -->
+    <nav id="main-nav"
+        class="sticky top-0 z-50 glass-nav border-b border-slate-200/80 transition-all duration-300 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Marca / Logotipo EPIAM UNAJMA -->
+                <a href="#inicio" class="flex items-center gap-3.5 group">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-gradient-to-tr from-epiam-primary-dark via-epiam-primary to-green-500 flex items-center justify-center text-white shadow-md shadow-green-900/20 group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-seedling text-2xl text-amber-300"></i>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <span
+                                class="font-heading font-black text-2xl tracking-tight text-slate-900 group-hover:text-epiam-primary transition-colors">EPIAM</span>
+                            <span
+                                class="bg-green-100 text-green-800 text-[10px] font-extrabold uppercase px-2 py-0.5 rounded-full border border-green-300">Acreditada</span>
+                        </div>
+                        <p class="text-[11px] uppercase font-bold tracking-wider text-slate-500">Ingeniería Ambiental |
+                            UNAJMA</p>
+                    </div>
+                </a>
+
+                <!-- Enlaces Desktop -->
+                <div class="hidden lg:flex items-center space-x-1 font-medium text-sm text-slate-700">
+                    <a href="#inicio"
+                        class="px-3 py-2 rounded-lg hover:text-epiam-primary hover:bg-green-50 transition-colors">Inicio</a>
+                    <a href="#nosotros"
+                        class="px-3 py-2 rounded-lg hover:text-epiam-primary hover:bg-green-50 transition-colors">Nosotros</a>
+                    <a href="#malla"
+                        class="px-3 py-2 rounded-lg hover:text-epiam-primary hover:bg-green-50 transition-colors">Plan
+                        de Estudios</a>
+                    <a href="#laboratorios"
+                        class="px-3 py-2 rounded-lg hover:text-epiam-primary hover:bg-green-50 transition-colors">Laboratorios</a>
+                    <a href="#investigacion"
+                        class="px-3 py-2 rounded-lg hover:text-epiam-primary hover:bg-green-50 transition-colors">Investigación</a>
+                    <a href="#docentes"
+                        class="px-3 py-2 rounded-lg hover:text-epiam-primary hover:bg-green-50 transition-colors">Docentes</a>
+                    <a href="#noticias"
+                        class="px-3 py-2 rounded-lg hover:text-epiam-primary hover:bg-green-50 transition-colors">Noticias</a>
+                    <a href="#contacto"
+                        class="px-3 py-2 rounded-lg hover:text-epiam-primary hover:bg-green-50 transition-colors">Contacto</a>
+
+                    <div class="pl-3">
+                        <a href="https://admision.unajma.edu.pe/" target="_blank" rel="noopener"
+                            class="inline-flex items-center gap-2 bg-gradient-to-r from-epiam-primary to-green-600 text-white px-5 py-2.5 rounded-full font-bold text-sm shadow-md hover:shadow-lg hover:from-epiam-primary-dark hover:to-green-700 transition-all transform hover:-translate-y-0.5">
+                            <i class="fa-solid fa-paper-plane text-xs text-amber-300"></i> Postular
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Botón Menú Mobile -->
+                <button id="mobile-menu-btn" aria-label="Abrir menú de navegación"
+                    class="lg:hidden p-2.5 rounded-xl text-slate-700 hover:text-epiam-primary hover:bg-slate-100 transition-colors focus:outline-none">
+                    <i class="fa-solid fa-bars text-xl" id="menu-icon"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menú Móvil Desplegable -->
+        <div id="mobile-menu"
+            class="hidden lg:hidden bg-white border-b border-slate-200 px-4 pt-3 pb-6 space-y-2 shadow-xl animate-fade-in">
+            <a href="#inicio"
+                class="mobile-link block px-3 py-2.5 rounded-lg text-slate-700 font-medium hover:bg-green-50 hover:text-epiam-primary">Inicio</a>
+            <a href="#nosotros"
+                class="mobile-link block px-3 py-2.5 rounded-lg text-slate-700 font-medium hover:bg-green-50 hover:text-epiam-primary">Nosotros</a>
+            <a href="#malla"
+                class="mobile-link block px-3 py-2.5 rounded-lg text-slate-700 font-medium hover:bg-green-50 hover:text-epiam-primary">Plan
+                de Estudios (10 Ciclos)</a>
+            <a href="#laboratorios"
+                class="mobile-link block px-3 py-2.5 rounded-lg text-slate-700 font-medium hover:bg-green-50 hover:text-epiam-primary">Laboratorios
+                y Campo</a>
+            <a href="#investigacion"
+                class="mobile-link block px-3 py-2.5 rounded-lg text-slate-700 font-medium hover:bg-green-50 hover:text-epiam-primary">Líneas
+                de Investigación</a>
+            <a href="#docentes"
+                class="mobile-link block px-3 py-2.5 rounded-lg text-slate-700 font-medium hover:bg-green-50 hover:text-epiam-primary">Plana
+                Docente</a>
+            <a href="#noticias"
+                class="mobile-link block px-3 py-2.5 rounded-lg text-slate-700 font-medium hover:bg-green-50 hover:text-epiam-primary">Noticias
+                y Eventos</a>
+            <a href="#contacto"
+                class="mobile-link block px-3 py-2.5 rounded-lg text-slate-700 font-medium hover:bg-green-50 hover:text-epiam-primary">Contacto</a>
+            <div class="pt-3">
+                <a href="https://admision.unajma.edu.pe/" target="_blank" rel="noopener"
+                    class="block text-center bg-epiam-primary text-white py-3 rounded-xl font-bold shadow-md">
+                    <i class="fa-solid fa-graduation-cap mr-2 text-amber-300"></i> Proceso de Admisión UNAJMA
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 3. BANNER TICKER / AVISOS URGENTES -->
+    <div class="bg-gradient-to-r from-amber-500 via-amber-600 to-orange-600 text-white py-2 px-4 shadow-inner">
+        <div class="max-w-7xl mx-auto flex items-center justify-between text-xs font-semibold">
+            <div class="flex items-center space-x-3 overflow-hidden">
+                <span
+                    class="bg-black/25 uppercase px-2.5 py-0.5 rounded text-[10px] tracking-wider font-extrabold flex items-center gap-1.5 shrink-0">
+                    <i class="fa-solid fa-bullhorn"></i> Comunicado
+                </span>
+                <p class="truncate">
+                    Matrícula y Convocatorias Académicas Semestre 2024-II / 2025-I disponibles en SIGA Web. ¡Revisa el
+                    calendario oficial de actividades en Campus Ayabacas!
+                </p>
+            </div>
+            <a href="#noticias" class="shrink-0 underline hover:text-amber-100 ml-4 hidden sm:inline">Ver detalles
+                &rarr;</a>
+        </div>
+    </div>
+
+    <!-- 4. HERO SECTION DE ALTO IMPACTO -->
+    <section id="inicio"
+        class="hero-gradient relative min-h-[90vh] flex items-center justify-center text-white py-20 px-4 sm:px-6 lg:px-8 overflow-hidden">
+        <!-- Elementos de fondo decorativos -->
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-slate-900/50 to-slate-950"></div>
+        <div class="absolute -top-40 -left-40 w-96 h-96 bg-green-500/20 rounded-full blur-3xl pointer-events-none">
+        </div>
+        <div class="absolute -bottom-40 -right-40 w-96 h-96 bg-amber-500/15 rounded-full blur-3xl pointer-events-none">
+        </div>
+
+        <div class="relative z-10 max-w-5xl mx-auto text-center">
+            <!-- Insignia Acreditación -->
+            <div
+                class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-xs sm:text-sm font-semibold mb-8 badge-glow animate-fade-in">
+                <span class="w-2 h-2 rounded-full bg-green-400 animate-ping"></span>
+                <i class="fa-solid fa-certificate text-amber-300"></i>
+                <span>Universidad Nacional José María Arguedas &bull; <strong class="text-green-300">Primera Escuela
+                        Acreditada de Apurímac</strong></span>
+            </div>
+
+            <!-- Título Principal con Jerarquía SEO -->
+            <h1 class="font-heading text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-tight leading-[1.15] mb-6">
+                Liderazgo Científico y <br class="hidden sm:inline">
+                <span class="text-gradient-green">Sustentabilidad Ambiental</span> <br class="hidden sm:inline">
+                desde los Andes Pe
+            </h1>
+
+            <!-- Subtítulo Enriquecido -->
+            <p class="text-lg sm:text-xl md:text-2xl text-slate-200 font-light max-w-3xl mx-auto mb-10 leading-relaxed">
+                Formamos ingenieros ambientales de alta competencia científica, tecnológica y ética. Especialistas en
+                gestión de recursos hídricos, remediación ambiental, monitoreo de cuencas y tecnologías sostenibles.
+            </p>
+
+            <!-- Llamados a la Acción (CTAs) -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#malla"
+                    class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-gradient-to-r from-green-600 to-epiam-primary hover:from-green-500 hover:to-green-700 text-white px-8 py-4 rounded-full font-bold text-base shadow-xl shadow-green-900/40 hover:shadow-green-500/50 transition-all transform hover:-translate-y-1">
+                    <i class="fa-solid fa-book-open"></i> Explorar Malla (10 Ciclos)
+                </a>
+                <a href="#laboratorios"
+                    class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-white/15 hover:bg-white text-white hover:text-slate-950 border border-white/30 px-8 py-4 rounded-full font-bold text-base backdrop-blur-md transition-all transform hover:-translate-y-1">
+                    <i class="fa-solid fa-flask-vial text-amber-300"></i> Conocer Laboratorios
+                </a>
+                <a href="https://admision.unajma.edu.pe/" target="_blank" rel="noopener"
+                    class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 text-slate-950 px-7 py-4 rounded-full font-extrabold text-base shadow-lg transition-all transform hover:-translate-y-1">
+                    <i class="fa-solid fa-user-plus"></i> Admisión UNAJMA
+                </a>
+            </div>
+
+            <!-- Mini badges informativos de la carrera -->
+            <div class="mt-14 pt-8 border-t border-white/10 grid grid-cols-2 sm:grid-cols-4 gap-4 text-left">
+                <div class="flex items-center gap-3 bg-black/20 p-3 rounded-xl backdrop-blur-sm border border-white/5">
+                    <div
+                        class="w-10 h-10 rounded-lg bg-green-500/20 flex items-center justify-center text-green-400 text-lg">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+                    <div>
+                        <div class="text-xs text-slate-400">Duración</div>
+                        <div class="text-sm font-bold text-white">10 Semestres (5 Años)</div>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3 bg-black/20 p-3 rounded-xl backdrop-blur-sm border border-white/5">
+                    <div
+                        class="w-10 h-10 rounded-lg bg-amber-500/20 flex items-center justify-center text-amber-400 text-lg">
+                        <i class="fa-solid fa-medal"></i>
+                    </div>
+                    <div>
+                        <div class="text-xs text-slate-400">Grado Académico</div>
+                        <div class="text-sm font-bold text-white">Bachiller en Ing. Ambiental</div>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3 bg-black/20 p-3 rounded-xl backdrop-blur-sm border border-white/5">
+                    <div
+                        class="w-10 h-10 rounded-lg bg-blue-500/20 flex items-center justify-center text-blue-400 text-lg">
+                        <i class="fa-solid fa-certificate"></i>
+                    </div>
+                    <div>
+                        <div class="text-xs text-slate-400">Título Profesional</div>
+                        <div class="text-sm font-bold text-white">Ingeniero(a) Ambiental</div>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3 bg-black/20 p-3 rounded-xl backdrop-blur-sm border border-white/5">
+                    <div
+                        class="w-10 h-10 rounded-lg bg-purple-500/20 flex items-center justify-center text-purple-400 text-lg">
+                        <i class="fa-solid fa-building-columns"></i>
+                    </div>
+                    <div>
+                        <div class="text-xs text-slate-400">Sede Principal</div>
+                        <div class="text-sm font-bold text-white">Campus Ayabacas</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. STATS COUNTERS / IMPACTO REGIONAL -->
+    <section class="py-10 bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                <div class="p-4 border-r last:border-0 border-slate-100">
+                    <div class="font-heading text-3xl sm:text-4xl font-extrabold text-epiam-primary mb-1">100%</div>
+                    <div class="text-xs sm:text-sm font-semibold text-slate-600">Primera Carrera Acreditada de Apurímac
+                    </div>
+                </div>
+                <div class="p-4 border-r last:border-0 border-slate-100">
+                    <div class="font-heading text-3xl sm:text-4xl font-extrabold text-slate-900 mb-1">10</div>
+                    <div class="text-xs sm:text-sm font-semibold text-slate-600">Ciclos de Especialización Integral
+                    </div>
+                </div>
+                <div class="p-4 border-r last:border-0 border-slate-100">
+                    <div class="font-heading text-3xl sm:text-4xl font-extrabold text-amber-500 mb-1">6+</div>
+                    <div class="text-xs sm:text-sm font-semibold text-slate-600">Laboratorios Especializados y Campo
+                    </div>
+                </div>
+                <div class="p-4">
+                    <div class="font-heading text-3xl sm:text-4xl font-extrabold text-blue-600 mb-1">+20</div>
+                    <div class="text-xs sm:text-sm font-semibold text-slate-600">Proyectos de Investigación Aplicada
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. SECCIÓN NOSOTROS (Misión, Visión, Perfil del Egresado) -->
+    <section id="nosotros" class="py-24 bg-slate-50 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Encabezado de Sección -->
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span
+                    class="text-epiam-primary font-bold uppercase tracking-wider text-xs bg-green-100 px-3 py-1 rounded-full border border-green-200">
+                    Identidad Institucional
+                </span>
+                <h2 class="font-heading text-3xl sm:text-5xl font-extrabold text-slate-900 mt-4 mb-4">
+                    Formando los Defensores y Gestores de Nuestro Entorno
+                </h2>
+                <p class="text-slate-600 text-lg leading-relaxed">
+                    La Escuela Profesional de Ingeniería Ambiental de la UNAJMA consolida un modelo académico de
+                    vanguardia, combinando rigor científico con pertinencia cultural andina y compromiso social.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-16">
+                <!-- Tarjeta Misión -->
+                <div
+                    class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm card-premium flex flex-col justify-between">
+                    <div>
+                        <div
+                            class="w-14 h-14 rounded-2xl bg-green-100 text-epiam-primary flex items-center justify-center text-2xl mb-6">
+                            <i class="fa-solid fa-bullseye"></i>
+                        </div>
+                        <h3 class="font-heading text-2xl font-bold text-slate-900 mb-3">Nuestra Misión</h3>
+                        <p class="text-slate-600 leading-relaxed text-sm">
+                            Formar ingenieros ambientales líderes, éticos y con sólida base científica, capaces de
+                            desarrollar e implementar soluciones tecnológicas y de gestión sostenible a los desafíos
+                            ambientales regionales y nacionales, impulsando la investigación aplicada y la
+                            responsabilidad social.
+                        </p>
+                    </div>
+                    <div
+                        class="mt-6 pt-6 border-t border-slate-100 flex items-center text-xs font-semibold text-epiam-primary">
+                        <i class="fa-solid fa-check-double mr-2"></i> Modelo Educativo UNAJMA
+                    </div>
+                </div>
+
+                <!-- Tarjeta Visión -->
+                <div
+                    class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm card-premium flex flex-col justify-between">
+                    <div>
+                        <div
+                            class="w-14 h-14 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center text-2xl mb-6">
+                            <i class="fa-solid fa-eye"></i>
+                        </div>
+                        <h3 class="font-heading text-2xl font-bold text-slate-900 mb-3">Nuestra Visión</h3>
+                        <p class="text-slate-600 leading-relaxed text-sm">
+                            Ser una escuela profesional líder y referente en la región macro-sur del Perú y a nivel
+                            internacional por su excelencia académica, acreditación continua, producción científica en
+                            ecosistemas altoandinos y generación de impacto positivo en la sostenibilidad ambiental.
+                        </p>
+                    </div>
+                    <div
+                        class="mt-6 pt-6 border-t border-slate-100 flex items-center text-xs font-semibold text-amber-600">
+                        <i class="fa-solid fa-compass mr-2"></i> Proyección 2030
+                    </div>
+                </div>
+
+                <!-- Tarjeta Valores & Principios -->
+                <div
+                    class="bg-gradient-to-br from-slate-900 to-epiam-primary-dark text-white rounded-2xl p-8 shadow-md flex flex-col justify-between">
+                    <div>
+                        <div
+                            class="w-14 h-14 rounded-2xl bg-white/10 text-green-300 flex items-center justify-center text-2xl mb-6 backdrop-blur-sm">
+                            <i class="fa-solid fa-mountain-sun"></i>
+                        </div>
+                        <h3 class="font-heading text-2xl font-bold text-white mb-3">Compromiso Arguediano</h3>
+                        <p class="text-slate-300 leading-relaxed text-sm">
+                            Inspirados en el pensamiento de José María Arguedas, promovemos el diálogo intercultural, el
+                            respeto irrestricto por la Pachamama (Madre Tierra) y la integración de saberes ancestrales
+                            con la biotecnología e ingeniería más avanzada.
+                        </p>
+                    </div>
+                    <div
+                        class="mt-6 pt-6 border-t border-white/10 flex items-center text-xs font-semibold text-green-400">
+                        <i class="fa-solid fa-leaf mr-2"></i> Identidad e Interculturalidad
+                    </div>
+                </div>
+            </div>
+
+            <!-- Perfil del Egresado y Competencias Clave -->
+            <div class="bg-white rounded-3xl p-8 sm:p-12 border border-slate-200/80 shadow-md">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <span
+                            class="text-xs uppercase font-extrabold tracking-wider text-epiam-primary bg-green-50 px-3 py-1 rounded-md">Perfil
+                            Profesional</span>
+                        <h3 class="font-heading text-3xl font-extrabold text-slate-900 mt-3 mb-6">
+                            ¿En qué se desempeña un Ingeniero Ambiental de la UNAJMA?
+                        </h3>
+                        <p class="text-slate-600 mb-6 leading-relaxed">
+                            Nuestros graduados adquieren competencias integrales para diseñar, auditar, modelar y
+                            ejecutar proyectos ambientales en los sectores público, privado, minero, agroindustrial y
+                            organismos de cooperación internacional:
+                        </p>
+
+                        <div class="space-y-4">
+                            <div class="flex items-start gap-3.5">
+                                <div
+                                    class="w-7 h-7 rounded-full bg-green-100 text-green-700 flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-droplet text-xs"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-slate-800 text-sm">Gestión de Cuencas y Recursos Hídricos
+                                    </h4>
+                                    <p class="text-xs text-slate-500">Diseño de plantas de tratamiento de agua potable
+                                        (PTAP) y residuales (PTAR), modelamiento hidrológico y preservación de
+                                        bofedales.</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3.5">
+                                <div
+                                    class="w-7 h-7 rounded-full bg-amber-100 text-amber-700 flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-clipboard-check text-xs"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-slate-800 text-sm">Evaluación de Impacto Ambiental (EIA) y
+                                        Auditorías</h4>
+                                    <p class="text-xs text-slate-500">Elaboración de EIAs detallados, fiscalización
+                                        ambiental, certificación ISO 14001 y cumplimiento normativo ante el OEFA y
+                                        MINAM.</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3.5">
+                                <div
+                                    class="w-7 h-7 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-recycle text-xs"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-slate-800 text-sm">Economía Circular y Gestión de Residuos
+                                    </h4>
+                                    <p class="text-xs text-slate-500">Planes de gestión integral de residuos sólidos
+                                        municipales, industriales y peligrosos; valorización energética y compostaje.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3.5">
+                                <div
+                                    class="w-7 h-7 rounded-full bg-purple-100 text-purple-700 flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-microscope text-xs"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-slate-800 text-sm">Biorremediación y Tecnologías Limpias
+                                    </h4>
+                                    <p class="text-xs text-slate-500">Recuperación de suelos degradados por minería y
+                                        agricultura mediante biofertilizantes, fitorremediación y energías renovables.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="relative">
+                        <div class="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
+                            <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=1200&q=80"
+                                alt="Investigación de campo en ingeniería ambiental"
+                                class="w-full h-80 sm:h-96 object-cover transform hover:scale-105 transition-transform duration-700">
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent flex items-end p-6">
+                                <div class="text-white">
+                                    <span
+                                        class="bg-epiam-primary text-xs font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">Campus
+                                        Ayabacas</span>
+                                    <p class="font-bold text-lg mt-1">Prácticas de Monitoreo Ambiental de Alta Precisión
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Tarjeta flotante con datos de titulación -->
+                        <div
+                            class="absolute -bottom-6 -left-6 bg-white p-4 rounded-xl shadow-xl border border-slate-200 hidden sm:flex items-center gap-3">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center text-xl font-bold">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                            </div>
+                            <div>
+                                <div class="text-xs font-bold text-slate-900">Colegiatura CIP</div>
+                                <div class="text-[11px] text-slate-500">Colegio de Ingenieros del Perú</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. MALLA CURRICULAR INTERACTIVA (10 SEMESTRES REALES) -->
+    <section id="malla" class="py-24 bg-white border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span
+                    class="text-epiam-primary font-bold uppercase tracking-wider text-xs bg-green-50 px-3 py-1 rounded-full border border-green-200">
+                    Formación Académica
+                </span>
+                <h2 class="font-heading text-3xl sm:text-5xl font-extrabold text-slate-900 mt-4 mb-4">
+                    Plan Curricular Oficial (10 Ciclos)
+                </h2>
+                <p class="text-slate-600 text-lg">
+                    Diseñado bajo estándares de licenciamiento SUNEDU y acreditación internacional. Selecciona cada
+                    ciclo para ver las asignaturas formativas y de especialidad:
+                </p>
+            </div>
+
+            <!-- Selector Interactivo de Ciclos -->
+            <div class="flex flex-wrap items-center justify-center gap-2 mb-10 pb-2 overflow-x-auto">
+                <button onclick="changeCycle(1)" id="tab-cycle-1"
+                    class="cycle-tab px-4 py-2.5 rounded-xl font-bold text-sm transition-all bg-epiam-primary text-white shadow-md">Ciclo
+                    I</button>
+                <button onclick="changeCycle(2)" id="tab-cycle-2"
+                    class="cycle-tab px-4 py-2.5 rounded-xl font-bold text-sm transition-all bg-slate-100 text-slate-700 hover:bg-green-100">Ciclo
+                    II</button>
+                <button onclick="changeCycle(3)" id="tab-cycle-3"
+                    class="cycle-tab px-4 py-2.5 rounded-xl font-bold text-sm transition-all bg-slate-100 text-slate-700 hover:bg-green-100">Ciclo
+                    III</button>
+                <button onclick="changeCycle(4)" id="tab-cycle-4"
+                    class="cycle-tab px-4 py-2.5 rounded-xl font-bold text-sm transition-all bg-slate-100 text-slate-700 hover:bg-green-100">Ciclo
+                    IV</button>
+                <button onclick="changeCycle(5)" id="tab-cycle-5"
+                    class="cycle-tab px-4 py-2.5 rounded-xl font-bold text-sm transition-all bg-slate-100 text-slate-700 hover:bg-green-100">Ciclo
+                    V</button>
+                <button onclick="changeCycle(6)" id="tab-cycle-6"
+                    class="cycle-tab px-4 py-2.5 rounded-xl font-bold text-sm transition-all bg-slate-100 text-slate-700 hover:bg-green-100">Ciclo
+                    VI</button>
+                <button onclick="changeCycle(7)" id="tab-cycle-7"
+                    class="cycle-tab px-4 py-2.5 rounded-xl font-bold text-sm transition-all bg-slate-100 text-slate-700 hover:bg-green-100">Ciclo
+                    VII</button>
+                <button onclick="changeCycle(8)" id="tab-cycle-8"
+                    class="cycle-tab px-4 py-2.5 rounded-xl font-bold text-sm transition-all bg-slate-100 text-slate-700 hover:bg-green-100">Ciclo
+                    VIII</button>
+                <button onclick="changeCycle(9)" id="tab-cycle-9"
+                    class="cycle-tab px-4 py-2.5 rounded-xl font-bold text-sm transition-all bg-slate-100 text-slate-700 hover:bg-green-100">Ciclo
+                    IX</button>
+                <button onclick="changeCycle(10)" id="tab-cycle-10"
+                    class="cycle-tab px-4 py-2.5 rounded-xl font-bold text-sm transition-all bg-slate-100 text-slate-700 hover:bg-green-100">Ciclo
+                    X</button>
+            </div>
+
+            <!-- Contenedor Dinámico de Cursos del Ciclo Seleccionado -->
+            <div id="cycle-content" class="bg-slate-50 border border-slate-200 rounded-3xl p-6 sm:p-10 shadow-sm">
+                <!-- Se llena con JavaScript -->
+            </div>
+
+            <!-- Barra de Descarga de Plan de Estudios y Enlaces -->
+            <div
+                class="mt-12 flex flex-col sm:flex-row items-center justify-between gap-6 bg-gradient-to-r from-slate-900 to-epiam-primary-dark text-white p-8 rounded-2xl shadow-xl">
+                <div>
+                    <h3 class="font-heading text-xl font-bold flex items-center gap-2">
+                        <i class="fa-solid fa-file-pdf text-amber-400"></i> Plan Curricular Completo en Formato Oficial
+                    </h3>
+                    <p class="text-slate-300 text-sm mt-1">
+                        Descarga la malla completa con sumillas, prerrequisitos, créditos y horas teóricas/prácticas.
+                    </p>
+                </div>
+                <div class="flex items-center gap-3 shrink-0">
+                    <button onclick="alert('Iniciando descarga del Plan de Estudios Oficial EPIAM - UNAJMA (PDF)...')"
+                        class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold px-6 py-3 rounded-full text-sm transition-all flex items-center gap-2 shadow-md">
+                        <i class="fa-solid fa-download"></i> Descargar Plan (PDF)
+                    </button>
+                    <a href="https://siga.unajma.edu.pe/" target="_blank" rel="noopener"
+                        class="border border-white/30 hover:bg-white/10 px-5 py-3 rounded-full text-sm font-semibold transition-all">
+                        Consultar en SIGA
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. LABORATORIOS ESPECIALIZADOS E INFRAESTRUCTURA -->
+    <section id="laboratorios" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span
+                    class="text-epiam-primary font-bold uppercase tracking-wider text-xs bg-green-100 px-3 py-1 rounded-full border border-green-200">
+                    Campus Ayabacas
+                </span>
+                <h2 class="font-heading text-3xl sm:text-5xl font-extrabold text-slate-900 mt-4 mb-4">
+                    Laboratorios y Centros de Experimentación
+                </h2>
+                <p class="text-slate-600 text-lg">
+                    Infraestructura analítica de primer nivel para análisis físico-químico, microbiológico,
+                    georreferenciación y monitoreo ambiental in situ.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Lab 1: Calidad de Aguas -->
+                <div
+                    class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm card-premium flex flex-col justify-between">
+                    <div>
+                        <div class="h-48 overflow-hidden relative">
+                            <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=800&q=80"
+                                alt="Laboratorio de Calidad de Aguas"
+                                class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                            <span
+                                class="absolute top-3 left-3 bg-blue-600 text-white text-[11px] font-bold px-2.5 py-1 rounded-full shadow">Recursos
+                                Hídricos</span>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-heading text-xl font-bold text-slate-900 mb-2">Laboratorio de Calidad de
+                                Aguas y Efluentes</h3>
+                            <p class="text-slate-600 text-sm mb-4 leading-relaxed">
+                                Equipado con espectrofotómetros UV-Vis, turbidímetros, equipos multiparámetros y
+                                reactores de floculación (Jar Test) para determinación de DBO5, DQO, coliformes y
+                                metales pesados.
+                            </p>
+                            <ul class="text-xs space-y-1.5 text-slate-500">
+                                <li><i class="fa-solid fa-check text-green-500 mr-1.5"></i> Monitoreo de lagunas
+                                    altoandinas</li>
+                                <li><i class="fa-solid fa-check text-green-500 mr-1.5"></i> Tratamiento de efluentes
+                                    domésticos e industriales</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0">
+                        <button
+                            onclick="openLabModal('Laboratorio de Calidad de Aguas y Efluentes', 'Cuenta con equipos certificados para caracterización integral de agua superficial, subterránea y residual conforme a los Estándares de Calidad Ambiental (ECA-Agua) y Límites Máximos Permisibles (LMP). Equipamiento: Espectrofotómetro UV-Vis, Reactor Jar Test, Turbidímetro Hach, Medidor Multiparámetro de Oxígeno Disuelto y pH.', 'Campus Ayabacas - Módulo B')"
+                            class="text-epiam-primary font-bold text-xs hover:underline flex items-center gap-1.5">
+                            Ver equipamiento completo <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Lab 2: Suelos y Remediación -->
+                <div
+                    class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm card-premium flex flex-col justify-between">
+                    <div>
+                        <div class="h-48 overflow-hidden relative">
+                            <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=80"
+                                alt="Laboratorio de Suelos y Edafología"
+                                class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                            <span
+                                class="absolute top-3 left-3 bg-amber-600 text-white text-[11px] font-bold px-2.5 py-1 rounded-full shadow">Edafología</span>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-heading text-xl font-bold text-slate-900 mb-2">Laboratorio de Suelos y
+                                Remediación Ambiental</h3>
+                            <p class="text-slate-600 text-sm mb-4 leading-relaxed">
+                                Análisis físico-mecánico y químico de suelos, textura, conductividad eléctrica, materia
+                                orgánica, fósforo asimilable y ensayos de biorremediación y fitorremediación.
+                            </p>
+                            <ul class="text-xs space-y-1.5 text-slate-500">
+                                <li><i class="fa-solid fa-check text-green-500 mr-1.5"></i> Recuperación de pasivos
+                                    ambientales</li>
+                                <li><i class="fa-solid fa-check text-green-500 mr-1.5"></i> Ensayos de retención de
+                                    humedad y fertilidad</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0">
+                        <button
+                            onclick="openLabModal('Laboratorio de Suelos y Remediación Ambiental', 'Destinado al estudio edafológico y remediación de suelos agrícolas y degradados por minería. Equipado con Tamices normalizados ASTM, Horno de secado analítico, Balanzas de precisión a 4 decimales, Kits de digestión ácida y centrífugas.', 'Campus Ayabacas - Pabellón de Ciencias')"
+                            class="text-epiam-primary font-bold text-xs hover:underline flex items-center gap-1.5">
+                            Ver equipamiento completo <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Lab 3: SIG y Teledetección -->
+                <div
+                    class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm card-premium flex flex-col justify-between">
+                    <div>
+                        <div class="h-48 overflow-hidden relative">
+                            <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=800&q=80"
+                                alt="Laboratorio SIG y Teledetección"
+                                class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                            <span
+                                class="absolute top-3 left-3 bg-purple-600 text-white text-[11px] font-bold px-2.5 py-1 rounded-full shadow">Geomática</span>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-heading text-xl font-bold text-slate-900 mb-2">Laboratorio de SIG, Drones y
+                                Teledetección</h3>
+                            <p class="text-slate-600 text-sm mb-4 leading-relaxed">
+                                Sala de cómputo de alto rendimiento con estaciones de trabajo especializadas en ArcGIS
+                                Pro, QGIS, procesamiento de imágenes satelitales Sentinel/Landsat y fotogrametría con
+                                drones.
+                            </p>
+                            <ul class="text-xs space-y-1.5 text-slate-500">
+                                <li><i class="fa-solid fa-check text-green-500 mr-1.5"></i> Cartografía de microcuencas
+                                    y deforestación</li>
+                                <li><i class="fa-solid fa-check text-green-500 mr-1.5"></i> Modelamiento de zonas de
+                                    riesgo de desastres</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0">
+                        <button
+                            onclick="openLabModal('Laboratorio de SIG, Drones y Teledetección', 'Equipado con 35 Workstations de alto procesamiento gráfico, Drones DJI Phantom y Mavic con sensores multiespectrales, GPS diferencial submétrico y software especializado para teledetección ambiental.', 'Campus Ayabacas - Centro de Cómputo Especializado')"
+                            class="text-epiam-primary font-bold text-xs hover:underline flex items-center gap-1.5">
+                            Ver equipamiento completo <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Lab 4: Biotecnología y Microbiología -->
+                <div
+                    class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm card-premium flex flex-col justify-between">
+                    <div>
+                        <div class="h-48 overflow-hidden relative">
+                            <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80"
+                                alt="Biotecnología y Microbiología"
+                                class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                            <span
+                                class="absolute top-3 left-3 bg-green-700 text-white text-[11px] font-bold px-2.5 py-1 rounded-full shadow">Biotecnología</span>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-heading text-xl font-bold text-slate-900 mb-2">Laboratorio de Microbiología
+                                y Biotecnología</h3>
+                            <p class="text-slate-600 text-sm mb-4 leading-relaxed">
+                                Aislamiento y cultivo de cepas bacterianas degradadoras de hidrocarburos, hongos
+                                micorrícicos y microalgas para fijación de carbono y biosorción de metales.
+                            </p>
+                            <ul class="text-xs space-y-1.5 text-slate-500">
+                                <li><i class="fa-solid fa-check text-green-500 mr-1.5"></i> Cabinas de flujo laminar y
+                                    autoclaves</li>
+                                <li><i class="fa-solid fa-check text-green-500 mr-1.5"></i> Microscopía óptica de campo
+                                    claro y epifluorescencia</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0">
+                        <button
+                            onclick="openLabModal('Laboratorio de Microbiología y Biotecnología', 'Desarrollo de bioinsumos y aislamiento de microorganismos nativos de la región Apurímac con capacidad biodegradadora. Incluye incubadoras de precisión, microscopios binoculares con cámara digital y centrífugas refrigeradas.', 'Campus Ayabacas - Módulo de Biología')"
+                            class="text-epiam-primary font-bold text-xs hover:underline flex items-center gap-1.5">
+                            Ver equipamiento completo <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Lab 5: Estación Meteorológica -->
+                <div
+                    class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm card-premium flex flex-col justify-between">
+                    <div>
+                        <div class="h-48 overflow-hidden relative">
+                            <img src="https://images.unsplash.com/photo-1590055531615-f16d36ffe8ec?auto=format&fit=crop&w=800&q=80"
+                                alt="Estación Meteorológica y Calidad de Aire"
+                                class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                            <span
+                                class="absolute top-3 left-3 bg-sky-700 text-white text-[11px] font-bold px-2.5 py-1 rounded-full shadow">Meteorología</span>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-heading text-xl font-bold text-slate-900 mb-2">Estación Meteorológica y
+                                Monitoreo del Aire</h3>
+                            <p class="text-slate-600 text-sm mb-4 leading-relaxed">
+                                Monitoreo continuo de radiación solar UV, temperatura, humedad relativa, precipitación
+                                pluvial, velocidad y dirección de vientos y trenes de muestreo para material particulado
+                                (PM10 y PM2.5).
+                            </p>
+                            <ul class="text-xs space-y-1.5 text-slate-500">
+                                <li><i class="fa-solid fa-check text-green-500 mr-1.5"></i> Sensores automatizados con
+                                    telemetría</li>
+                                <li><i class="fa-solid fa-check text-green-500 mr-1.5"></i> Registros para
+                                    investigaciones de cambio climático</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0">
+                        <button
+                            onclick="openLabModal('Estación Meteorológica y Monitoreo del Aire', 'Red de adquisición meteorológica en tiempo real instalada en el campus Ayabacas, conectada a los servidores universitarios para predicción climatológica regional y calibración de modelos de dispersión de contaminantes.', 'Campus Ayabacas - Terraza y Torre Meteorológica')"
+                            class="text-epiam-primary font-bold text-xs hover:underline flex items-center gap-1.5">
+                            Ver equipamiento completo <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Lab 6: Vivero Experimental y Campo -->
+                <div
+                    class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm card-premium flex flex-col justify-between">
+                    <div>
+                        <div class="h-48 overflow-hidden relative">
+                            <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=80"
+                                alt="Vivero y Centro Experimental"
+                                class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                            <span
+                                class="absolute top-3 left-3 bg-emerald-600 text-white text-[11px] font-bold px-2.5 py-1 rounded-full shadow">Campo
+                                Experimental</span>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-heading text-xl font-bold text-slate-900 mb-2">Vivero de Especies Nativas y
+                                Centro Agroecológico</h3>
+                            <p class="text-slate-600 text-sm mb-4 leading-relaxed">
+                                Producción de plantones nativos (queñuales, chachacomo, aliso) para reforestación de
+                                cabeceras de cuenca, investigación en lombricultura, compostaje y sistemas
+                                agroforestales.
+                            </p>
+                            <ul class="text-xs space-y-1.5 text-slate-500">
+                                <li><i class="fa-solid fa-check text-green-500 mr-1.5"></i> Prácticas directas de
+                                    estudiantes en campo</li>
+                                <li><i class="fa-solid fa-check text-green-500 mr-1.5"></i> Proyectos de responsabilidad
+                                    social universitaria</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0">
+                        <button
+                            onclick="openLabModal('Vivero de Especies Nativas y Centro Agroecológico', 'Espacio dedicado a la aclimatación de especies forestales altoandinas y validación de técnicas de enriquecimiento de suelos orgánicos. Capacidad de producción anual de más de 20,000 plantones para convenios de reforestación comunal.', 'Campus Ayabacas - Fundo Experimental')"
+                            class="text-epiam-primary font-bold text-xs hover:underline flex items-center gap-1.5">
+                            Ver equipamiento completo <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. LÍNEAS DE INVESTIGACIÓN PRIORITARIAS -->
+    <section id="investigacion" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span
+                    class="text-epiam-primary font-bold uppercase tracking-wider text-xs bg-green-100 px-3 py-1 rounded-full border border-green-200">
+                    I+D+i Universidad y Sociedad
+                </span>
+                <h2 class="font-heading text-3xl sm:text-5xl font-extrabold text-slate-900 mt-4 mb-4">
+                    Líneas de Investigación Oficiales
+                </h2>
+                <p class="text-slate-600 text-lg">
+                    Generamos conocimiento científico orientado a resolver los problemas socioambientales más urgentes
+                    de la región de Apurímac y el Perú.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Línea 1 -->
+                <div class="p-8 rounded-2xl bg-slate-50 border border-slate-200 card-premium">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center text-xl mb-6">
+                        <i class="fa-solid fa-water"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-slate-900 mb-3">1. Gestión de Cuencas y Recursos
+                        Hídricos</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Evaluación hidrológica, modelamiento SWAT, monitoreo de lagunas y glaciares, diseño de humedales
+                        artificiales y tecnologías de cosecha de agua de lluvia.
+                    </p>
+                    <a href="https://repositorio.unajma.edu.pe/" target="_blank" rel="noopener"
+                        class="text-xs font-bold text-blue-700 hover:underline inline-flex items-center gap-1">
+                        Ver tesis y publicaciones <i class="fa-solid fa-chevron-right text-[9px]"></i>
+                    </a>
+                </div>
+
+                <!-- Línea 2 -->
+                <div class="p-8 rounded-2xl bg-slate-50 border border-slate-200 card-premium">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-green-100 text-green-700 flex items-center justify-center text-xl mb-6">
+                        <i class="fa-solid fa-recycle"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-slate-900 mb-3">2. Economía Circular y Residuos
+                        Sólidos</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Valorización de residuos agrícolas y agroindustriales de la provincia de Andahuaylas, biocarbón
+                        (biochar), bioplásticos y tecnologías limpias de reciclaje.
+                    </p>
+                    <a href="https://repositorio.unajma.edu.pe/" target="_blank" rel="noopener"
+                        class="text-xs font-bold text-green-700 hover:underline inline-flex items-center gap-1">
+                        Ver tesis y publicaciones <i class="fa-solid fa-chevron-right text-[9px]"></i>
+                    </a>
+                </div>
+
+                <!-- Línea 3 -->
+                <div class="p-8 rounded-2xl bg-slate-50 border border-slate-200 card-premium">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-xl mb-6">
+                        <i class="fa-solid fa-mountain"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-slate-900 mb-3">3. Remediación Ambiental y Suelos
+                    </h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Biorremediación asistida por microorganismos nativos, estabilización de pasivos mineros
+                        ambientales y enriquecimiento biológico de suelos andinos.
+                    </p>
+                    <a href="https://repositorio.unajma.edu.pe/" target="_blank" rel="noopener"
+                        class="text-xs font-bold text-amber-700 hover:underline inline-center items-center gap-1">
+                        Ver tesis y publicaciones <i class="fa-solid fa-chevron-right text-[9px]"></i>
+                    </a>
+                </div>
+
+                <!-- Línea 4 -->
+                <div class="p-8 rounded-2xl bg-slate-50 border border-slate-200 card-premium">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-purple-100 text-purple-700 flex items-center justify-center text-xl mb-6">
+                        <i class="fa-solid fa-smog"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-slate-900 mb-3">4. Calidad del Aire y Cambio
+                        Climático</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Inventarios de gases de efecto invernadero (GEI), cálculo de huella de carbono institucional,
+                        dispersión de contaminantes y vulnerabilidad ecológica.
+                    </p>
+                    <a href="https://repositorio.unajma.edu.pe/" target="_blank" rel="noopener"
+                        class="text-xs font-bold text-purple-700 hover:underline inline-flex items-center gap-1">
+                        Ver tesis y publicaciones <i class="fa-solid fa-chevron-right text-[9px]"></i>
+                    </a>
+                </div>
+
+                <!-- Línea 5 -->
+                <div class="p-8 rounded-2xl bg-slate-50 border border-slate-200 card-premium">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-xl mb-6">
+                        <i class="fa-solid fa-tree"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-slate-900 mb-3">5. Biodiversidad y Servicios
+                        Ecosistémicos</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Monitoreo de fauna y flora silvestre altoandina, valoración económica de servicios ecosistémicos
+                        y conservación comunitaria de bosques nativos.
+                    </p>
+                    <a href="https://repositorio.unajma.edu.pe/" target="_blank" rel="noopener"
+                        class="text-xs font-bold text-emerald-700 hover:underline inline-flex items-center gap-1">
+                        Ver tesis y publicaciones <i class="fa-solid fa-chevron-right text-[9px]"></i>
+                    </a>
+                </div>
+
+                <!-- Línea 6 -->
+                <div class="p-8 rounded-2xl bg-slate-50 border border-slate-200 card-premium">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-teal-100 text-teal-700 flex items-center justify-center text-xl mb-6">
+                        <i class="fa-solid fa-satellite"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-slate-900 mb-3">6. Teledetección y Ordenamiento
+                        Territorial</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Modelamiento espacial con imágenes radar y ópticas, zonificación ecológica económica (ZEE) y
+                        gestión del riesgo de desastres naturales.
+                    </p>
+                    <a href="https://repositorio.unajma.edu.pe/" target="_blank" rel="noopener"
+                        class="text-xs font-bold text-teal-700 hover:underline inline-flex items-center gap-1">
+                        Ver tesis y publicaciones <i class="fa-solid fa-chevron-right text-[9px]"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. PLANA DOCENTE Y AUTORIDADES -->
+    <section id="docentes" class="py-24 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span
+                    class="text-epiam-primary font-bold uppercase tracking-wider text-xs bg-green-100 px-3 py-1 rounded-full border border-green-200">
+                    Cuerpo Académico
+                </span>
+                <h2 class="font-heading text-3xl sm:text-5xl font-extrabold text-slate-900 mt-4 mb-4">
+                    Autoridades y Docentes Investigadores
+                </h2>
+                <p class="text-slate-600 text-lg">
+                    Plana de profesionales con posgrado (Maestría y Doctorado), acreditados en Renacyt - Concytec y
+                    comprometidos con la formación integral de nuestros estudiantes.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Docente 1 -->
+                <div
+                    class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm card-premium flex flex-col justify-between">
+                    <div>
+                        <div class="h-60 overflow-hidden relative bg-slate-200">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80"
+                                alt="Dirección de Escuela EPIAM" class="w-full h-full object-cover">
+                            <div
+                                class="absolute bottom-2 right-2 bg-slate-900/80 backdrop-blur-sm text-amber-300 text-[10px] font-bold px-2 py-0.5 rounded">
+                                Dirección de Escuela
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-heading font-bold text-lg text-slate-900">Dr. Ing. Ambiental</h3>
+                            <p class="text-xs font-semibold text-epiam-primary mb-2">Director de Escuela Profesional</p>
+                            <p class="text-slate-500 text-xs leading-relaxed">
+                                Doctor en Medio Ambiente y Desarrollo Sostenible. Especialista en Modelamiento
+                                Hidrológico y Gestión de Cuencas Andinas.
+                            </p>
+                        </div>
+                    </div>
+                    <div
+                        class="p-6 pt-0 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400">
+                        <span class="font-semibold text-green-700"><i class="fa-solid fa-graduation-cap mr-1"></i>
+                            Docente Principal</span>
+                        <a href="https://ctivitae.concytec.gob.pe/" target="_blank" rel="noopener"
+                            class="text-epiam-primary hover:underline font-bold">CTI Vitae</a>
+                    </div>
+                </div>
+
+                <!-- Docente 2 -->
+                <div
+                    class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm card-premium flex flex-col justify-between">
+                    <div>
+                        <div class="h-60 overflow-hidden relative bg-slate-200">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80"
+                                alt="Docente Investigador EPIAM" class="w-full h-full object-cover">
+                            <div
+                                class="absolute bottom-2 right-2 bg-slate-900/80 backdrop-blur-sm text-green-300 text-[10px] font-bold px-2 py-0.5 rounded">
+                                Renacyt Investigador
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-heading font-bold text-lg text-slate-900">Dr. David Choque Quispe</h3>
+                            <p class="text-xs font-semibold text-epiam-primary mb-2">Docente Investigador</p>
+                            <p class="text-slate-500 text-xs leading-relaxed">
+                                Doctor en Ciencias Ambientales e Ingeniería. Investigador calificado Renacyt con
+                                múltiples publicaciones científicas indexadas en Scopus.
+                            </p>
+                        </div>
+                    </div>
+                    <div
+                        class="p-6 pt-0 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400">
+                        <span class="font-semibold text-green-700"><i class="fa-solid fa-atom mr-1"></i> Renacyt Nivel
+                            III</span>
+                        <a href="https://ctivitae.concytec.gob.pe/" target="_blank" rel="noopener"
+                            class="text-epiam-primary hover:underline font-bold">CTI Vitae</a>
+                    </div>
+                </div>
+
+                <!-- Docente 3 -->
+                <div
+                    class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm card-premium flex flex-col justify-between">
+                    <div>
+                        <div class="h-60 overflow-hidden relative bg-slate-200">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80"
+                                alt="Docente de Química y Edafología" class="w-full h-full object-cover">
+                            <div
+                                class="absolute bottom-2 right-2 bg-slate-900/80 backdrop-blur-sm text-amber-300 text-[10px] font-bold px-2 py-0.5 rounded">
+                                Calidad Ambiental
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-heading font-bold text-lg text-slate-900">Dra. María del Carmen D.</h3>
+                            <p class="text-xs font-semibold text-epiam-primary mb-2">Docente Asociada</p>
+                            <p class="text-slate-500 text-xs leading-relaxed">
+                                Especialista en Análisis Químico e Instrumental, Tratamiento de Aguas Residuales y
+                                Biomonitoreo de Ecosistemas Acuáticos.
+                            </p>
+                        </div>
+                    </div>
+                    <div
+                        class="p-6 pt-0 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400">
+                        <span class="font-semibold text-green-700"><i class="fa-solid fa-vial mr-1"></i> Lab.
+                            Aguas</span>
+                        <a href="https://ctivitae.concytec.gob.pe/" target="_blank" rel="noopener"
+                            class="text-epiam-primary hover:underline font-bold">CTI Vitae</a>
+                    </div>
+                </div>
+
+                <!-- Docente 4 -->
+                <div
+                    class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm card-premium flex flex-col justify-between">
+                    <div>
+                        <div class="h-60 overflow-hidden relative bg-slate-200">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80"
+                                alt="Docente de SIG y Teledetección" class="w-full h-full object-cover">
+                            <div
+                                class="absolute bottom-2 right-2 bg-slate-900/80 backdrop-blur-sm text-purple-300 text-[10px] font-bold px-2 py-0.5 rounded">
+                                Geomática & SIG
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-heading font-bold text-lg text-slate-900">Mg. Ing. Geógrafo</h3>
+                            <p class="text-xs font-semibold text-epiam-primary mb-2">Docente Auxiliar</p>
+                            <p class="text-slate-500 text-xs leading-relaxed">
+                                Maestro en Geotecnologías y Teledetección. Responsable del Laboratorio de SIG y
+                                Monitoreo Fotogramétrico con Drones.
+                            </p>
+                        </div>
+                    </div>
+                    <div
+                        class="p-6 pt-0 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400">
+                        <span class="font-semibold text-green-700"><i class="fa-solid fa-map mr-1"></i> Lab. SIG</span>
+                        <a href="https://ctivitae.concytec.gob.pe/" target="_blank" rel="noopener"
+                            class="text-epiam-primary hover:underline font-bold">CTI Vitae</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. NOTICIAS, EVENTOS Y COMUNICADOS ACADÉMICOS -->
+    <section id="noticias" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6">
+                <div>
+                    <span
+                        class="text-epiam-primary font-bold uppercase tracking-wider text-xs bg-green-100 px-3 py-1 rounded-full border border-green-200">
+                        Actualidad Universitaria
+                    </span>
+                    <h2 class="font-heading text-3xl sm:text-5xl font-extrabold text-slate-900 mt-4">
+                        Noticias, Eventos y Comunicados
+                    </h2>
+                </div>
+
+                <!-- Filtros Interactivos de Noticias -->
+                <div class="flex items-center space-x-2 bg-slate-100 p-1.5 rounded-xl text-xs font-semibold">
+                    <button onclick="filterNews('todos')" id="filter-todos"
+                        class="news-filter px-4 py-2 rounded-lg bg-white text-slate-900 shadow-sm">Todos</button>
+                    <button onclick="filterNews('noticia')" id="filter-noticia"
+                        class="news-filter px-4 py-2 rounded-lg text-slate-600 hover:text-slate-900">Noticias</button>
+                    <button onclick="filterNews('evento')" id="filter-evento"
+                        class="news-filter px-4 py-2 rounded-lg text-slate-600 hover:text-slate-900">Eventos</button>
+                    <button onclick="filterNews('comunicado')" id="filter-comunicado"
+                        class="news-filter px-4 py-2 rounded-lg text-slate-600 hover:text-slate-900">Comunicados</button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8" id="news-grid">
+                <!-- Noticia 1 -->
+                <article
+                    class="news-card bg-slate-50 rounded-2xl overflow-hidden border border-slate-200 card-premium flex flex-col justify-between"
+                    data-category="noticia">
+                    <div>
+                        <div class="h-48 overflow-hidden relative">
+                            <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80"
+                                alt="Acreditación EPIAM" class="w-full h-full object-cover">
+                            <span
+                                class="absolute top-3 left-3 bg-epiam-primary text-white text-[10px] font-bold px-2.5 py-1 rounded-full shadow">Acreditación</span>
+                        </div>
+                        <div class="p-6">
+                            <div class="text-xs text-slate-400 mb-2 flex items-center gap-1.5">
+                                <i class="fa-regular fa-calendar"></i> Septiembre 2024 &bull; Institucional
+                            </div>
+                            <h3 class="font-heading font-bold text-lg text-slate-900 mb-2 leading-snug">
+                                EPIAM UNAJMA ratifica su compromiso con la calidad y acreditación internacional
+                            </h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                                Autoridades universitarias y la comunidad docente de Ingeniería Ambiental continúan
+                                fortaleciendo los estándares de calidad educativa y laboratorios.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0">
+                        <button
+                            onclick="alert('Detalle de noticia: Fortalecimiento de estándares de calidad y equipamiento de laboratorios en Campus Ayabacas.')"
+                            class="text-epiam-primary font-bold text-xs hover:underline inline-flex items-center gap-1">
+                            Leer comunicado completo <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Noticia 2 -->
+                <article
+                    class="news-card bg-slate-50 rounded-2xl overflow-hidden border border-slate-200 card-premium flex flex-col justify-between"
+                    data-category="evento">
+                    <div>
+                        <div class="h-48 overflow-hidden relative">
+                            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80"
+                                alt="Monitoreo de Biodiversidad" class="w-full h-full object-cover">
+                            <span
+                                class="absolute top-3 left-3 bg-amber-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full shadow">Salida
+                                de Campo</span>
+                        </div>
+                        <div class="p-6">
+                            <div class="text-xs text-slate-400 mb-2 flex items-center gap-1.5">
+                                <i class="fa-regular fa-calendar"></i> Octubre 2024 &bull; Evento Académico
+                            </div>
+                            <h3 class="font-heading font-bold text-lg text-slate-900 mb-2 leading-snug">
+                                Estudiantes de EPIAM realizan jornada de monitoreo de flora y fauna en la cuenca del río
+                                Chumbao
+                            </h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                                Como parte de los cursos de Ecología e Hidrología, los futuros ingenieros evaluaron
+                                parámetros fisicoquímicos y biológicos del agua.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0">
+                        <button
+                            onclick="alert('Detalle del evento: Monitoreo in situ con equipos portátiles multiparámetros en las subcuencas de Andahuaylas.')"
+                            class="text-epiam-primary font-bold text-xs hover:underline inline-flex items-center gap-1">
+                            Leer informe de campo <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Noticia 3 -->
+                <article
+                    class="news-card bg-slate-50 rounded-2xl overflow-hidden border border-slate-200 card-premium flex flex-col justify-between"
+                    data-category="comunicado">
+                    <div>
+                        <div class="h-48 overflow-hidden relative">
+                            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80"
+                                alt="Sustentación de Tesis" class="w-full h-full object-cover">
+                            <span
+                                class="absolute top-3 left-3 bg-purple-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full shadow">Grados
+                                y Títulos</span>
+                        </div>
+                        <div class="p-6">
+                            <div class="text-xs text-slate-400 mb-2 flex items-center gap-1.5">
+                                <i class="fa-regular fa-calendar"></i> Noviembre 2024 &bull; Comunicado
+                            </div>
+                            <h3 class="font-heading font-bold text-lg text-slate-900 mb-2 leading-snug">
+                                Convocatoria para sustentación de tesis y obtención del Título de Ingeniero Ambiental
+                            </h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                                La Unidad de Grados y Títulos informa sobre el cronograma y requisitos digitales vía
+                                Mesa de Partes Virtual y SIGA.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0">
+                        <button
+                            onclick="alert('Detalle del comunicado: Requisitos actualizados según el Reglamento General de Grados y Títulos de la UNAJMA.')"
+                            class="text-epiam-primary font-bold text-xs hover:underline inline-flex items-center gap-1">
+                            Ver requisitos y cronograma <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 12. ECOSISTEMA DIGITAL UNIVERSITARIO (Sistemas de Apoyo) -->
+    <section class="py-16 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <h3 class="font-heading text-2xl sm:text-3xl font-bold">Servicios Digitales del Estudiante y Docente
+                </h3>
+                <p class="text-slate-400 text-sm mt-2">Accede rápidamente a las plataformas académicas y administrativas
+                    integradas de la UNAJMA</p>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+                <a href="https://siga.unajma.edu.pe/" target="_blank" rel="noopener"
+                    class="bg-slate-800/80 hover:bg-epiam-primary p-4 rounded-xl text-center transition-all border border-slate-700/60 group">
+                    <div
+                        class="w-10 h-10 rounded-lg bg-green-500/20 text-green-400 group-hover:text-white flex items-center justify-center mx-auto mb-3 text-lg">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                    <div class="font-bold text-xs text-white">SIGA Web</div>
+                    <div class="text-[10px] text-slate-400 group-hover:text-slate-200">Matrícula y Notas</div>
+                </a>
+
+                <a href="https://repositorio.unajma.edu.pe/" target="_blank" rel="noopener"
+                    class="bg-slate-800/80 hover:bg-epiam-primary p-4 rounded-xl text-center transition-all border border-slate-700/60 group">
+                    <div
+                        class="w-10 h-10 rounded-lg bg-amber-500/20 text-amber-400 group-hover:text-white flex items-center justify-center mx-auto mb-3 text-lg">
+                        <i class="fa-solid fa-database"></i>
+                    </div>
+                    <div class="font-bold text-xs text-white">Repositorio</div>
+                    <div class="text-[10px] text-slate-400 group-hover:text-slate-200">Tesis y Artículos</div>
+                </a>
+
+                <a href="https://unajma.edu.pe/" target="_blank" rel="noopener"
+                    class="bg-slate-800/80 hover:bg-epiam-primary p-4 rounded-xl text-center transition-all border border-slate-700/60 group">
+                    <div
+                        class="w-10 h-10 rounded-lg bg-blue-500/20 text-blue-400 group-hover:text-white flex items-center justify-center mx-auto mb-3 text-lg">
+                        <i class="fa-solid fa-book-bookmark"></i>
+                    </div>
+                    <div class="font-bold text-xs text-white">Biblioteca</div>
+                    <div class="text-[10px] text-slate-400 group-hover:text-slate-200">Bases Científicas</div>
+                </a>
+
+                <a href="https://admision.unajma.edu.pe/" target="_blank" rel="noopener"
+                    class="bg-slate-800/80 hover:bg-epiam-primary p-4 rounded-xl text-center transition-all border border-slate-700/60 group">
+                    <div
+                        class="w-10 h-10 rounded-lg bg-purple-500/20 text-purple-400 group-hover:text-white flex items-center justify-center mx-auto mb-3 text-lg">
+                        <i class="fa-solid fa-user-check"></i>
+                    </div>
+                    <div class="font-bold text-xs text-white">Admisión</div>
+                    <div class="text-[10px] text-slate-400 group-hover:text-slate-200">Postulación Online</div>
+                </a>
+
+                <a href="https://mesadepartes.unajma.edu.pe/" target="_blank" rel="noopener"
+                    class="bg-slate-800/80 hover:bg-epiam-primary p-4 rounded-xl text-center transition-all border border-slate-700/60 group">
+                    <div
+                        class="w-10 h-10 rounded-lg bg-sky-500/20 text-sky-400 group-hover:text-white flex items-center justify-center mx-auto mb-3 text-lg">
+                        <i class="fa-solid fa-envelope-open-text"></i>
+                    </div>
+                    <div class="font-bold text-xs text-white">Mesa de Partes</div>
+                    <div class="text-[10px] text-slate-400 group-hover:text-slate-200">Trámites Virtuales</div>
+                </a>
+
+                <a href="https://mail.google.com/a/unajma.edu.pe" target="_blank" rel="noopener"
+                    class="bg-slate-800/80 hover:bg-epiam-primary p-4 rounded-xl text-center transition-all border border-slate-700/60 group">
+                    <div
+                        class="w-10 h-10 rounded-lg bg-red-500/20 text-red-400 group-hover:text-white flex items-center justify-center mx-auto mb-3 text-lg">
+                        <i class="fa-solid fa-at"></i>
+                    </div>
+                    <div class="font-bold text-xs text-white">Correo Institucional</div>
+                    <div class="text-[10px] text-slate-400 group-hover:text-slate-200">Google Workspace</div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 13. CONTACTO, FORMULARIO Y UBICACIÓN CAMPUS AYABACAS -->
+    <section id="contacto" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span
+                    class="text-epiam-primary font-bold uppercase tracking-wider text-xs bg-green-100 px-3 py-1 rounded-full border border-green-200">
+                    Canales de Atención
+                </span>
+                <h2 class="font-heading text-3xl sm:text-5xl font-extrabold text-slate-900 mt-4 mb-4">
+                    Contáctanos o Visítanos
+                </h2>
+                <p class="text-slate-600 text-lg">
+                    Estamos a tu disposición para consultas académicas, convenios interinstitucionales y procesos de
+                    admisión.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                <!-- Información de contacto directa -->
+                <div class="lg:col-span-5 space-y-8">
+                    <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-green-100 text-epiam-primary flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-map-location-dot"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-slate-900 text-base">Ubicación del Campus</h3>
+                                <p class="text-slate-600 text-sm mt-1">
+                                    Campus Universitario Ayabacas, Distrito de San Jerónimo, Andahuaylas, Apurímac -
+                                    Perú.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-slate-900 text-base">Correo Institucional</h3>
+                                <p class="text-slate-600 text-sm mt-1">epiam@unajma.edu.pe</p>
+                                <p class="text-slate-500 text-xs">informes@unajma.edu.pe</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-clock"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-slate-900 text-base">Horario de Atención</h3>
+                                <p class="text-slate-600 text-sm mt-1">Lunes a Viernes: 8:00 a.m. - 1:00 p.m. / 2:00
+                                    p.m. - 5:00 p.m.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Enlace directo a redes y canales -->
+                    <div
+                        class="bg-gradient-to-r from-epiam-primary to-green-700 p-6 rounded-2xl text-white shadow-md flex items-center justify-between">
+                        <div>
+                            <div class="font-bold text-sm">¿Deseas postular a la EPIAM?</div>
+                            <div class="text-xs text-green-100 mt-0.5">Visita el portal oficial de admisión
+                                universitaria</div>
+                        </div>
+                        <a href="https://admision.unajma.edu.pe/" target="_blank" rel="noopener"
+                            class="bg-white text-epiam-primary-dark font-extrabold px-4 py-2 rounded-full text-xs hover:bg-amber-300 transition-colors shadow">
+                            Admisión 2025
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Formulario Interactivo de Consulta -->
+                <div class="lg:col-span-7">
+                    <div class="bg-white p-8 sm:p-10 rounded-2xl border border-slate-200 shadow-sm">
+                        <h3 class="font-heading text-2xl font-bold text-slate-900 mb-2">Envíanos un Mensaje</h3>
+                        <p class="text-slate-600 text-sm mb-6">Completa el formulario y la coordinación de la escuela se
+                            comunicará contigo.</p>
+
+                        <form id="contact-form" onsubmit="handleContactSubmit(event)" class="space-y-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="contact-name"
+                                        class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">Nombre
+                                        Completo *</label>
+                                    <input type="text" id="contact-name" required placeholder="Ej. Juan Pérez"
+                                        class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-epiam-primary focus:border-transparent">
+                                </div>
+                                <div>
+                                    <label for="contact-email"
+                                        class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">Correo
+                                        Electrónico *</label>
+                                    <input type="email" id="contact-email" required placeholder="tuemail@ejemplo.com"
+                                        class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-epiam-primary focus:border-transparent">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="contact-phone"
+                                        class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">Teléfono
+                                        / Celular</label>
+                                    <input type="tel" id="contact-phone" placeholder="Ej. 983123456"
+                                        class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-epiam-primary focus:border-transparent">
+                                </div>
+                                <div>
+                                    <label for="contact-subject"
+                                        class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">Asunto
+                                        de Interés</label>
+                                    <select id="contact-subject"
+                                        class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-epiam-primary focus:border-transparent bg-white">
+                                        <option value="admision">Información de Admisión</option>
+                                        <option value="malla">Plan de Estudios y Convalidación</option>
+                                        <option value="laboratorios">Servicios de Laboratorio / Ensayos</option>
+                                        <option value="convenios">Convenios y Prácticas Preprofesionales</option>
+                                        <option value="otros">Otras Consultas</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="contact-message"
+                                    class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">Mensaje
+                                    o Consulta *</label>
+                                <textarea id="contact-message" rows="4" required
+                                    placeholder="Escribe tu mensaje detallado aquí..."
+                                    class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-epiam-primary focus:border-transparent resize-none"></textarea>
+                            </div>
+
+                            <button type="submit" id="submit-btn"
+                                class="w-full bg-epiam-primary hover:bg-epiam-primary-dark text-white font-bold py-3.5 rounded-xl text-sm transition-all shadow-md flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-paper-plane"></i> Enviar Mensaje a EPIAM
+                            </button>
+
+                            <div id="form-success-alert"
+                                class="hidden mt-4 p-4 rounded-xl bg-green-50 border border-green-200 text-green-800 text-sm flex items-center gap-2">
+                                <i class="fa-solid fa-circle-check text-green-600 text-lg"></i>
+                                <span>¡Tu mensaje ha sido enviado satisfactoriamente a la Escuela Profesional de
+                                    Ingeniería Ambiental! Nos comunicaremos contigo a la brevedad.</span>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 14. FOOTER INSTITUCIONAL DE ALTO NIVEL -->
+    <footer class="bg-slate-950 text-slate-400 pt-16 pb-12 border-t-4 border-epiam-primary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-slate-800">
+                <!-- Columna 1: Identidad -->
+                <div class="lg:col-span-2 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div
+                            class="w-10 h-10 rounded-lg bg-green-600 flex items-center justify-center text-white text-xl">
+                            <i class="fa-solid fa-seedling text-amber-300"></i>
+                        </div>
+                        <div>
+                            <span class="font-heading font-black text-xl text-white">EPIAM - UNAJMA</span>
+                            <p class="text-[11px] text-green-400 font-bold uppercase tracking-wider">Escuela Profesional
+                                de Ingeniería Ambiental</p>
+                        </div>
+                    </div>
+                    <p class="text-xs text-slate-400 leading-relaxed pr-6">
+                        Universidad Nacional José María Arguedas, creada por Ley N.º 28839. Primera carrera acreditada
+                        en la región Apurímac, formando profesionales con excelencia académica, investigación y
+                        compromiso socioambiental.
+                    </p>
+                    <div class="flex items-center space-x-3 pt-2">
+                        <a href="https://www.facebook.com/epiam.unajma" target="_blank" rel="noopener"
+                            aria-label="Facebook"
+                            class="w-8 h-8 rounded-full bg-slate-800 hover:bg-blue-600 text-white flex items-center justify-center text-xs transition-colors">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.youtube.com/@UNAJMAoficial" target="_blank" rel="noopener"
+                            aria-label="YouTube"
+                            class="w-8 h-8 rounded-full bg-slate-800 hover:bg-red-600 text-white flex items-center justify-center text-xs transition-colors">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                        <a href="https://unajma.edu.pe/" target="_blank" rel="noopener" aria-label="Sitio web"
+                            class="w-8 h-8 rounded-full bg-slate-800 hover:bg-green-600 text-white flex items-center justify-center text-xs transition-colors">
+                            <i class="fa-solid fa-globe"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Columna 2: Navegación -->
+                <div>
+                    <h4 class="text-white font-bold text-sm mb-4">Navegación</h4>
+                    <ul class="space-y-2 text-xs">
+                        <li><a href="#inicio" class="hover:text-green-400 transition-colors">Inicio</a></li>
+                        <li><a href="#nosotros" class="hover:text-green-400 transition-colors">Misión y Visión</a></li>
+                        <li><a href="#malla" class="hover:text-green-400 transition-colors">Malla Curricular (10
+                                Ciclos)</a></li>
+                        <li><a href="#laboratorios" class="hover:text-green-400 transition-colors">Laboratorios
+                                Especializados</a></li>
+                        <li><a href="#investigacion" class="hover:text-green-400 transition-colors">Líneas de
+                                Investigación</a></li>
+                        <li><a href="#docentes" class="hover:text-green-400 transition-colors">Directorio Docente</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Columna 3: Enlaces Institucionales -->
+                <div>
+                    <h4 class="text-white font-bold text-sm mb-4">Ecosistema UNAJMA</h4>
+                    <ul class="space-y-2 text-xs">
+                        <li><a href="https://siga.unajma.edu.pe/" target="_blank" rel="noopener"
+                                class="hover:text-amber-400 transition-colors">SIGA Web Estudiantes</a></li>
+                        <li><a href="https://repositorio.unajma.edu.pe/" target="_blank" rel="noopener"
+                                class="hover:text-amber-400 transition-colors">Repositorio Institucional</a></li>
+                        <li><a href="https://admision.unajma.edu.pe/" target="_blank" rel="noopener"
+                                class="hover:text-amber-400 transition-colors">Portal de Admisión</a></li>
+                        <li><a href="https://unajma.edu.pe/transparencia/" target="_blank" rel="noopener"
+                                class="hover:text-amber-400 transition-colors">Transparencia Estándar</a></li>
+                        <li><a href="https://mesadepartes.unajma.edu.pe/" target="_blank" rel="noopener"
+                                class="hover:text-amber-400 transition-colors">Mesa de Partes Virtual</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 4: Campus y Contacto -->
+                <div>
+                    <h4 class="text-white font-bold text-sm mb-4">Sede y Contacto</h4>
+                    <div class="space-y-2 text-xs text-slate-400">
+                        <p class="flex items-start gap-2">
+                            <i class="fa-solid fa-location-dot text-green-400 mt-0.5"></i>
+                            <span>Campus Ayabacas, San Jerónimo, Andahuaylas</span>
+                        </p>
+                        <p class="flex items-center gap-2">
+                            <i class="fa-solid fa-envelope text-green-400"></i>
+                            <span>epiam@unajma.edu.pe</span>
+                        </p>
+                        <p class="flex items-center gap-2">
+                            <i class="fa-solid fa-phone text-green-400"></i>
+                            <span>(083) 421-432</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Créditos y Derechos -->
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-400 gap-4">
+                <p>&copy; 2024 Escuela Profesional de Ingeniería Ambiental (EPIAM) - UNAJMA. Todos los derechos
+                    reservados.</p>
+                <div class="flex items-center space-x-4">
+                    <span class="text-green-500 font-semibold"><i class="fa-solid fa-check-circle mr-1"></i> Universidad
+                        Licenciada por SUNEDU</span>
+                    <span>&bull;</span>
+                    <span class="text-amber-400 font-semibold"><i class="fa-solid fa-award mr-1"></i> Carrera
+                        Acreditada</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL INTERACTIVO PARA EQUIPAMIENTO DE LABORATORIO -->
+    <div id="lab-modal"
+        class="fixed inset-0 z-50 bg-black/70 backdrop-blur-sm hidden flex items-center justify-center p-4 animate-fade-in"
+        onclick="closeLabModal(event)">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-8 shadow-2xl border border-slate-200 relative transform transition-all"
+            onclick="event.stopPropagation()">
+            <button onclick="closeLabModalDirect()" aria-label="Cerrar modal"
+                class="absolute top-5 right-5 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center transition-colors">
+                <i class="fa-solid fa-xmark text-sm"></i>
+            </button>
+
+            <div
+                class="w-12 h-12 rounded-2xl bg-green-100 text-epiam-primary flex items-center justify-center text-xl mb-4">
+                <i class="fa-solid fa-microscope"></i>
+            </div>
+
+            <h3 id="modal-lab-title" class="font-heading text-2xl font-bold text-slate-900 mb-2">Detalle de Laboratorio
+            </h3>
+            <span id="modal-lab-location"
+                class="inline-block bg-slate-100 text-slate-700 text-xs font-semibold px-2.5 py-1 rounded-md mb-4">Campus
+                Ayabacas</span>
+            <p id="modal-lab-description" class="text-slate-600 text-sm leading-relaxed mb-6">
+                Descripción del equipamiento.
+            </p>
+
+            <div class="pt-4 border-t border-slate-100 flex justify-end">
+                <button onclick="closeLabModalDirect()"
+                    class="bg-epiam-primary hover:bg-epiam-primary-dark text-white font-bold px-6 py-2.5 rounded-full text-xs transition-colors">
+                    Entendido
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 15. SCRIPTS INTERACTIVOS (Vanilla JS) -->
+    <script>
+        // Datos Oficiales de la Malla Curricular (Ciclos I al X)
+        const curriculumData = {
+            1: {
+                cycleName: "Ciclo I (Primer Semestre)",
+                credits: "22 Créditos",
+                courses: [
+                    { code: "IA-101", name: "Matemática Básica", type: "Estudios Generales", hours: "4 T / 2 P" },
+                    { code: "IA-102", name: "Química General e Inorgánica", type: "Ciencias Básicas", hours: "3 T / 2 P" },
+                    { code: "IA-103", name: "Biología General", type: "Ciencias Básicas", hours: "3 T / 2 P" },
+                    { code: "IA-104", name: "Introducción a la Ingeniería Ambiental", type: "Especialidad", hours: "2 T / 2 P" },
+                    { code: "IA-105", name: "Técnicas de Aprendizaje Universitario", type: "Estudios Generales", hours: "2 T / 0 P" },
+                    { code: "IA-106", name: "Comunicación y Lenguaje", type: "Estudios Generales", hours: "2 T / 2 P" }
+                ]
+            },
+            2: {
+                cycleName: "Ciclo II (Segundo Semestre)",
+                credits: "21 Créditos",
+                courses: [
+                    { code: "IA-201", name: "Química Orgánica", type: "Ciencias Básicas", hours: "3 T / 2 P" },
+                    { code: "IA-202", name: "Cálculo Diferencial e Integral I", type: "Ciencias Básicas", hours: "4 T / 2 P" },
+                    { code: "IA-203", name: "Geología y Geomorfología", type: "Especialidad", hours: "3 T / 2 P" },
+                    { code: "IA-204", name: "Dibujo de Ingeniería y CAD", type: "Ingeniería Básica", hours: "2 T / 2 P" },
+                    { code: "IA-205", name: "Realidad Nacional e Interculturalidad", type: "Estudios Generales", hours: "2 T / 0 P" },
+                    { code: "IA-206", name: "Ecología General", type: "Especialidad", hours: "3 T / 2 P" }
+                ]
+            },
+            3: {
+                cycleName: "Ciclo III (Tercer Semestre)",
+                credits: "22 Créditos",
+                courses: [
+                    { code: "IA-301", name: "Bioquímica Ambiental", type: "Ciencias Básicas", hours: "3 T / 2 P" },
+                    { code: "IA-302", name: "Física I (Mecánica y Ondas)", type: "Ciencias Básicas", hours: "3 T / 2 P" },
+                    { code: "IA-303", name: "Cálculo II", type: "Ciencias Básicas", hours: "4 T / 2 P" },
+                    { code: "IA-304", name: "Estadística y Probabilidades", type: "Ciencias Básicas", hours: "3 T / 2 P" },
+                    { code: "IA-305", name: "Edafología y Conservación de Suelos", type: "Especialidad", hours: "3 T / 2 P" },
+                    { code: "IA-306", name: "Balance de Materia y Energía", type: "Ingeniería Básica", hours: "3 T / 2 P" }
+                ]
+            },
+            4: {
+                cycleName: "Ciclo IV (Cuarto Semestre)",
+                credits: "22 Créditos",
+                courses: [
+                    { code: "IA-401", name: "Físico-Química Ambiental", type: "Ciencias Básicas", hours: "3 T / 2 P" },
+                    { code: "IA-402", name: "Física II (Electromagnetismo y Termodinámica)", type: "Ciencias Básicas", hours: "3 T / 2 P" },
+                    { code: "IA-403", name: "Cálculo III (Multivariable)", type: "Ciencias Básicas", hours: "4 T / 2 P" },
+                    { code: "IA-404", name: "Microbiología Ambiental", type: "Especialidad", hours: "3 T / 2 P" },
+                    { code: "IA-405", name: "Meteorología y Climatología", type: "Especialidad", hours: "3 T / 2 P" },
+                    { code: "IA-406", name: "Estadística Inferencial Aplicada", type: "Ingeniería", hours: "2 T / 2 P" }
+                ]
+            },
+            5: {
+                cycleName: "Ciclo V (Quinto Semestre)",
+                credits: "21 Créditos",
+                courses: [
+                    { code: "IA-501", name: "Química Ambiental y Toxicología", type: "Especialidad", hours: "3 T / 2 P" },
+                    { code: "IA-502", name: "Mecánica de Fluidos e Hidráulica", type: "Ingeniería Básica", hours: "3 T / 2 P" },
+                    { code: "IA-503", name: "Legislación y Derecho Ambiental", type: "Gestión", hours: "3 T / 0 P" },
+                    { code: "IA-504", name: "Análisis Químico e Instrumental", type: "Ciencias Básicas", hours: "3 T / 2 P" },
+                    { code: "IA-505", name: "Métodos Numéricos para Ingeniería", type: "Ingeniería Básica", hours: "2 T / 2 P" },
+                    { code: "IA-506", name: "Sociología y Conflictos Socioambientales", type: "Estudios Generales", hours: "2 T / 0 P" }
+                ]
+            },
+            6: {
+                cycleName: "Ciclo VI (Sexto Semestre)",
+                credits: "22 Créditos",
+                courses: [
+                    { code: "IA-601", name: "Hidrología y Gestión Integral de Cuencas", type: "Especialidad", hours: "3 T / 2 P" },
+                    { code: "IA-602", name: "Sistemas de Información Geográfica (SIG)", type: "Especialidad", hours: "2 T / 4 P" },
+                    { code: "IA-603", name: "Contaminación y Remediación de Suelos", type: "Especialidad", hours: "3 T / 2 P" },
+                    { code: "IA-604", name: "Planificación y Ordenamiento Ambiental", type: "Gestión", hours: "3 T / 0 P" },
+                    { code: "IA-605", name: "Topografía y Geodesia Satelital", type: "Ingeniería Básica", hours: "2 T / 4 P" }
+                ]
+            },
+            7: {
+                cycleName: "Ciclo VII (Séptimo Semestre)",
+                credits: "22 Créditos",
+                courses: [
+                    { code: "IA-701", name: "Operaciones y Procesos Unitarios", type: "Ingeniería", hours: "3 T / 2 P" },
+                    { code: "IA-702", name: "Monitoreo y Control de la Calidad del Aire", type: "Especialidad", hours: "3 T / 2 P" },
+                    { code: "IA-703", name: "Gestión Integral de Residuos Sólidos", type: "Especialidad", hours: "3 T / 2 P" },
+                    { code: "IA-704", name: "Contaminación y Tratamiento de Aguas", type: "Especialidad", hours: "3 T / 2 P" },
+                    { code: "IA-705", name: "Sistemas de Gestión Ambiental (ISO 14001)", type: "Gestión", hours: "3 T / 0 P" }
+                ]
+            },
+            8: {
+                cycleName: "Ciclo VIII (Octavo Semestre)",
+                credits: "22 Créditos",
+                courses: [
+                    { code: "IA-801", name: "Evaluación de Impacto Ambiental (EIA)", type: "Especialidad", hours: "3 T / 2 P" },
+                    { code: "IA-802", name: "Ingeniería de Aguas Residuales (PTAR)", type: "Especialidad", hours: "3 T / 2 P" },
+                    { code: "IA-803", name: "Biotecnología y Biorremediación Ambiental", type: "Especialidad", hours: "3 T / 2 P" },
+                    { code: "IA-804", name: "Saneamiento Ambiental Urbano y Rural", type: "Ingeniería", hours: "3 T / 2 P" },
+                    { code: "IA-805", name: "Ética Profesional y Deontología", type: "Estudios Generales", hours: "2 T / 0 P" }
+                ]
+            },
+            9: {
+                cycleName: "Ciclo IX (Noveno Semestre)",
+                credits: "21 Créditos",
+                courses: [
+                    { code: "IA-901", name: "Valoración Económica Ambiental", type: "Especialidad", hours: "3 T / 2 P" },
+                    { code: "IA-902", name: "Seguridad, Salud Ocupacional y Ambiente (SSOMA)", type: "Gestión", hours: "3 T / 0 P" },
+                    { code: "IA-903", name: "Simulación y Modelamiento Ambiental", type: "Especialidad", hours: "2 T / 4 P" },
+                    { code: "IA-904", name: "Tesis I (Metodología de Investigación)", type: "Investigación", hours: "2 T / 4 P" },
+                    { code: "IA-905", name: "Gestión del Riesgo de Desastres y Cambio Climático", type: "Especialidad", hours: "3 T / 0 P" }
+                ]
+            },
+            10: {
+                cycleName: "Ciclo X (Décimo Semestre)",
+                credits: "22 Créditos",
+                courses: [
+                    { code: "IA-1001", name: "Minería, Energía y Medio Ambiente", type: "Especialidad", hours: "3 T / 2 P" },
+                    { code: "IA-1002", name: "Sistemas Integrados de Gestión (HSEQ)", type: "Gestión", hours: "3 T / 0 P" },
+                    { code: "IA-1003", name: "Auditoría, Peritaje y Fiscalización Ambiental", type: "Gestión / Fiscalización", hours: "3 T / 2 P" },
+                    { code: "IA-1004", name: "Formulación y Evaluación de Proyectos Ambientales", type: "Ingeniería", hours: "3 T / 2 P" },
+                    { code: "IA-1005", name: "Tesis II (Ejecución y Sustentación)", type: "Investigación", hours: "2 T / 4 P" }
+                ]
+            }
+        };
+
+        // Renderizado del Ciclo Seleccionado
+        function changeCycle(cycleNum) {
+            // Actualizar estado visual de los tabs
+            document.querySelectorAll('.cycle-tab').forEach((tab, index) => {
+                if ((index + 1) === cycleNum) {
+                    tab.classList.remove('bg-slate-100', 'text-slate-700', 'hover:bg-green-100');
+                    tab.classList.add('bg-epiam-primary', 'text-white', 'shadow-md');
+                } else {
+                    tab.classList.remove('bg-epiam-primary', 'text-white', 'shadow-md');
+                    tab.classList.add('bg-slate-100', 'text-slate-700', 'hover:bg-green-100');
+                }
+            });
+
+            const data = curriculumData[cycleNum];
+            const container = document.getElementById('cycle-content');
+
+            let coursesHtml = '';
+            data.courses.forEach(c => {
+                let badgeColor = "bg-green-100 text-green-800 border-green-200";
+                if (c.type.includes("Ciencias")) badgeColor = "bg-blue-100 text-blue-800 border-blue-200";
+                if (c.type.includes("Gestión")) badgeColor = "bg-amber-100 text-amber-800 border-amber-200";
+                if (c.type.includes("Investigación")) badgeColor = "bg-purple-100 text-purple-800 border-purple-200";
+
+                coursesHtml += `
+                    <div class="p-4 rounded-xl bg-white border border-slate-200 shadow-sm hover:border-epiam-primary transition-all flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-2">
+                                <span class="text-xs font-mono font-bold text-slate-500">${c.code}</span>
+                                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full border ${badgeColor}">${c.type}</span>
+                            </div>
+                            <h4 class="font-heading font-bold text-slate-900 text-sm leading-snug">${c.name}</h4>
+                        </div>
+                        <div class="mt-3 pt-3 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+                            <span><i class="fa-regular fa-clock mr-1 text-slate-400"></i> ${c.hours}</span>
+                            <span class="text-green-700 font-semibold text-[11px]"><i class="fa-solid fa-check-circle"></i> Aprobado SUNEDU</span>
+                        </div>
+                    </div>
+                `;
+            });
+
+            container.innerHTML = `
+                <div class="animate-fade-in">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6 pb-4 border-b border-slate-200">
+                        <div>
+                            <h3 class="font-heading font-bold text-2xl text-slate-900">${data.cycleName}</h3>
+                            <p class="text-xs text-slate-500 mt-0.5">Asignaturas de formación profesional y prácticas de laboratorio</p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="bg-amber-100 text-amber-800 text-xs font-bold px-3 py-1 rounded-full border border-amber-200">
+                                <i class="fa-solid fa-graduation-cap mr-1"></i> ${data.credits}
+                            </span>
+                            <span class="bg-green-100 text-green-800 text-xs font-bold px-3 py-1 rounded-full border border-green-200">
+                                <i class="fa-solid fa-calendar-check mr-1"></i> Semestre Regular
+                            </span>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                        ${coursesHtml}
+                    </div>
+                </div>
+            `;
+        }
+
+        // Filtro Dinámico de Noticias
+        function filterNews(category) {
+            const buttons = document.querySelectorAll('.news-filter');
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-white', 'text-slate-900', 'shadow-sm');
+                btn.classList.add('text-slate-600');
+            });
+            const activeBtn = document.getElementById(`filter-${category}`);
+            if (activeBtn) {
+                activeBtn.classList.remove('text-slate-600');
+                activeBtn.classList.add('bg-white', 'text-slate-900', 'shadow-sm');
+            }
+
+            const cards = document.querySelectorAll('.news-card');
+            cards.forEach(card => {
+                if (category === 'todos' || card.getAttribute('data-category') === category) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        // Modal para Laboratorios
+        function openLabModal(title, description, location) {
+            document.getElementById('modal-lab-title').innerText = title;
+            document.getElementById('modal-lab-description').innerText = description;
+            document.getElementById('modal-lab-location').innerText = location;
+            document.getElementById('lab-modal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLabModalDirect() {
+            document.getElementById('lab-modal').classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        function closeLabModal(e) {
+            if (e.target.id === 'lab-modal') {
+                closeLabModalDirect();
+            }
+        }
+
+        // Envío de Formulario con Feedback
+        function handleContactSubmit(e) {
+            e.preventDefault();
+            const submitBtn = document.getElementById('submit-btn');
+            const alertBox = document.getElementById('form-success-alert');
+
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> Enviando mensaje...`;
+
+            setTimeout(() => {
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = `<i class="fa-solid fa-paper-plane"></i> Enviar Mensaje a EPIAM`;
+                alertBox.classList.remove('hidden');
+                document.getElementById('contact-form').reset();
+
+                setTimeout(() => {
+                    alertBox.classList.add('hidden');
+                }, 8000);
+            }, 1200);
+        }
+
+        // Menú Móvil Toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            if (mobileMenu.classList.contains('hidden')) {
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars');
+            } else {
+                menuIcon.classList.remove('fa-bars');
+                menuIcon.classList.add('fa-xmark');
+            }
+        });
+
+        // Cerrar menú móvil al hacer clic en un link
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars');
+            });
+        });
+
+        // Inicializar el ciclo I al cargar
+        document.addEventListener('DOMContentLoaded', () => {
+            changeCycle(1);
+        });
+    </script>
+</body>
+
+</html>

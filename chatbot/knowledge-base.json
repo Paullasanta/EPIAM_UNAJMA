@@ -1,0 +1,94 @@
+{
+  "botName": "Arguedin-Bot",
+  "institution": "Escuela Profesional de Ingeniería Ambiental - UNAJMA",
+  "welcomeMessage": "¡Hola! Soy **Arguedin**, el asistente virtual de la Escuela Profesional de Ingeniería Ambiental (EPIAM) de la UNAJMA. ¿En qué puedo ayudarte hoy?",
+  "quickChips": [
+    "Plan de Estudios (Malla)",
+    "Estatuto Universitario",
+    "Grados y Títulos",
+    "Prácticas Preprofesionales",
+    "Laboratorios",
+    "Admisión UNAJMA",
+    "Descargar Brochure"
+  ],
+  "faq": [
+    {
+      "id": "carrera-general",
+      "keywords": ["carrera", "epiam", "ingenieria ambiental", "que es", "duracion", "semestres", "años"],
+      "question": "¿Cuánto dura la carrera de Ingeniería Ambiental en la UNAJMA?",
+      "answer": "La carrera de **Ingeniería Ambiental (EPIAM)** en la UNAJMA tiene una duración de **10 semestres académicos (5 años)** con un total de **215 créditos aprobados**. Es la **1.ª carrera profesional acreditada por SINEACE en la región Apurímac** y su sede principal de laboratorios se ubica en el **Campus Ayabacas**, Andahuaylas.",
+      "action": { "text": "Ver Malla Curricular", "target": "#malla" }
+    },
+    {
+      "id": "malla-curricular",
+      "keywords": ["malla", "plan de estudios", "cursos", "asignaturas", "ciclos", "creditos"],
+      "question": "¿Cómo está estructurado el Plan de Estudios?",
+      "answer": "El Plan Curricular Oficial (Res. N.° 015-2021-CU) comprende 10 ciclos organizados en: **Estudios Generales, Ciencias Básicas (Química, Cálculo, Física), Ingeniería Básica y Especialidad Ambiental (Recursos Hídricos, EIA, Biorremediación, SSOMA y Tesis)**.",
+      "action": { "text": "Explorar los 10 Ciclos", "target": "#malla" }
+    },
+    {
+      "id": "estatuto",
+      "keywords": ["estatuto", "ley", "30220", "normativa", "reglamento general", "facultad de ingenieria"],
+      "question": "¿Qué establece el Estatuto Universitario sobre la carrera?",
+      "answer": "Conforme a la **Ley Universitaria N.° 30220** y el **Estatuto Universitario de la UNAJMA**, la carrera está formalmente adscrita a la **Facultad de Ingeniería**. El Estatuto regula el régimen de gobierno, los derechos de los estudiantes, el régimen semestral por créditos y los estándares de calidad académica.",
+      "action": { "text": "Ver Documentos Normativos", "target": "#normativa" }
+    },
+    {
+      "id": "grados-titulos",
+      "keywords": ["titulo", "bachiller", "titulacion", "grados", "cip", "colegiatura", "tesis"],
+      "question": "¿Cuáles son los requisitos para obtener el Bachiller y Título Profesional?",
+      "answer": "Según el Reglamento de Grados y Títulos de la Facultad de Ingeniería:\n• **Grado de Bachiller:** Haber aprobado los 215 créditos de la malla, acreditar un idioma extranjero o lengua nativa (Quechua/Inglés) y aprobar un trabajo de investigación.\n• **Título de Ingeniero(a) Ambiental:** Contar con el grado de Bachiller y sustentar con éxito una **Tesis de Investigación** o **Trabajo de Suficiencia Profesional**.",
+      "action": { "text": "Descargar Reglamento", "target": "#normativa" }
+    },
+    {
+      "id": "practicas",
+      "keywords": ["practicas", "preprofesionales", "horas", "convenios", "convalidacion"],
+      "question": "¿Cómo se realizan las Prácticas Preprofesionales en EPIAM?",
+      "answer": "Las Prácticas Preprofesionales son obligatorias a partir del **VIII ciclo**. Requieren un mínimo de **480 horas acumuladas** en empresas mineras, plantas de tratamiento, consultoras ambientales, OEFA, MINAM, municipalidades o proyectos de investigación aprobados por la Dirección de Escuela.",
+      "action": { "text": "Ver Directiva de Prácticas", "target": "#normativa" }
+    },
+    {
+      "id": "laboratorios",
+      "keywords": ["laboratorio", "laboratorios", "equipos", "campus ayabacas", "analisis", "aguas", "suelos", "drones"],
+      "question": "¿Con qué laboratorios e infraestructura cuenta la EPIAM?",
+      "answer": "En **Campus Ayabacas**, la EPIAM cuenta con 6 laboratorios especializados:\n1. Lab. de Análisis de Aguas y PTAR\n2. Lab. de Edafología y Biorremediación de Suelos\n3. Monitoreo Atmosférico (Hi-Vol, sonometría, estación Davis)\n4. Centro de Cómputo, SIG y Teledetección (Drones RTK, ArcGIS Pro)\n5. Lab. de Microbiología y Biotecnología\n6. Centro Experimental de Vermicompostaje y Vivero Forestal.",
+      "action": { "text": "Conocer Laboratorios", "target": "#laboratorios" }
+    },
+    {
+      "id": "admision",
+      "keywords": ["admision", "postular", "examen", "inscripcion", "vacantes", "cepre", "requisitos"],
+      "question": "¿Cómo puedo postular e ingresar a Ingeniería Ambiental?",
+      "answer": "La UNAJMA convoca a procesos de admisión en dos modalidades:\n• **Examen Ordinario:** Para egresados de secundaria de todo el país.\n• **Examen Extraordinario:** Primeros puestos, graduados/titulados, deportistas destacados y personas con discapacidad.\n• **CEPRE UNAJMA:** Ingreso directo por ciclo preuniversitario.\nPuedes registrarte en el portal oficial: **admision.unajma.edu.pe**.",
+      "action": { "text": "Ir a Portal de Admisión", "target": "https://admision.unajma.edu.pe/" }
+    },
+    {
+      "id": "contacto-sedes",
+      "keywords": ["contacto", "direccion", "telefono", "ubicacion", "donde queda", "correo", "sede", "talavera"],
+      "question": "¿Dónde queda la sede de la EPIAM y cómo contacto a la escuela?",
+      "answer": "• **Dirección y Sede Oficial:** Av. 28 de Julio N° 1103, Distrito de Talavera, Andahuaylas, Apurímac.\n• **Sede Académica y Laboratorios:** Campus Universitario Ayabacas, San Jerónimo.\n• **Correo Oficial:** laboratorioepiam@unajma.edu.pe\n• **Redes Oficiales:** facebook.com/epiamunajma e instagram.com/epiamunajma/",
+      "action": { "text": "Ver Ubicación y Mapa", "target": "#contacto" }
+    },
+    {
+      "id": "objetivos-educacionales",
+      "keywords": ["objetivos", "educacionales", "oe", "proposito", "mision", "competencias", "perfil"],
+      "question": "¿Cuáles son los Objetivos Educacionales del Programa (OE)?",
+      "answer": "Aprobados oficialmente en Andahuaylas (30 dic. 2025):\n1. **Tecnologías Limpias:** Soluciones innovadoras que previenen y remedian impactos ambientales.\n2. **Sostenibilidad y Resiliencia:** Liderazgo en ecoeficiencia y gestión de riesgos naturales.\n3. **Investigación Aplicada:** Soluciones tecnológicas a deforestación y cambio climático.\n4. **Monitoreo y Control:** Programas de evaluación de calidad de aire, agua y suelos.\n5. **Ética y Bienestar Social:** Decisiones técnicas, sociales y ambientales responsables.",
+      "action": { "text": "Ver Objetivos en Nosotros", "target": "#nosotros" }
+    },
+    {
+      "id": "docentes-investigacion",
+      "keywords": ["docentes", "profesores", "renacyt", "investigadores", "concytec", "tesis"],
+      "question": "¿Quiénes son los docentes e investigadores de la carrera?",
+      "answer": "La EPIAM cuenta con una selecta plana docente con grados de Magíster y Doctor, la mayoría calificados en **Renacyt-CONCYTEC** en niveles II, III y IV, liderando proyectos en remediación de relaves, ecología de bofedales y economía circular.",
+      "action": { "text": "Ver Plana Docente", "target": "#docentes" }
+    },
+    {
+      "id": "brochure",
+      "keywords": ["brochure", "descargar", "pdf", "informacion", "folleto"],
+      "question": "¿Cómo descargo el brochure informativo de la EPIAM?",
+      "answer": "Puedes descargar nuestro brochure oficial **EPIAM 2026** en formato PDF. Contiene todo el detalle sobre laboratorios, plan de estudios y los beneficios de estudiar con nosotros.",
+      "action": { "text": "Descargar Brochure PDF Oficial", "target": "assets/pdf/BROCHURE-EPIAM_2026.pdf" }
+    }
+  ],
+  "fallbackMessage": "Disculpa, no encontré una respuesta exacta para esa consulta. Puedes seleccionar uno de los temas sugeridos arriba o escribir al correo oficial **epiam@unajma.edu.pe**."
+}

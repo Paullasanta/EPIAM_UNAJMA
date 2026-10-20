@@ -1,0 +1,63 @@
+[
+  {
+    "id": 1,
+    "tipo": "alerta",
+    "titulo": "¡Matrícula 2026-II abierta!",
+    "descripcion": "El proceso de matrícula para el semestre 2026-II estará habilitado del 10 al 20 de octubre. Ingresa al SIGA con tu código universitario.",
+    "fecha": "2026-10-07",
+    "fecha_limite": "2026-10-20",
+    "enlace": "https://siga.unajma.edu.pe/",
+    "enlace_texto": "Ir al SIGA",
+    "documento": "",
+    "activo": true
+  },
+  {
+    "id": 2,
+    "tipo": "convocatoria",
+    "titulo": "Convocatoria — Prácticas Preprofesionales",
+    "descripcion": "La EPIAM convoca a estudiantes del VII al X semestre a postular a plazas de prácticas en entidades públicas y empresas ambientales de la región.",
+    "fecha": "2026-10-05",
+    "fecha_limite": "2026-10-25",
+    "enlace": "",
+    "enlace_texto": "",
+    "documento": "fotos/avisos/AVISO_PracticasPreprofesionales_2026.pdf",
+    "activo": true
+  },
+  {
+    "id": 3,
+    "tipo": "evento",
+    "titulo": "Seminario: Cambio Climático y Recursos Hídricos Altoandinos",
+    "descripcion": "Evento académico organizado por la EPIAM con ponentes de SENAMHI y la PUCP. Presencial en el Auditorio Central - Campus Ayabacas.",
+    "fecha": "2026-10-15",
+    "fecha_limite": "",
+    "lugar": "Auditorio Central — Campus Ayabacas, Andahuaylas",
+    "enlace": "",
+    "enlace_texto": "Registrarse",
+    "documento": "",
+    "activo": true
+  },
+  {
+    "id": 4,
+    "tipo": "circular",
+    "titulo": "Circular N.° 012-2026-EPIAM — Presentación de Proyectos de Investigación",
+    "descripcion": "Se comunica a los docentes investigadores la fecha límite de presentación de informes de avance de proyectos ante el VRI-UNAJMA.",
+    "fecha": "2026-10-03",
+    "fecha_limite": "2026-10-30",
+    "enlace": "",
+    "enlace_texto": "",
+    "documento": "fotos/avisos/CIRCULAR_012-2026-EPIAM.pdf",
+    "activo": true
+  },
+  {
+    "id": 5,
+    "tipo": "noticia",
+    "titulo": "EPIAM en el Top 3 de Escuelas Profesionales con Mayor Producción Científica",
+    "descripcion": "La Escuela Profesional de Ingeniería Ambiental fue reconocida por el Vicerrectorado de Investigación de la UNAJMA por su producción de artículos indexados en Scopus durante el año 2025.",
+    "fecha": "2026-09-28",
+    "fecha_limite": "",
+    "enlace": "https://unajma.edu.pe/",
+    "enlace_texto": "Leer más",
+    "documento": "",
+    "activo": true
+  }
+]

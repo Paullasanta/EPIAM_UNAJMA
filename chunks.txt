@@ -1,0 +1,64 @@
+<div class="h-48 overflow-hidden relative">
+                            <img src="assets/imagenes/FOTOS/IMAGEN 4.jpg"
+                                alt="Laboratorio de Calidad de Aguas"
+                                class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                            <span
+                                class="absolute top-3 left-3 bg-blue-600 text-white text-[11px] font-bold px-2.5 py-1 rounded-full shadow">Recursos
+                                Hídricos</span>
+                        </div>
+<div class="h-48 overflow-hidden relative">
+                            <img src="assets/imagenes/FOTOS/IMAGEN 5.jpg"
+                                alt="Laboratorio de Suelos y Edafología"
+                                class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                            <span
+                                class="absolute top-3 left-3 bg-amber-600 text-white text-[11px] font-bold px-2.5 py-1 rounded-full shadow">Edafología</span>
+                        </div>
+<div class="h-48 overflow-hidden relative">
+                            <img src="assets/imagenes/FOTOS/IMAGEN 6.jpg"
+                                alt="Laboratorio SIG y Teledetección"
+                                class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                            <span
+                                class="absolute top-3 left-3 bg-purple-600 text-white text-[11px] font-bold px-2.5 py-1 rounded-full shadow">Geomática</span>
+                        </div>
+<div class="h-48 overflow-hidden relative">
+                            <img src="assets/imagenes/FOTOS/IMAGEN 7.jpg"
+                                alt="Biotecnología y Microbiología"
+                                class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                            <span
+                                class="absolute top-3 left-3 bg-green-700 text-white text-[11px] font-bold px-2.5 py-1 rounded-full shadow">Biotecnología</span>
+                        </div>
+<div class="h-48 overflow-hidden relative">
+                            <img src="assets/imagenes/FOTOS/IMAGEN 8.jpg"
+                                alt="Estación Meteorológica y Calidad de Aire"
+                                class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                            <span
+                                class="absolute top-3 left-3 bg-sky-700 text-white text-[11px] font-bold px-2.5 py-1 rounded-full shadow">Meteorología</span>
+                        </div>
+<div class="h-48 overflow-hidden relative">
+                            <img src="assets/imagenes/FOTOS/IMAGEN 9.jpg"
+                                alt="Vivero y Centro Experimental"
+                                class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                            <span
+                                class="absolute top-3 left-3 bg-emerald-600 text-white text-[11px] font-bold px-2.5 py-1 rounded-full shadow">Campo
+                                Experimental</span>
+                        </div>
+<div class="h-48 overflow-hidden relative">
+                            <img src="assets/imagenes/FOTOS/IMAGEN 10.jpg"
+                                alt="Acreditación EPIAM" class="w-full h-full object-cover">
+                            <span
+                                class="absolute top-3 left-3 bg-epiam-primary text-white text-[10px] font-bold px-2.5 py-1 rounded-full shadow">Acreditación</span>
+                        </div>
+<div class="h-48 overflow-hidden relative">
+                            <img src="assets/imagenes/FOTOS/IMAGEN 11.jpg"
+                                alt="Monitoreo de Biodiversidad" class="w-full h-full object-cover">
+                            <span
+                                class="absolute top-3 left-3 bg-amber-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full shadow">Salida
+                                de Campo</span>
+                        </div>
+<div class="h-48 overflow-hidden relative">
+                            <img src="assets/imagenes/FOTOS/IMAGEN 12.jpg"
+                                alt="Sustentación de Tesis" class="w-full h-full object-cover">
+                            <span
+                                class="absolute top-3 left-3 bg-purple-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full shadow">Grados
+                                y Títulos</span>
+                        </div>

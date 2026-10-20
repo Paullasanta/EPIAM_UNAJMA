@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "nombre": "Dra. Yudith Choque Quispe",
+    "cargo": "Docente Investigadora",
+    "especialidad": "Ingeniería Ambiental y Recursos Hídricos",
+    "grado": "Doctora",
+    "renacyt": "P0012341",
+    "foto": "fotos/profesores/PROF_ChoqueYudith_DRA.jpg",
+    "foto_fallback": "",
+    "orcid": "",
+    "activo": true
+  },
+  {
+    "id": 2,
+    "nombre": "Mtro. Alexei Reynaga Medina",
+    "cargo": "Docente Ordinario",
+    "especialidad": "Monitoreo y Calidad Ambiental",
+    "grado": "Maestro",
+    "renacyt": "",
+    "foto": "fotos/profesores/PROF_ReynagaAlexei_MTR.jpg",
+    "foto_fallback": "",
+    "orcid": "",
+    "activo": true
+  },
+  {
+    "id": 3,
+    "nombre": "Dr. Edward Aróstegui León",
+    "cargo": "Director (E) — Depto. Académico",
+    "especialidad": "Evaluación de Impacto Ambiental y Gestión de Cuencas",
+    "grado": "Doctor",
+    "renacyt": "P0012345",
+    "foto": "fotos/profesores/PROF_ArosteguiEdward_DR.jpg",
+    "foto_fallback": "https://epiam.unajma.edu.pe/wp-content/uploads/2026/08/EDWARD-AROSTEGUI-1.png",
+    "orcid": "",
+    "activo": true
+  },
+  {
+    "id": 4,
+    "nombre": "Mag. Herbert Rodas Ccopa",
+    "cargo": "Docente Ordinario",
+    "especialidad": "Tratamiento de Aguas y Procesos Biotecnológicos",
+    "grado": "Maestro",
+    "renacyt": "",
+    "foto": "fotos/profesores/PROF_RodasHerbert_MAG.jpg",
+    "foto_fallback": "",
+    "orcid": "",
+    "activo": true
+  },
+  {
+    "id": 5,
+    "nombre": "Dr. Sabino Sarmiento Luna",
+    "cargo": "Docente Investigador",
+    "especialidad": "Suelos, Remediación y Ecosistemas Altoandinos",
+    "grado": "Doctor",
+    "renacyt": "P0045612",
+    "foto": "fotos/profesores/PROF_SarmientoSabino_DR.jpg",
+    "foto_fallback": "",
+    "orcid": "",
+    "activo": true
+  },
+  {
+    "id": 6,
+    "nombre": "Mtro. Jose Carlos Ayuque Rojas",
+    "cargo": "Docente Ordinario",
+    "especialidad": "Gestión Integral de Residuos Sólidos y SSOMA",
+    "grado": "Maestro",
+    "renacyt": "",
+    "foto": "fotos/profesores/PROF_AyuqueJoseCarlos_MTR.jpg",
+    "foto_fallback": "",
+    "orcid": "",
+    "activo": true
+  },
+  {
+    "id": 7,
+    "nombre": "Mtro. Bryan Jefferson Abollaneda Altamirano",
+    "cargo": "Director (E) — Escuela Profesional",
+    "especialidad": "Gestión Ambiental y Sostenibilidad",
+    "grado": "Maestro",
+    "renacyt": "",
+    "foto": "fotos/profesores/PROF_AbollanedaBryan_MSc.jpg",
+    "foto_fallback": "https://epiam.unajma.edu.pe/wp-content/uploads/2026/08/BRYAN-ABOLLANEDA.jpg",
+    "orcid": "",
+    "activo": true
+  },
+  {
+    "id": 8,
+    "nombre": "Mtro. Juan Carlos Terres León",
+    "cargo": "Docente Ordinario",
+    "especialidad": "Sistemas de Información Geográfica y Teledetección",
+    "grado": "Maestro",
+    "renacyt": "",
+    "foto": "fotos/profesores/PROF_TerresJuanCarlos_MTR.jpg",
+    "foto_fallback": "",
+    "orcid": "",
+    "activo": true
+  },
+  {
+    "id": 9,
+    "nombre": "Mtro. Félix Vargas Castilla",
+    "cargo": "Docente Ordinario",
+    "especialidad": "Modelamiento y Climatología Ambiental",
+    "grado": "Maestro",
+    "renacyt": "",
+    "foto": "fotos/profesores/PROF_VargasFelix_MTR.jpg",
+    "foto_fallback": "",
+    "orcid": "",
+    "activo": true
+  },
+  {
+    "id": 10,
+    "nombre": "Mtro. Yaneth Roxana Calla Chumpisuca",
+    "cargo": "Docente Ordinaria",
+    "especialidad": "Química Ambiental y Toxicología",
+    "grado": "Maestra",
+    "renacyt": "",
+    "foto": "fotos/profesores/PROF_CallaYaneth_MTRA.jpg",
+    "foto_fallback": "",
+    "orcid": "",
+    "activo": true
+  }
+]

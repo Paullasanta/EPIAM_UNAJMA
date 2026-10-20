@@ -1,0 +1,31 @@
+{
+  "data": [
+    {
+      "access_token": "EAAW4IfAKlZAsBSxo8MsvlLpPtYR04WcwHgWzRva4Tvj3jTqihb6UoL9TM4hlh85QAsSnZBZCaGnnOK5KZALtEfKYSvU6yfe6teAqaEh1UnWzYkDc3xR7jlhGmQOVfAAOntzaAWc4HKjSMm4gFTPKpv2zNBAPzsjdiNsiorXHTPB7v4dEilDZBBZAxfFWeIhwNu4RBr0lhMJObWg2CXd3lS2a88LN888EpDZBQQEWfNg6gZDZD",
+      "category": "Organización juvenil",
+      "category_list": [
+        {
+          "id": "181053558607965",
+          "name": "Organización juvenil"
+        }
+      ],
+      "name": "Escuela Profesional de Ingeniería Ambiental EPIAM-Unajma",
+      "id": "102503859447116",
+      "tasks": [
+        "MODERATE",
+        "MESSAGING",
+        "ANALYZE",
+        "ADVERTISE",
+        "CREATE_CONTENT",
+        "MANAGE",
+        "MANAGE_LEADS"
+      ]
+    }
+  ],
+  "paging": {
+    "cursors": {
+      "before": "QVFIVG0xRzdoeDV5YzNsdzBnb3FXUVJuSko2R1cycEtWMWJkemVoWUVDMlVZAWUE5bER0ZAjdlMjUxUldGUUZAXQnVNMnQ0UjBWT1pDdkxuNnQ4R0U4SzdhOWtR",
+      "after": "QVFIVG0xRzdoeDV5YzNsdzBnb3FXUVJuSko2R1cycEtWMWJkemVoWUVDMlVZAWUE5bER0ZAjdlMjUxUldGUUZAXQnVNMnQ0UjBWT1pDdkxuNnQ4R0U4SzdhOWtR"
+    }
+  }
+}
