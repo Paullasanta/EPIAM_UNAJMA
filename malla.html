@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="es-PE" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Plan Curricular Oficial y Malla de 10 Ciclos de la Escuela Profesional de Ingeniería Ambiental (EPIAM) - Universidad Nacional José María Arguedas (UNAJMA). Acreditada por SINEACE.">
+    <title>Malla Curricular Oficial | EPIAM - UNAJMA</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome 6 Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Chatbot Styles -->
+    <link rel="stylesheet" href="chatbot/chatbot.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'epiam': {
+                            'primary': '#15803d',
+                            'primary-dark': '#0f5127',
+                            'primary-light': '#22c55e',
+                            'secondary': '#0ea5e9',
+                            'accent': '#f59e0b',
+                            'dark': '#0b1320',
+                            'surface': '#111b2b',
+                            'light-bg': '#f8fafc',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Outfit', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="font-sans bg-slate-50 text-slate-800 antialiased selection:bg-epiam-primary selection:text-white">
+
+    <!-- 1. TOP BAR INSTITUCIONAL -->
+    <header class="bg-slate-900 text-slate-300 text-xs py-2 px-4 sm:px-6 lg:px-8 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+            <div class="flex items-center space-x-4">
+                <span class="flex items-center gap-1.5 font-medium text-slate-300">
+                    <i class="fa-solid fa-building-columns text-amber-400"></i> Universidad Nacional José María Arguedas
+                </span>
+                <span class="hidden md:inline text-slate-600">|</span>
+                <span class="hidden md:flex items-center gap-1.5 text-green-400 font-semibold">
+                    <i class="fa-solid fa-location-dot"></i> Campus Santa Rosa
+                </span>
+            </div>
+
+            <!-- Accesos Rápidos -->
+            <div class="flex items-center gap-4 font-medium">
+                <a href="https://siga.unajma.edu.pe/" target="_blank" rel="noopener" class="hover:text-white transition-colors">
+                    <i class="fa-solid fa-graduation-cap text-green-400 mr-1"></i> SIGA U
+                </a>
+                <a href="https://admision.unajma.edu.pe/" target="_blank" rel="noopener" class="text-amber-400 hover:text-amber-300 transition-colors">
+                    Admisión UNAJMA
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. NAVBAR PRINCIPAL -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logotipos Institucionales UNAJMA y EPIAM -->
+                <a href="index.html" class="flex items-center gap-2.5 sm:gap-3 group">
+                    <img src="assets/imagenes/unajma-logo.png" alt="Logo UNAJMA"
+                        class="h-10 sm:h-11 w-auto object-contain group-hover:scale-105 transition-transform duration-300">
+                    <div class="h-8 w-[1px] bg-slate-300 hidden sm:block"></div>
+                    <img src="assets/imagenes/Logo_EPIAM.png" alt="Logo EPIAM"
+                        class="h-10 sm:h-11 w-auto rounded object-contain shadow-sm group-hover:scale-105 transition-transform duration-300">
+                    <div>
+                        <span class="font-heading font-black text-lg sm:text-xl tracking-tight text-slate-900 group-hover:text-epiam-primary transition-colors">EPIAM</span>
+                        <p class="text-[9px] sm:text-[10px] uppercase font-bold tracking-wider text-slate-500">Ingeniería Ambiental</p>
+                    </div>
+                </a>
+
+                <!-- Enlaces Desktop con Dropdowns -->
+                <div class="hidden lg:flex items-center gap-1 font-medium text-sm text-slate-700">
+                    <a href="index.html" class="px-3 py-2 rounded-lg hover:bg-green-50 hover:text-epiam-primary transition-colors">
+                        Inicio
+                    </a>
+
+                    <!-- Dropdown Nosotros -->
+                    <div class="relative group">
+                        <button class="px-3 py-2 rounded-lg hover:bg-green-50 hover:text-epiam-primary transition-colors flex items-center gap-1.5 focus:outline-none">
+                            <span>Nosotros</span>
+                            <i class="fa-solid fa-chevron-down text-[10px] text-slate-400 group-hover:text-epiam-primary group-hover:rotate-180 transition-transform duration-200"></i>
+                        </button>
+                        <div class="absolute left-0 top-full pt-1.5 hidden group-hover:block w-64 z-50">
+                            <div class="bg-white rounded-2xl shadow-xl border border-slate-200/80 p-2 space-y-1 animate-fade-in backdrop-blur-md">
+                                <a href="index.html#nosotros"
+                                    class="flex items-start gap-2.5 p-2 rounded-xl hover:bg-slate-50 transition-colors">
+                                    <div class="w-8 h-8 rounded-lg bg-green-100 text-epiam-primary flex items-center justify-center shrink-0 mt-0.5 text-xs">
+                                        <i class="fa-solid fa-university"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-xs font-bold text-slate-900">Misión y Visión</div>
+                                        <div class="text-[11px] text-slate-500">Compromiso arguediano</div>
+                                    </div>
+                                </a>
+                                <a href="atributos.html"
+                                    class="flex items-start gap-2.5 p-2 rounded-xl hover:bg-slate-50 transition-colors">
+                                    <div class="w-8 h-8 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center shrink-0 mt-0.5 text-xs">
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-xs font-bold text-slate-900">Perfil y Atributos (11)</div>
+                                        <div class="text-[11px] text-slate-500">Campo laboral y acreditación</div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dropdown Académico -->
+                    <div class="relative group">
+                        <button class="px-3 py-2 rounded-lg bg-green-50 text-epiam-primary font-bold flex items-center gap-1.5 focus:outline-none">
+                            <span>Académico</span>
+                            <i class="fa-solid fa-chevron-down text-[10px] text-epiam-primary group-hover:rotate-180 transition-transform duration-200"></i>
+                        </button>
+                        <div class="absolute left-0 top-full pt-1.5 hidden group-hover:block w-72 z-50">
+                            <div class="bg-white rounded-2xl shadow-xl border border-slate-200/80 p-2 space-y-1 animate-fade-in backdrop-blur-md">
+                                <a href="malla.html"
+                                    class="flex items-start gap-2.5 p-2 rounded-xl bg-green-50/70 text-epiam-primary transition-colors">
+                                    <div class="w-8 h-8 rounded-lg bg-green-100 text-epiam-primary flex items-center justify-center shrink-0 mt-0.5 text-xs">
+                                        <i class="fa-solid fa-graduation-cap"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-xs font-bold text-epiam-primary">Malla Curricular Oficial</div>
+                                        <div class="text-[11px] text-slate-500">10 ciclos interactivos • 215 créditos</div>
+                                    </div>
+                                </a>
+                                <a href="laboratorios.html"
+                                    class="flex items-start gap-2.5 p-2 rounded-xl hover:bg-slate-50 transition-colors">
+                                    <div class="w-8 h-8 rounded-lg bg-blue-100 text-blue-700 flex items-center justify-center shrink-0 mt-0.5 text-xs">
+                                        <i class="fa-solid fa-flask-vial"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-xs font-bold text-slate-900">Laboratorios Especializados</div>
+                                        <div class="text-[11px] text-slate-500">6 centros en 2 campus</div>
+                                    </div>
+                                </a>
+                                <a href="investigacion.html"
+                                    class="flex items-start gap-2.5 p-2 rounded-xl hover:bg-slate-50 transition-colors">
+                                    <div class="w-8 h-8 rounded-lg bg-purple-100 text-purple-700 flex items-center justify-center shrink-0 mt-0.5 text-xs">
+                                        <i class="fa-solid fa-flask"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-xs font-bold text-slate-900">Líneas de Investigación</div>
+                                        <div class="text-[11px] text-slate-500">6 ejes I+D+i oficiales</div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="index.html#docentes" class="px-3 py-2 rounded-lg hover:bg-green-50 hover:text-epiam-primary transition-colors">Docentes</a>
+                    <a href="index.html#novedades" class="px-3 py-2 rounded-lg hover:bg-green-50 hover:text-epiam-primary transition-colors">Avisos</a>
+                    <a href="index.html#contacto" class="px-3 py-2 rounded-lg hover:bg-green-50 hover:text-epiam-primary transition-colors">Contacto</a>
+
+                    <div class="pl-2 ml-2 border-l border-slate-200 flex items-center gap-2">
+                        <a href="assets/pdf/BROCHURE-EPIAM_2026.pdf" download="BROCHURE-EPIAM_2026.pdf" target="_blank"
+                            class="inline-flex items-center gap-1.5 bg-amber-500 hover:bg-amber-600 text-slate-900 px-3 py-1.5 rounded-lg text-xs font-bold transition-colors shadow-sm">
+                            <i class="fa-solid fa-file-pdf text-red-700"></i> Brochure
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Botón Menú Mobile -->
+                <button id="mobile-menu-btn" aria-label="Menú móvil"
+                    class="lg:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100 focus:outline-none">
+                    <i class="fa-solid fa-bars text-xl" id="menu-icon"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menú Móvil -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 py-4 space-y-2 shadow-xl">
+            <a href="index.html" class="block px-3 py-2 rounded-lg text-slate-700 font-semibold text-sm hover:bg-slate-100">
+                <i class="fa-solid fa-house w-5 text-slate-400"></i> Inicio
+            </a>
+            <a href="atributos.html" class="block px-3 py-2 rounded-lg text-slate-700 font-semibold text-sm hover:bg-slate-100">
+                <i class="fa-solid fa-star w-5 text-slate-400"></i> Perfil y Atributos
+            </a>
+            <a href="malla.html" class="block px-3 py-2 rounded-lg bg-green-50 text-epiam-primary font-bold text-sm">
+                <i class="fa-solid fa-graduation-cap w-5 text-epiam-primary"></i> Malla Curricular Oficial
+            </a>
+            <a href="laboratorios.html" class="block px-3 py-2 rounded-lg text-slate-700 font-semibold text-sm hover:bg-slate-100">
+                <i class="fa-solid fa-microscope w-5 text-slate-400"></i> Laboratorios
+            </a>
+            <a href="investigacion.html" class="block px-3 py-2 rounded-lg text-slate-700 font-semibold text-sm hover:bg-slate-100">
+                <i class="fa-solid fa-flask w-5 text-slate-400"></i> Investigación (I+D+i)
+            </a>
+            <a href="index.html#docentes" class="block px-3 py-2 rounded-lg text-slate-700 font-semibold text-sm hover:bg-slate-100">
+                <i class="fa-solid fa-chalkboard-user w-5 text-slate-400"></i> Plana Docente
+            </a>
+            <a href="index.html#novedades" class="block px-3 py-2 rounded-lg text-slate-700 font-semibold text-sm hover:bg-slate-100">
+                <i class="fa-solid fa-bullhorn w-5 text-slate-400"></i> Avisos y Noticias
+            </a>
+            <a href="index.html#contacto" class="block px-3 py-2 rounded-lg text-slate-700 font-semibold text-sm hover:bg-slate-100">
+                <i class="fa-solid fa-location-dot w-5 text-slate-400"></i> Contacto
+            </a>
+        </div>
+    </nav>
+
+    <!-- BREADCRUMB -->
+    <div class="bg-white border-b border-slate-200 py-3 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto flex items-center gap-2 text-xs text-slate-500">
+            <a href="index.html" class="hover:text-epiam-primary transition-colors flex items-center gap-1">
+                <i class="fa-solid fa-house"></i> Inicio
+            </a>
+            <i class="fa-solid fa-chevron-right text-[9px] text-slate-400"></i>
+            <span class="text-slate-400">Formación Académica</span>
+            <i class="fa-solid fa-chevron-right text-[9px] text-slate-400"></i>
+            <span class="text-epiam-primary font-bold">Plan Curricular Oficial</span>
+        </div>
+    </div>
+
+    <!-- HERO HEADER DEL MÓDULO -->
+    <section class="bg-gradient-to-br from-slate-900 via-slate-900 to-epiam-primary-dark text-white py-14 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
+                <div class="max-w-2xl">
+                    <span class="inline-flex items-center gap-2 bg-green-500/20 text-green-300 text-xs font-bold px-3 py-1 rounded-full border border-green-500/30 mb-3">
+                        <i class="fa-solid fa-file-shield"></i> Res. N.° 015-2021-CU • Oficial UNAJMA
+                    </span>
+                    <h1 class="font-heading text-3xl sm:text-5xl font-extrabold text-white leading-tight mb-4">
+                        Plan de Estudios y Malla Curricular
+                    </h1>
+                    <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-6">
+                        Estructura curricular de 10 semestres académicos diseñada bajo estándares de licenciamiento SUNEDU y calidad universitaria. Formación integral orientada a la ingeniería ambiental, bioremediación, recursos hídricos y sostenibilidad.
+                    </p>
+                    <div class="flex flex-wrap items-center gap-3">
+                        <a href="assets/pdf/malla-curricular-epiam.pdf" download="Malla-Curricular-EPIAM-UNAJMA.pdf" target="_blank"
+                            class="inline-flex items-center gap-2 bg-epiam-primary hover:bg-epiam-primary-light text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl shadow-lg transition-all hover:scale-105">
+                            <i class="fa-solid fa-file-pdf text-red-300"></i> Descargar Malla Curricular Oficial (PDF)
+                        </a>
+                        <a href="assets/pdf/BROCHURE-EPIAM_2026.pdf" download="BROCHURE-EPIAM_2026.pdf" target="_blank"
+                            class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-xl border border-white/20 transition-all">
+                            <i class="fa-solid fa-book-open text-amber-300"></i> Brochure 2026
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Tarjetas resumen de métricas clave -->
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 shrink-0">
+                    <div class="bg-white/10 backdrop-blur-sm p-4 rounded-2xl border border-white/15 text-center">
+                        <div class="font-heading font-black text-2xl text-amber-400">10</div>
+                        <div class="text-[11px] text-slate-300 uppercase tracking-wider font-semibold">Semestres</div>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-sm p-4 rounded-2xl border border-white/15 text-center">
+                        <div class="font-heading font-black text-2xl text-green-400">215</div>
+                        <div class="text-[11px] text-slate-300 uppercase tracking-wider font-semibold">Créditos</div>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-sm p-4 rounded-2xl border border-white/15 text-center col-span-2 sm:col-span-1">
+                        <div class="font-heading font-black text-2xl text-sky-400">5 Años</div>
+                        <div class="text-[11px] text-slate-300 uppercase tracking-wider font-semibold">Duración</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CUERPO PRINCIPAL DEL MÓDULO -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+
+        <!-- Selector Interactivo de Ciclos (1 al 10) -->
+        <div class="bg-white rounded-2xl p-4 sm:p-6 border border-slate-200 shadow-sm mb-8">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+                <div>
+                    <h2 class="font-heading text-xl font-bold text-slate-900 flex items-center gap-2">
+                        <i class="fa-solid fa-list-check text-epiam-primary"></i> Explorador de Asignaturas por Semestre
+                    </h2>
+                    <p class="text-xs text-slate-500 mt-1">Selecciona el ciclo para ver código, asignaturas, tipo y horas lectivas:</p>
+                </div>
+
+                <!-- Leyenda de colores -->
+                <div class="flex flex-wrap items-center gap-2 text-[10px]">
+                    <span class="bg-green-100 text-green-800 font-bold px-2 py-0.5 rounded-full border border-green-200">Especialidad</span>
+                    <span class="bg-blue-100 text-blue-800 font-bold px-2 py-0.5 rounded-full border border-blue-200">Ciencias Básicas</span>
+                    <span class="bg-amber-100 text-amber-800 font-bold px-2 py-0.5 rounded-full border border-amber-200">Gestión</span>
+                    <span class="bg-purple-100 text-purple-800 font-bold px-2 py-0.5 rounded-full border border-purple-200">Investigación</span>
+                </div>
+            </div>
+
+            <!-- Botones Ciclo I al X -->
+            <div class="grid grid-cols-2 sm:grid-cols-5 lg:grid-cols-10 gap-2 mb-8">
+                <button onclick="changeCycle(1)" id="tab-cycle-1"
+                    class="cycle-tab py-3 px-2 rounded-xl font-bold text-xs transition-all text-center bg-epiam-primary text-white shadow-md">
+                    Ciclo I
+                </button>
+                <button onclick="changeCycle(2)" id="tab-cycle-2"
+                    class="cycle-tab py-3 px-2 rounded-xl font-bold text-xs transition-all text-center bg-slate-100 text-slate-700 hover:bg-green-100">
+                    Ciclo II
+                </button>
+                <button onclick="changeCycle(3)" id="tab-cycle-3"
+                    class="cycle-tab py-3 px-2 rounded-xl font-bold text-xs transition-all text-center bg-slate-100 text-slate-700 hover:bg-green-100">
+                    Ciclo III
+                </button>
+                <button onclick="changeCycle(4)" id="tab-cycle-4"
+                    class="cycle-tab py-3 px-2 rounded-xl font-bold text-xs transition-all text-center bg-slate-100 text-slate-700 hover:bg-green-100">
+                    Ciclo IV
+                </button>
+                <button onclick="changeCycle(5)" id="tab-cycle-5"
+                    class="cycle-tab py-3 px-2 rounded-xl font-bold text-xs transition-all text-center bg-slate-100 text-slate-700 hover:bg-green-100">
+                    Ciclo V
+                </button>
+                <button onclick="changeCycle(6)" id="tab-cycle-6"
+                    class="cycle-tab py-3 px-2 rounded-xl font-bold text-xs transition-all text-center bg-slate-100 text-slate-700 hover:bg-green-100">
+                    Ciclo VI
+                </button>
+                <button onclick="changeCycle(7)" id="tab-cycle-7"
+                    class="cycle-tab py-3 px-2 rounded-xl font-bold text-xs transition-all text-center bg-slate-100 text-slate-700 hover:bg-green-100">
+                    Ciclo VII
+                </button>
+                <button onclick="changeCycle(8)" id="tab-cycle-8"
+                    class="cycle-tab py-3 px-2 rounded-xl font-bold text-xs transition-all text-center bg-slate-100 text-slate-700 hover:bg-green-100">
+                    Ciclo VIII
+                </button>
+                <button onclick="changeCycle(9)" id="tab-cycle-9"
+                    class="cycle-tab py-3 px-2 rounded-xl font-bold text-xs transition-all text-center bg-slate-100 text-slate-700 hover:bg-green-100">
+                    Ciclo IX
+                </button>
+                <button onclick="changeCycle(10)" id="tab-cycle-10"
+                    class="cycle-tab py-3 px-2 rounded-xl font-bold text-xs transition-all text-center bg-slate-100 text-slate-700 hover:bg-green-100">
+                    Ciclo X
+                </button>
+            </div>
+
+            <!-- Contenedor Dinámico de Cursos del Ciclo -->
+            <div id="cycle-content" class="bg-slate-50 border border-slate-200 rounded-2xl p-4 sm:p-6 md:p-8">
+                <!-- Se llena dinámicamente con JS -->
+            </div>
+        </div>
+
+        <!-- BANNER DE DESCARGA Y ACCESO AL SIGA U -->
+        <div class="bg-gradient-to-r from-slate-900 to-epiam-primary-dark text-white p-5 sm:p-8 rounded-3xl shadow-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-5 sm:gap-6">
+            <div class="max-w-xl">
+                <span class="text-xs uppercase font-bold text-amber-400 tracking-wider">Documento Oficial</span>
+                <h3 class="font-heading text-2xl font-bold mt-1 mb-2">¿Deseas descargar el Plan Curricular Completo?</h3>
+                <p class="text-slate-300 text-xs sm:text-sm">
+                    Incluye todas las sumillas analíticas, prerrequisitos, créditos, horas teóricas/prácticas y competencias por asignatura aprobadas por Consejo Universitario.
+                </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-3 shrink-0">
+                <a href="assets/pdf/malla-curricular-epiam.pdf" download="Malla-Curricular-EPIAM-UNAJMA.pdf" target="_blank"
+                    class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold px-6 py-3 rounded-xl text-sm transition-all flex items-center gap-2 shadow-md">
+                    <i class="fa-solid fa-file-arrow-down"></i> Descargar Plan y Malla (PDF)
+                </a>
+                <a href="https://siga.unajma.edu.pe/" target="_blank" rel="noopener"
+                    class="bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold px-5 py-3 rounded-xl text-sm transition-all flex items-center gap-2">
+                    <i class="fa-solid fa-graduation-cap text-green-400"></i> Consultar en SIGA U
+                </a>
+            </div>
+        </div>
+
+        <!-- SECCIÓN DE REQUISITOS DE GRADUACIÓN Y TITULACIÓN -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-10 sm:mt-12">
+            <div class="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200 shadow-sm flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-certificate"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-slate-900 mb-2">Grado de Bachiller</h3>
+                    <p class="text-slate-600 text-xs sm:text-sm leading-relaxed mb-4">
+                        Aprobación de los 215 créditos de la malla curricular, acreditación de idioma extranjero o lengua nativa (Quechua/Inglés nivel intermedio) y aprobación de un trabajo de investigación.
+                    </p>
+                </div>
+                <div class="pt-4 border-t border-slate-100 text-xs font-bold text-blue-700 flex items-center gap-2">
+                    <i class="fa-solid fa-check"></i> Cumple Ley Universitaria N.° 30220
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200 shadow-sm flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-green-100 text-epiam-primary flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-award"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-slate-900 mb-2">Título de Ingeniero(a) Ambiental</h3>
+                    <p class="text-slate-600 text-xs sm:text-sm leading-relaxed mb-4">
+                        Contar con el grado de Bachiller y sustentar con éxito una Tesis de Investigación o Trabajo de Suficiencia Profesional ante jurado calificador de la Facultad de Ingeniería. Habilita para colegiatura en el CIP.
+                    </p>
+                </div>
+                <div class="pt-4 border-t border-slate-100 text-xs font-bold text-epiam-primary flex items-center gap-2">
+                    <i class="fa-solid fa-graduation-cap"></i> Acreditación Nacional e Internacional
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- FOOTER INSTITUCIONAL -->
+    <footer class="bg-slate-950 text-slate-400 pt-12 pb-8 border-t-4 border-epiam-primary mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row justify-between items-center text-xs text-slate-400 gap-4">
+                <p>&copy; 2026 Escuela Profesional de Ingeniería Ambiental (EPIAM) - UNAJMA.</p>
+                <div class="flex items-center space-x-4">
+                    <a href="index.html" class="hover:text-white transition-colors">Volver al Inicio</a>
+                    <span>&bull;</span>
+                    <a href="laboratorios.html" class="hover:text-white transition-colors">Laboratorios</a>
+                    <span>&bull;</span>
+                    <a href="https://siga.unajma.edu.pe/" target="_blank" rel="noopener" class="text-green-400 hover:underline">SIGA U</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPT DE LA MALLA CURRICULAR (Vanilla JS) -->
+    <script>
+        const curriculumData = {
+            1: {
+                cycleName: "Ciclo I (Primer Semestre)",
+                credits: "22 Créditos",
+                courses: [
+                    { code: "IA-101", name: "Matemática Básica", type: "Estudios Generales", hours: "4 T / 2 P" },
+                    { code: "IA-102", name: "Química General e Inorgánica", type: "Ciencias Básicas", hours: "3 T / 2 P" },
+                    { code: "IA-103", name: "Biología General", type: "Ciencias Básicas", hours: "3 T / 2 P" },
+                    { code: "IA-104", name: "Introducción a la Ingeniería Ambiental", type: "Especialidad", hours: "2 T / 2 P" },
+                    { code: "IA-105", name: "Técnicas de Aprendizaje Universitario", type: "Estudios Generales", hours: "2 T / 0 P" },
+                    { code: "IA-106", name: "Comunicación y Lenguaje", type: "Estudios Generales", hours: "2 T / 2 P" }
+                ]
+            },
+            2: {
+                cycleName: "Ciclo II (Segundo Semestre)",
+                credits: "21 Créditos",
+                courses: [
+                    { code: "IA-201", name: "Química Orgánica", type: "Ciencias Básicas", hours: "3 T / 2 P" },
+                    { code: "IA-202", name: "Cálculo Diferencial e Integral I", type: "Ciencias Básicas", hours: "4 T / 2 P" },
+                    { code: "IA-203", name: "Geología y Geomorfología", type: "Especialidad", hours: "3 T / 2 P" },
+                    { code: "IA-204", name: "Dibujo de Ingeniería y CAD", type: "Ingeniería Básica", hours: "2 T / 2 P" },
+                    { code: "IA-205", name: "Realidad Nacional e Interculturalidad", type: "Estudios Generales", hours: "2 T / 0 P" },
+                    { code: "IA-206", name: "Ecología General", type: "Especialidad", hours: "3 T / 2 P" }
+                ]
+            },
+            3: {
+                cycleName: "Ciclo III (Tercer Semestre)",
+                credits: "22 Créditos",
+                courses: [
+                    { code: "IA-301", name: "Bioquímica Ambiental", type: "Ciencias Básicas", hours: "3 T / 2 P" },
+                    { code: "IA-302", name: "Física I (Mecánica y Ondas)", type: "Ciencias Básicas", hours: "3 T / 2 P" },
+                    { code: "IA-303", name: "Cálculo II", type: "Ciencias Básicas", hours: "4 T / 2 P" },
+                    { code: "IA-304", name: "Estadística y Probabilidades", type: "Ciencias Básicas", hours: "3 T / 2 P" },
+                    { code: "IA-305", name: "Edafología y Conservación de Suelos", type: "Especialidad", hours: "3 T / 2 P" },
+                    { code: "IA-306", name: "Balance de Materia y Energía", type: "Ingeniería Básica", hours: "3 T / 2 P" }
+                ]
+            },
+            4: {
+                cycleName: "Ciclo IV (Cuarto Semestre)",
+                credits: "22 Créditos",
+                courses: [
+                    { code: "IA-401", name: "Físico-Química Ambiental", type: "Ciencias Básicas", hours: "3 T / 2 P" },
+                    { code: "IA-402", name: "Física II (Electromagnetismo y Termodinámica)", type: "Ciencias Básicas", hours: "3 T / 2 P" },
+                    { code: "IA-403", name: "Cálculo III (Multivariable)", type: "Ciencias Básicas", hours: "4 T / 2 P" },
+                    { code: "IA-404", name: "Microbiología Ambiental", type: "Especialidad", hours: "3 T / 2 P" },
+                    { code: "IA-405", name: "Meteorología y Climatología", type: "Especialidad", hours: "3 T / 2 P" },
+                    { code: "IA-406", name: "Estadística Inferencial Aplicada", type: "Ingeniería", hours: "2 T / 2 P" }
+                ]
+            },
+            5: {
+                cycleName: "Ciclo V (Quinto Semestre)",
+                credits: "21 Créditos",
+                courses: [
+                    { code: "IA-501", name: "Química Ambiental y Toxicología", type: "Especialidad", hours: "3 T / 2 P" },
+                    { code: "IA-502", name: "Mecánica de Fluidos e Hidráulica", type: "Ingeniería Básica", hours: "3 T / 2 P" },
+                    { code: "IA-503", name: "Legislación y Derecho Ambiental", type: "Gestión", hours: "3 T / 0 P" },
+                    { code: "IA-504", name: "Análisis Químico e Instrumental", type: "Ciencias Básicas", hours: "3 T / 2 P" },
+                    { code: "IA-505", name: "Métodos Numéricos para Ingeniería", type: "Ingeniería Básica", hours: "2 T / 2 P" },
+                    { code: "IA-506", name: "Sociología y Conflictos Socioambientales", type: "Estudios Generales", hours: "2 T / 0 P" }
+                ]
+            },
+            6: {
+                cycleName: "Ciclo VI (Sexto Semestre)",
+                credits: "22 Créditos",
+                courses: [
+                    { code: "IA-601", name: "Hidrología y Gestión Integral de Cuencas", type: "Especialidad", hours: "3 T / 2 P" },
+                    { code: "IA-602", name: "Sistemas de Información Geográfica (SIG)", type: "Especialidad", hours: "2 T / 4 P" },
+                    { code: "IA-603", name: "Contaminación y Remediación de Suelos", type: "Especialidad", hours: "3 T / 2 P" },
+                    { code: "IA-604", name: "Planificación y Ordenamiento Ambiental", type: "Gestión", hours: "3 T / 0 P" },
+                    { code: "IA-605", name: "Topografía y Geodesia Satelital", type: "Ingeniería Básica", hours: "2 T / 4 P" }
+                ]
+            },
+            7: {
+                cycleName: "Ciclo VII (Séptimo Semestre)",
+                credits: "22 Créditos",
+                courses: [
+                    { code: "IA-701", name: "Operaciones y Procesos Unitarios", type: "Ingeniería", hours: "3 T / 2 P" },
+                    { code: "IA-702", name: "Monitoreo y Control de la Calidad del Aire", type: "Especialidad", hours: "3 T / 2 P" },
+                    { code: "IA-703", name: "Gestión Integral de Residuos Sólidos", type: "Especialidad", hours: "3 T / 2 P" },
+                    { code: "IA-704", name: "Contaminación y Tratamiento de Aguas", type: "Especialidad", hours: "3 T / 2 P" },
+                    { code: "IA-705", name: "Sistemas de Gestión Ambiental (ISO 14001)", type: "Gestión", hours: "3 T / 0 P" }
+                ]
+            },
+            8: {
+                cycleName: "Ciclo VIII (Octavo Semestre)",
+                credits: "22 Créditos",
+                courses: [
+                    { code: "IA-801", name: "Evaluación de Impacto Ambiental (EIA)", type: "Especialidad", hours: "3 T / 2 P" },
+                    { code: "IA-802", name: "Ingeniería de Aguas Residuales (PTAR)", type: "Especialidad", hours: "3 T / 2 P" },
+                    { code: "IA-803", name: "Biotecnología y Biorremediación Ambiental", type: "Especialidad", hours: "3 T / 2 P" },
+                    { code: "IA-804", name: "Saneamiento Ambiental Urbano y Rural", type: "Ingeniería", hours: "3 T / 2 P" },
+                    { code: "IA-805", name: "Ética Profesional y Deontología", type: "Estudios Generales", hours: "2 T / 0 P" }
+                ]
+            },
+            9: {
+                cycleName: "Ciclo IX (Noveno Semestre)",
+                credits: "21 Créditos",
+                courses: [
+                    { code: "IA-901", name: "Valoración Económica Ambiental", type: "Especialidad", hours: "3 T / 2 P" },
+                    { code: "IA-902", name: "Seguridad, Salud Ocupacional y Ambiente (SSOMA)", type: "Gestión", hours: "3 T / 0 P" },
+                    { code: "IA-903", name: "Simulación y Modelamiento Ambiental", type: "Especialidad", hours: "2 T / 4 P" },
+                    { code: "IA-904", name: "Tesis I (Metodología de Investigación)", type: "Investigación", hours: "2 T / 4 P" },
+                    { code: "IA-905", name: "Gestión del Riesgo de Desastres y Cambio Climático", type: "Especialidad", hours: "3 T / 0 P" }
+                ]
+            },
+            10: {
+                cycleName: "Ciclo X (Décimo Semestre)",
+                credits: "22 Créditos",
+                courses: [
+                    { code: "IA-1001", name: "Minería, Energía y Medio Ambiente", type: "Especialidad", hours: "3 T / 2 P" },
+                    { code: "IA-1002", name: "Sistemas Integrados de Gestión (HSEQ)", type: "Gestión", hours: "3 T / 0 P" },
+                    { code: "IA-1003", name: "Auditoría, Peritaje y Fiscalización Ambiental", type: "Gestión / Fiscalización", hours: "3 T / 2 P" },
+                    { code: "IA-1004", name: "Formulación y Evaluación de Proyectos Ambientales", type: "Ingeniería", hours: "3 T / 2 P" },
+                    { code: "IA-1005", name: "Tesis II (Ejecución y Sustentación)", type: "Investigación", hours: "2 T / 4 P" }
+                ]
+            }
+        };
+
+        function changeCycle(cycleNum) {
+            document.querySelectorAll('.cycle-tab').forEach((tab, index) => {
+                if ((index + 1) === cycleNum) {
+                    tab.classList.remove('bg-slate-100', 'text-slate-700', 'hover:bg-green-100');
+                    tab.classList.add('bg-epiam-primary', 'text-white', 'shadow-md');
+                } else {
+                    tab.classList.remove('bg-epiam-primary', 'text-white', 'shadow-md');
+                    tab.classList.add('bg-slate-100', 'text-slate-700', 'hover:bg-green-100');
+                }
+            });
+
+            const data = curriculumData[cycleNum];
+            const container = document.getElementById('cycle-content');
+
+            let coursesHtml = '';
+            data.courses.forEach(c => {
+                let badgeColor = "bg-green-100 text-green-800 border-green-200";
+                if (c.type.includes("Ciencias")) badgeColor = "bg-blue-100 text-blue-800 border-blue-200";
+                if (c.type.includes("Gestión")) badgeColor = "bg-amber-100 text-amber-800 border-amber-200";
+                if (c.type.includes("Investigación")) badgeColor = "bg-purple-100 text-purple-800 border-purple-200";
+
+                coursesHtml += `
+                    <div class="p-4 rounded-xl bg-white border border-slate-200 shadow-sm hover:border-epiam-primary transition-all flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-2">
+                                <span class="text-xs font-mono font-bold text-slate-500">${c.code}</span>
+                                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full border ${badgeColor}">${c.type}</span>
+                            </div>
+                            <h4 class="font-heading font-bold text-slate-900 text-sm leading-snug">${c.name}</h4>
+                        </div>
+                        <div class="mt-3 pt-3 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+                            <span><i class="fa-regular fa-clock mr-1 text-slate-400"></i> ${c.hours}</span>
+                            <span class="text-green-700 font-semibold text-[11px]"><i class="fa-solid fa-check-circle"></i> Aprobado SUNEDU</span>
+                        </div>
+                    </div>
+                `;
+            });
+
+            container.innerHTML = `
+                <div>
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6 pb-4 border-b border-slate-200">
+                        <div>
+                            <h3 class="font-heading font-bold text-2xl text-slate-900">${data.cycleName}</h3>
+                            <p class="text-xs text-slate-500 mt-0.5">Asignaturas de formación profesional y prácticas de laboratorio</p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="bg-amber-100 text-amber-800 text-xs font-bold px-3 py-1 rounded-full border border-amber-200">
+                                <i class="fa-solid fa-graduation-cap mr-1"></i> ${data.credits}
+                            </span>
+                            <span class="bg-green-100 text-green-800 text-xs font-bold px-3 py-1 rounded-full border border-green-200">
+                                <i class="fa-solid fa-calendar-check mr-1"></i> Semestre Regular
+                            </span>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                        ${coursesHtml}
+                    </div>
+                </div>
+            `;
+        }
+
+        // Toggle menú móvil
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            if (mobileMenu.classList.contains('hidden')) {
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars');
+            } else {
+                menuIcon.classList.remove('fa-bars');
+                menuIcon.classList.add('fa-xmark');
+            }
+        });
+
+        document.addEventListener('DOMContentLoaded', () => {
+            changeCycle(1);
+        });
+    </script>
+
+    <!-- Chatbot Script -->
+    <script src="chatbot/chatbot.js"></script>
+</body>
+
+</html>
+

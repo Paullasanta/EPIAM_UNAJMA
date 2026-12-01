@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es-PE" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Infraestructura académica y Centro de Cómputo con software Autodesk de la Escuela Profesional de Ingeniería Ambiental (EPIAM) - Universidad Nacional José María Arguedas (UNAJMA), Campus Santa Rosa.">
+    <title>Infraestructura y Centro de Cómputo | EPIAM - UNAJMA</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome 6 Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Chatbot Styles -->
+    <link rel="stylesheet" href="chatbot/chatbot.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'epiam': {
+                            'primary': '#15803d',
+                            'primary-dark': '#0f5127',
+                            'primary-light': '#22c55e',
+                            'secondary': '#0ea5e9',
+                            'accent': '#f59e0b',
+                            'dark': '#0b1320',
+                            'surface': '#111b2b',
+                            'light-bg': '#f8fafc',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Outfit', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="font-sans bg-slate-50 text-slate-800 antialiased selection:bg-epiam-primary selection:text-white">
+
+    <!-- 1. TOP BAR INSTITUCIONAL -->
+    <header class="bg-slate-900 text-slate-300 text-xs py-2 px-4 sm:px-6 lg:px-8 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+            <div class="flex items-center space-x-4">
+                <span class="flex items-center gap-1.5 font-medium text-slate-300">
+                    <i class="fa-solid fa-building-columns text-amber-400"></i> Universidad Nacional José María Arguedas
+                </span>
+                <span class="hidden md:inline text-slate-600">|</span>
+                <span class="hidden md:flex items-center gap-1.5 text-green-400 font-semibold">
+                    <i class="fa-solid fa-location-dot"></i> Campus Santa Rosa
+                </span>
+            </div>
+
+            <!-- Accesos Rápidos -->
+            <div class="flex items-center gap-4 font-medium">
+                <a href="https://siga.unajma.edu.pe/" target="_blank" rel="noopener" class="hover:text-white transition-colors">
+                    <i class="fa-solid fa-graduation-cap text-green-400 mr-1"></i> SIGA U
+                </a>
+                <a href="https://admision.unajma.edu.pe/" target="_blank" rel="noopener" class="text-amber-400 hover:text-amber-300 transition-colors">
+                    Admisión UNAJMA
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. NAVBAR PRINCIPAL -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logotipo -->
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <img src="assets/imagenes/Logo_EPIAM.png" alt="Logo EPIAM"
+                        class="h-10 w-auto rounded object-contain shadow-sm group-hover:scale-105 transition-transform duration-300">
+                    <div>
+                        <span class="font-heading font-black text-xl tracking-tight text-slate-900 group-hover:text-epiam-primary transition-colors">EPIAM</span>
+                        <p class="text-[10px] uppercase font-bold tracking-wider text-slate-500">Ingeniería Ambiental</p>
+                    </div>
+                </a>
+
+                <!-- Enlaces Desktop con Dropdowns -->
+                <div class="hidden lg:flex items-center gap-1 font-medium text-sm text-slate-700">
+                    <a href="index.html" class="px-3 py-2 rounded-lg hover:bg-green-50 hover:text-epiam-primary transition-colors">
+                        Inicio
+                    </a>
+
+                    <a href="atributos.html" class="px-3 py-2 rounded-lg hover:bg-green-50 hover:text-epiam-primary transition-colors">
+                        Perfil y Atributos
+                    </a>
+                    <a href="malla.html" class="px-3 py-2 rounded-lg hover:bg-green-50 hover:text-epiam-primary transition-colors">
+                        Malla Curricular
+                    </a>
+                    <a href="investigacion.html" class="px-3 py-2 rounded-lg hover:bg-green-50 hover:text-epiam-primary transition-colors">
+                        Investigación
+                    </a>
+                    <a href="laboratorios.html" class="px-3 py-2 rounded-lg bg-green-50 text-epiam-primary font-bold">
+                        Infraestructura
+                    </a>
+                    <a href="index.html#docentes" class="px-3 py-2 rounded-lg hover:bg-green-50 hover:text-epiam-primary transition-colors">
+                        Docentes
+                    </a>
+                    <a href="index.html#contacto" class="px-3 py-2 rounded-lg hover:bg-green-50 hover:text-epiam-primary transition-colors">
+                        Contacto
+                    </a>
+                </div>
+
+                <!-- Botón Menú Mobile -->
+                <button id="mobile-menu-btn" aria-label="Menú móvil"
+                    class="lg:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100 focus:outline-none">
+                    <i class="fa-solid fa-bars text-xl" id="menu-icon"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menú Móvil -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 py-4 space-y-2 shadow-xl">
+            <a href="index.html" class="block px-3 py-2 rounded-lg text-slate-700 font-semibold text-sm hover:bg-slate-100">
+                <i class="fa-solid fa-house w-5 text-slate-400"></i> Inicio
+            </a>
+            <a href="atributos.html" class="block px-3 py-2 rounded-lg text-slate-700 font-semibold text-sm hover:bg-slate-100">
+                <i class="fa-solid fa-star w-5 text-slate-400"></i> Perfil y Atributos
+            </a>
+            <a href="malla.html" class="block px-3 py-2 rounded-lg text-slate-700 font-semibold text-sm hover:bg-slate-100">
+                <i class="fa-solid fa-graduation-cap w-5 text-slate-400"></i> Malla Curricular
+            </a>
+            <a href="investigacion.html" class="block px-3 py-2 rounded-lg text-slate-700 font-semibold text-sm hover:bg-slate-100">
+                <i class="fa-solid fa-flask w-5 text-slate-400"></i> Líneas de Investigación
+            </a>
+            <a href="laboratorios.html" class="block px-3 py-2 rounded-lg bg-green-50 text-epiam-primary font-bold text-sm">
+                <i class="fa-solid fa-desktop w-5 text-epiam-primary"></i> Infraestructura y Cómputo
+            </a>
+            <a href="index.html#contacto" class="block px-3 py-2 rounded-lg text-slate-700 font-semibold text-sm hover:bg-slate-100">
+                <i class="fa-solid fa-location-dot w-5 text-slate-400"></i> Contacto
+            </a>
+        </div>
+    </nav>
+
+    <!-- BREADCRUMB -->
+    <div class="bg-white border-b border-slate-200 py-3 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto flex items-center gap-2 text-xs text-slate-500">
+            <a href="index.html" class="hover:text-epiam-primary transition-colors flex items-center gap-1">
+                <i class="fa-solid fa-house"></i> Inicio
+            </a>
+            <i class="fa-solid fa-chevron-right text-[9px] text-slate-400"></i>
+            <span class="text-slate-400">Instalaciones</span>
+            <i class="fa-solid fa-chevron-right text-[9px] text-slate-400"></i>
+            <span class="text-epiam-primary font-bold">Infraestructura y Centro de Cómputo</span>
+        </div>
+    </div>
+
+    <!-- HERO HEADER DEL MÓDULO -->
+    <section class="bg-gradient-to-br from-slate-900 via-slate-900 to-epiam-primary-dark text-white py-14 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
+                <div class="max-w-2xl">
+                    <span class="inline-flex items-center gap-2 bg-green-500/20 text-green-300 text-xs font-bold px-3 py-1 rounded-full border border-green-500/30 mb-3">
+                        <i class="fa-solid fa-building"></i> Sede Oficial • Campus Santa Rosa
+                    </span>
+                    <h1 class="font-heading text-3xl sm:text-5xl font-extrabold text-white leading-tight mb-4">
+                        Infraestructura Académica y Tecnológica
+                    </h1>
+                    <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                        La formación de la EPIAM se desarrolla en el **Campus Santa Rosa** (Talavera, Andahuaylas), contando con aulas equipadas y un moderno **Centro de Cómputo** con licencias de software de ingeniería y diseño ambiental como la suite de **Autodesk**.
+                    </p>
+                </div>
+
+                <!-- Resumen -->
+                <div class="grid grid-cols-2 gap-3 shrink-0">
+                    <div class="bg-white/10 backdrop-blur-sm p-4 rounded-2xl border border-white/15 text-center">
+                        <div class="font-heading font-black text-2xl sm:text-3xl text-amber-400">Autodesk</div>
+                        <div class="text-[11px] text-slate-300 uppercase tracking-wider font-semibold">Software Especializado</div>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-sm p-4 rounded-2xl border border-white/15 text-center">
+                        <div class="font-heading font-black text-2xl sm:text-3xl text-green-400">Santa Rosa</div>
+                        <div class="text-[11px] text-slate-300 uppercase tracking-wider font-semibold">Campus Oficial</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CUERPO PRINCIPAL DEL MÓDULO -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-10">
+
+        <!-- TARJETA PRINCIPAL: CENTRO DE CÓMPUTO -->
+        <div class="bg-white rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-sm flex flex-col lg:flex-row items-center gap-8">
+            <div class="w-full lg:w-1/2">
+                <div class="w-16 h-16 rounded-2xl bg-blue-100 text-blue-700 flex items-center justify-center text-3xl mb-5 shadow-sm">
+                    <i class="fa-solid fa-desktop"></i>
+                </div>
+                <span class="text-xs uppercase font-extrabold tracking-wider text-blue-700 bg-blue-50 px-3 py-1 rounded-md border border-blue-200">
+                    Tecnología y Modelamiento
+                </span>
+                <h2 class="font-heading text-2xl sm:text-3xl font-bold text-slate-900 mt-3 mb-4">
+                    Centro de Cómputo Especializado
+                </h2>
+                <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                    Equipado con estaciones de trabajo de alto rendimiento destinadas al aprendizaje práctico de herramientas informáticas aplicadas a la ingeniería ambiental: modelamiento de proyectos, diseño de obras sanitarias, planos topográficos y sistemas de información geográfica.
+                </p>
+                <div class="space-y-2.5 text-xs text-slate-600">
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-check-circle text-green-600"></i>
+                        <span>Programas y licencias de la suite oficial de <strong>Autodesk</strong> (AutoCAD, Civil 3D).</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-check-circle text-green-600"></i>
+                        <span>Modelamiento hidrológico, cartografía y teledetección ambiental.</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-check-circle text-green-600"></i>
+                        <span>Acceso para prácticas guiadas, asignaturas de especialidad y desarrollo de tesis.</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="w-full lg:w-1/2 bg-slate-900 text-white rounded-2xl p-6 sm:p-8 flex flex-col justify-between">
+                <div>
+                    <span class="text-xs uppercase font-bold text-amber-400 tracking-wider">Campus Santa Rosa</span>
+                    <h3 class="font-heading text-xl font-bold mt-1 mb-3">Ubicación y Sede Oficial</h3>
+                    <p class="text-slate-300 text-xs sm:text-sm leading-relaxed mb-6">
+                        La Escuela Profesional de Ingeniería Ambiental concentra sus actividades académicas, administrativas y de cómputo en el Campus Santa Rosa, Distrito de Talavera, provincia de Andahuaylas.
+                    </p>
+                </div>
+                <div class="pt-4 border-t border-slate-800 flex items-center justify-between text-xs text-slate-400">
+                    <span><i class="fa-solid fa-location-dot text-amber-400 mr-1.5"></i> Talavera, Andahuaylas</span>
+                    <a href="index.html#contacto" class="text-green-400 hover:underline font-bold">Ver mapa y contacto &rarr;</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- NOTA INFORMATIVA INSTITUCIONAL -->
+        <div class="bg-gradient-to-r from-emerald-50 to-green-100/60 rounded-2xl p-6 border border-emerald-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-4">
+                <div class="w-12 h-12 rounded-xl bg-epiam-primary text-white flex items-center justify-center text-xl shrink-0">
+                    <i class="fa-solid fa-circle-info"></i>
+                </div>
+                <div>
+                    <h4 class="font-heading font-bold text-slate-900 text-base">Plan de Desarrollo e Infraestructura</h4>
+                    <p class="text-xs text-slate-600 mt-0.5">
+                        La EPIAM y las autoridades universitarias continúan con las gestiones institucionales y técnicas para el acondicionamiento e implementación progresiva de futuros ambientes especializados y convenios interinstitucionales de investigación.
+                    </p>
+                </div>
+            </div>
+            <a href="investigacion.html" class="px-5 py-2.5 bg-epiam-primary hover:bg-epiam-primary-dark text-white font-bold text-xs rounded-xl transition-all shadow-sm shrink-0">
+                Ver Líneas I+D+i
+            </a>
+        </div>
+
+    </main>
+
+    <!-- FOOTER INSTITUCIONAL -->
+    <footer class="bg-slate-950 text-slate-400 pt-12 pb-8 border-t-4 border-epiam-primary mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row justify-between items-center text-xs text-slate-400 gap-4">
+                <p>&copy; 2026 Escuela Profesional de Ingeniería Ambiental (EPIAM) - UNAJMA.</p>
+                <div class="flex items-center space-x-4">
+                    <a href="index.html" class="hover:text-white transition-colors">Volver al Inicio</a>
+                    <span>&bull;</span>
+                    <a href="malla.html" class="hover:text-white transition-colors">Malla Curricular</a>
+                    <span>&bull;</span>
+                    <a href="https://siga.unajma.edu.pe/" target="_blank" rel="noopener" class="text-green-400 hover:underline">SIGA U</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPT MENÚ MÓVIL -->
+    <script>
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        if (menuBtn && mobileMenu) {
+            menuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+                if (mobileMenu.classList.contains('hidden')) {
+                    menuIcon.classList.remove('fa-xmark');
+                    menuIcon.classList.add('fa-bars');
+                } else {
+                    menuIcon.classList.remove('fa-bars');
+                    menuIcon.classList.add('fa-xmark');
+                }
+            });
+        }
+    </script>
+
+    <!-- Chatbot Script -->
+    <script src="chatbot/chatbot.js"></script>
+</body>
+
+</html>

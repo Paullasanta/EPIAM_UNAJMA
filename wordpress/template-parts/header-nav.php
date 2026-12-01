@@ -17,9 +17,6 @@
                     <a href="#inicio" class="block font-heading font-black text-sm sm:text-base text-slate-900 hover:text-[#00459a] transition-colors leading-tight">
                         Ingeniería Ambiental <span class="text-[#f58634] font-extrabold">EPIAM</span>
                     </a>
-                    <span class="hidden sm:inline-block text-[9px] uppercase font-bold text-emerald-700 bg-emerald-50 px-2 py-0.2 rounded-full border border-emerald-300">
-                        Acreditada SINEACE
-                    </span>
                 </div>
             </div>
 

@@ -9,7 +9,8 @@
     "foto": "fotos/profesores/PROF_ChoqueYudith_DRA.jpg",
     "foto_fallback": "",
     "orcid": "",
-    "activo": true
+    "activo": true,
+    "cv_url": "fotos/profesores/cv_publicos/HOJA DE VIDA - CHOQUE QUISPE YUDITH.pdf"
   },
   {
     "id": 2,
@@ -21,7 +22,8 @@
     "foto": "fotos/profesores/PROF_ReynagaAlexei_MTR.jpg",
     "foto_fallback": "",
     "orcid": "",
-    "activo": true
+    "activo": true,
+    "cv_url": "fotos/profesores/cv_publicos/HOJA DE VIDA - REYNAGA MEDINA ALEXEI.pdf"
   },
   {
     "id": 3,
@@ -33,7 +35,8 @@
     "foto": "fotos/profesores/PROF_ArosteguiEdward_DR.jpg",
     "foto_fallback": "https://epiam.unajma.edu.pe/wp-content/uploads/2026/08/EDWARD-AROSTEGUI-1.png",
     "orcid": "",
-    "activo": true
+    "activo": true,
+    "cv_url": "fotos/profesores/cv_publicos/HOJA DE VIDA - AROSTEGUI LEON EDWARD.pdf"
   },
   {
     "id": 4,
@@ -45,7 +48,8 @@
     "foto": "fotos/profesores/PROF_RodasHerbert_MAG.jpg",
     "foto_fallback": "",
     "orcid": "",
-    "activo": true
+    "activo": true,
+    "cv_url": "fotos/profesores/cv_publicos/HOJA DE VIDA - RODAS CCOPA HERBERT.pdf"
   },
   {
     "id": 5,
@@ -57,7 +61,8 @@
     "foto": "fotos/profesores/PROF_SarmientoSabino_DR.jpg",
     "foto_fallback": "",
     "orcid": "",
-    "activo": true
+    "activo": true,
+    "cv_url": "fotos/profesores/cv_publicos/HOJA DE VIDA - SARMIENTO LUNA SABINO.pdf"
   },
   {
     "id": 6,
@@ -69,7 +74,8 @@
     "foto": "fotos/profesores/PROF_AyuqueJoseCarlos_MTR.jpg",
     "foto_fallback": "",
     "orcid": "",
-    "activo": true
+    "activo": true,
+    "cv_url": "fotos/profesores/cv_publicos/HOJA DE VIDA - AYUQUE ROJAS JOSE CARLOS.pdf"
   },
   {
     "id": 7,
@@ -81,7 +87,8 @@
     "foto": "fotos/profesores/PROF_AbollanedaBryan_MSc.jpg",
     "foto_fallback": "https://epiam.unajma.edu.pe/wp-content/uploads/2026/08/BRYAN-ABOLLANEDA.jpg",
     "orcid": "",
-    "activo": true
+    "activo": true,
+    "cv_url": "fotos/profesores/cv_publicos/HOJA DE VIDA - ABOLLANEDA ALTAMIRANO BRYAN JEFFERSON.pdf"
   },
   {
     "id": 8,
@@ -93,7 +100,8 @@
     "foto": "fotos/profesores/PROF_TerresJuanCarlos_MTR.jpg",
     "foto_fallback": "",
     "orcid": "",
-    "activo": true
+    "activo": true,
+    "cv_url": ""
   },
   {
     "id": 9,
@@ -105,7 +113,8 @@
     "foto": "fotos/profesores/PROF_VargasFelix_MTR.jpg",
     "foto_fallback": "",
     "orcid": "",
-    "activo": true
+    "activo": true,
+    "cv_url": "fotos/profesores/cv_publicos/HOJA DE VIDA - VARGAS CASTILLA FÉLIX.pdf"
   },
   {
     "id": 10,
@@ -117,6 +126,7 @@
     "foto": "fotos/profesores/PROF_CallaYaneth_MTRA.jpg",
     "foto_fallback": "",
     "orcid": "",
-    "activo": true
+    "activo": true,
+    "cv_url": "fotos/profesores/cv_publicos/HOJA DE VIDA - CALLA CHUMPISUCA YANETH ROXANA.pdf"
   }
 ]

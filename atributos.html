@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="es-PE" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Perfil Profesional, Competencias Clave y Atributos del Graduado de la Escuela Profesional de Ingeniería Ambiental (EPIAM) - Universidad Nacional José María Arguedas (UNAJMA).">
+    <title>Perfil Profesional y Atributos del Graduado | EPIAM - UNAJMA</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome 6 Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Chatbot Styles -->
+    <link rel="stylesheet" href="chatbot/chatbot.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'epiam': {
+                            'primary': '#15803d',
+                            'primary-dark': '#0f5127',
+                            'primary-light': '#22c55e',
+                            'secondary': '#0ea5e9',
+                            'accent': '#f59e0b',
+                            'dark': '#0b1320',
+                            'surface': '#111b2b',
+                            'light-bg': '#f8fafc',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Outfit', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="font-sans bg-slate-50 text-slate-800 antialiased selection:bg-epiam-primary selection:text-white">
+
+    <!-- 1. TOP BAR INSTITUCIONAL -->
+    <header class="bg-slate-900 text-slate-300 text-xs py-2 px-4 sm:px-6 lg:px-8 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+            <div class="flex items-center space-x-4">
+                <span class="flex items-center gap-1.5 font-medium text-slate-300">
+                    <i class="fa-solid fa-building-columns text-amber-400"></i> Universidad Nacional José María Arguedas
+                </span>
+                <span class="hidden md:inline text-slate-600">|</span>
+                <span class="hidden md:flex items-center gap-1.5 text-green-400 font-semibold">
+                    <i class="fa-solid fa-location-dot"></i> Campus Santa Rosa
+                </span>
+            </div>
+
+            <!-- Accesos Rápidos -->
+            <div class="flex items-center gap-4 font-medium">
+                <a href="https://siga.unajma.edu.pe/" target="_blank" rel="noopener"
+                    class="hover:text-white transition-colors">
+                    <i class="fa-solid fa-graduation-cap text-green-400 mr-1"></i> SIGA U
+                </a>
+                <a href="https://admision.unajma.edu.pe/" target="_blank" rel="noopener"
+                    class="text-amber-400 hover:text-amber-300 transition-colors">
+                    Admisión UNAJMA
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. NAVBAR PRINCIPAL -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logotipos Institucionales UNAJMA y EPIAM -->
+                <a href="index.html" class="flex items-center gap-2.5 sm:gap-3 group">
+                    <img src="assets/imagenes/unajma-logo.png" alt="Logo UNAJMA"
+                        class="h-10 sm:h-11 w-auto object-contain group-hover:scale-105 transition-transform duration-300">
+                    <div class="h-8 w-[1px] bg-slate-300 hidden sm:block"></div>
+                    <img src="assets/imagenes/Logo_EPIAM.png" alt="Logo EPIAM"
+                        class="h-10 sm:h-11 w-auto rounded object-contain shadow-sm group-hover:scale-105 transition-transform duration-300">
+                    <div>
+                        <span
+                            class="font-heading font-black text-lg sm:text-xl tracking-tight text-slate-900 group-hover:text-epiam-primary transition-colors">EPIAM</span>
+                        <p class="text-[9px] sm:text-[10px] uppercase font-bold tracking-wider text-slate-500">
+                            Ingeniería Ambiental</p>
+                    </div>
+                </a>
+
+                <!-- Enlaces Desktop con Dropdowns -->
+                <div class="hidden lg:flex items-center gap-1 font-medium text-sm text-slate-700">
+                    <a href="index.html"
+                        class="px-3 py-2 rounded-lg hover:bg-green-50 hover:text-epiam-primary transition-colors">
+                        Inicio
+                    </a>
+
+                    <!-- Dropdown Nosotros -->
+                    <div class="relative group">
+                        <button
+                            class="px-3 py-2 rounded-lg bg-green-50 text-epiam-primary font-bold flex items-center gap-1.5 focus:outline-none">
+                            <span>Nosotros</span>
+                            <i
+                                class="fa-solid fa-chevron-down text-[10px] text-epiam-primary group-hover:rotate-180 transition-transform duration-200"></i>
+                        </button>
+                        <div class="absolute left-0 top-full pt-1.5 hidden group-hover:block w-64 z-50">
+                            <div
+                                class="bg-white rounded-2xl shadow-xl border border-slate-200/80 p-2 space-y-1 animate-fade-in backdrop-blur-md">
+                                <a href="index.html#nosotros"
+                                    class="flex items-start gap-2.5 p-2 rounded-xl hover:bg-slate-50 transition-colors">
+                                    <div
+                                        class="w-8 h-8 rounded-lg bg-green-100 text-epiam-primary flex items-center justify-center shrink-0 mt-0.5 text-xs">
+                                        <i class="fa-solid fa-university"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-xs font-bold text-slate-900">Misión y Visión</div>
+                                        <div class="text-[11px] text-slate-500">Compromiso arguediano</div>
+                                    </div>
+                                </a>
+                                <a href="atributos.html"
+                                    class="flex items-start gap-2.5 p-2 rounded-xl bg-green-50/70 text-epiam-primary transition-colors">
+                                    <div
+                                        class="w-8 h-8 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center shrink-0 mt-0.5 text-xs">
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-xs font-bold text-epiam-primary">Perfil y Atributos (11)</div>
+                                        <div class="text-[11px] text-slate-500">Campo laboral y acreditación</div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dropdown Académico -->
+                    <div class="relative group">
+                        <button
+                            class="px-3 py-2 rounded-lg hover:bg-green-50 hover:text-epiam-primary transition-colors flex items-center gap-1.5 focus:outline-none">
+                            <span>Académico</span>
+                            <i
+                                class="fa-solid fa-chevron-down text-[10px] text-slate-400 group-hover:text-epiam-primary group-hover:rotate-180 transition-transform duration-200"></i>
+                        </button>
+                        <div class="absolute left-0 top-full pt-1.5 hidden group-hover:block w-72 z-50">
+                            <div
+                                class="bg-white rounded-2xl shadow-xl border border-slate-200/80 p-2 space-y-1 animate-fade-in backdrop-blur-md">
+                                <a href="malla.html"
+                                    class="flex items-start gap-2.5 p-2 rounded-xl hover:bg-slate-50 transition-colors">
+                                    <div
+                                        class="w-8 h-8 rounded-lg bg-green-100 text-epiam-primary flex items-center justify-center shrink-0 mt-0.5 text-xs">
+                                        <i class="fa-solid fa-graduation-cap"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-xs font-bold text-slate-900">Malla Curricular Oficial</div>
+                                        <div class="text-[11px] text-slate-500">10 ciclos interactivos</div>
+                                    </div>
+                                </a>
+                                <a href="laboratorios.html"
+                                    class="flex items-start gap-2.5 p-2 rounded-xl hover:bg-slate-50 transition-colors">
+                                    <div
+                                        class="w-8 h-8 rounded-lg bg-blue-100 text-blue-700 flex items-center justify-center shrink-0 mt-0.5 text-xs">
+                                        <i class="fa-solid fa-flask-vial"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-xs font-bold text-slate-900">Laboratorios Especializados</div>
+                                        <div class="text-[11px] text-slate-500">6 centros en 2 campus</div>
+                                    </div>
+                                </a>
+                                <a href="investigacion.html"
+                                    class="flex items-start gap-2.5 p-2 rounded-xl hover:bg-slate-50 transition-colors">
+                                    <div
+                                        class="w-8 h-8 rounded-lg bg-purple-100 text-purple-700 flex items-center justify-center shrink-0 mt-0.5 text-xs">
+                                        <i class="fa-solid fa-flask"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-xs font-bold text-slate-900">Líneas de Investigación</div>
+                                        <div class="text-[11px] text-slate-500">6 ejes I+D+i oficiales</div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="index.html#docentes"
+                        class="px-3 py-2 rounded-lg hover:bg-green-50 hover:text-epiam-primary transition-colors">Docentes</a>
+                    <a href="index.html#novedades"
+                        class="px-3 py-2 rounded-lg hover:bg-green-50 hover:text-epiam-primary transition-colors">Avisos</a>
+                    <a href="index.html#contacto"
+                        class="px-3 py-2 rounded-lg hover:bg-green-50 hover:text-epiam-primary transition-colors">Contacto</a>
+
+                    <div class="pl-2 ml-2 border-l border-slate-200 flex items-center gap-2">
+                        <a href="assets/pdf/BROCHURE-EPIAM_2026.pdf" download="BROCHURE-EPIAM_2026.pdf" target="_blank"
+                            class="inline-flex items-center gap-1.5 bg-amber-500 hover:bg-amber-600 text-slate-900 px-3 py-1.5 rounded-lg text-xs font-bold transition-colors shadow-sm">
+                            <i class="fa-solid fa-file-pdf text-red-700"></i> Brochure
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Botón Menú Mobile -->
+                <button id="mobile-menu-btn" aria-label="Menú móvil"
+                    class="lg:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100 focus:outline-none">
+                    <i class="fa-solid fa-bars text-xl" id="menu-icon"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menú Móvil -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 py-4 space-y-2 shadow-xl">
+            <a href="index.html"
+                class="block px-3 py-2 rounded-lg text-slate-700 font-semibold text-sm hover:bg-slate-100">
+                <i class="fa-solid fa-house w-5 text-slate-400"></i> Inicio
+            </a>
+            <a href="atributos.html"
+                class="block px-3 py-2 rounded-lg bg-green-50 text-epiam-primary font-bold text-sm">
+                <i class="fa-solid fa-star w-5 text-epiam-primary"></i> Perfil y Atributos del Graduado
+            </a>
+            <a href="malla.html"
+                class="block px-3 py-2 rounded-lg text-slate-700 font-semibold text-sm hover:bg-slate-100">
+                <i class="fa-solid fa-graduation-cap w-5 text-slate-400"></i> Malla Curricular Oficial
+            </a>
+            <a href="laboratorios.html"
+                class="block px-3 py-2 rounded-lg text-slate-700 font-semibold text-sm hover:bg-slate-100">
+                <i class="fa-solid fa-microscope w-5 text-slate-400"></i> Laboratorios
+            </a>
+            <a href="index.html#docentes"
+                class="block px-3 py-2 rounded-lg text-slate-700 font-semibold text-sm hover:bg-slate-100">
+                <i class="fa-solid fa-chalkboard-user w-5 text-slate-400"></i> Plana Docente
+            </a>
+            <a href="index.html#novedades"
+                class="block px-3 py-2 rounded-lg text-slate-700 font-semibold text-sm hover:bg-slate-100">
+                <i class="fa-solid fa-bullhorn w-5 text-slate-400"></i> Avisos y Noticias
+            </a>
+            <a href="index.html#contacto"
+                class="block px-3 py-2 rounded-lg text-slate-700 font-semibold text-sm hover:bg-slate-100">
+                <i class="fa-solid fa-location-dot w-5 text-slate-400"></i> Contacto
+            </a>
+        </div>
+    </nav>
+
+    <!-- BREADCRUMB -->
+    <div class="bg-white border-b border-slate-200 py-3 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto flex items-center gap-2 text-xs text-slate-500">
+            <a href="index.html" class="hover:text-epiam-primary transition-colors flex items-center gap-1">
+                <i class="fa-solid fa-house"></i> Inicio
+            </a>
+            <i class="fa-solid fa-chevron-right text-[9px] text-slate-400"></i>
+            <span class="text-slate-400">Formación Académica</span>
+            <i class="fa-solid fa-chevron-right text-[9px] text-slate-400"></i>
+            <span class="text-epiam-primary font-bold">Perfil Profesional y Atributos</span>
+        </div>
+    </div>
+
+    <!-- HERO HEADER DEL MÓDULO -->
+    <section
+        class="bg-gradient-to-br from-slate-900 via-slate-900 to-epiam-primary-dark text-white py-12 sm:py-16 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
+                <div class="max-w-2xl">
+                    <h1 class="font-heading text-3xl sm:text-5xl font-extrabold text-white leading-tight mb-4">
+                        Perfil Profesional y Atributos del Graduado
+                    </h1>
+                    <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-6">
+                        Conoce en qué se desempeña un Ingeniero Ambiental formado en la UNAJMA, los Objetivos
+                        Educacionales del Programa y los 11 atributos oficiales que garantizan estándares
+                        internacionales de excelencia.
+                    </p>
+                    <div class="flex flex-wrap items-center gap-3">
+                        <a href="assets/pdf/Atributos-del-graduado-1-1.pdf" download="Atributos-del-graduado-EPIAM.pdf"
+                            target="_blank"
+                            class="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl shadow-lg transition-all hover:scale-105">
+                            <i class="fa-solid fa-file-pdf text-red-700"></i> Descargar Atributos del Graduado (PDF)
+                        </a>
+                        <a href="assets/pdf/OBJETIVOS-EDUCACIONALES-DEL-PROGRAMA-INGENIERIA-AMBIENTAL.pdf"
+                            download="Objetivos-Educacionales-EPIAM.pdf" target="_blank"
+                            class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-xl border border-white/20 transition-all">
+                            <i class="fa-solid fa-bullseye text-green-300"></i> Objetivos Educacionales (PDF)
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Tarjetas resumen de métricas clave -->
+                <div class="grid grid-cols-3 gap-3 shrink-0">
+                    <div class="bg-white/10 backdrop-blur-sm p-4 rounded-2xl border border-white/15 text-center">
+                        <div class="font-heading font-black text-2xl sm:text-3xl text-amber-400">11</div>
+                        <div class="text-[10px] sm:text-[11px] text-slate-300 uppercase tracking-wider font-semibold">
+                            Atributos</div>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-sm p-4 rounded-2xl border border-white/15 text-center">
+                        <div class="font-heading font-black text-2xl sm:text-3xl text-green-400">5</div>
+                        <div class="text-[10px] sm:text-[11px] text-slate-300 uppercase tracking-wider font-semibold">
+                            Objetivos OE</div>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-sm p-4 rounded-2xl border border-white/15 text-center">
+                        <div class="font-heading font-black text-2xl sm:text-3xl text-sky-400">CIP</div>
+                        <div class="text-[10px] sm:text-[11px] text-slate-300 uppercase tracking-wider font-semibold">
+                            Colegiable</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CUERPO PRINCIPAL DEL MÓDULO -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-12">
+
+        <!-- 1. ¿EN QUÉ SE DESEMPEÑA UN INGENIERO AMBIENTAL DE LA UNAJMA? -->
+        <section class="bg-white rounded-3xl p-5 sm:p-8 md:p-12 border border-slate-200/80 shadow-md">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+                <div>
+                    <span
+                        class="text-xs uppercase font-extrabold tracking-wider text-epiam-primary bg-green-50 px-3 py-1 rounded-md">
+                        Perfil Profesional y Campo Laboral
+                    </span>
+                    <h2 class="font-heading text-2xl sm:text-3xl font-extrabold text-slate-900 mt-3 mb-4">
+                        ¿En qué se desempeña un Ingeniero Ambiental de la UNAJMA?
+                    </h2>
+                    <p class="text-slate-600 mb-6 leading-relaxed text-sm sm:text-base">
+                        Nuestros graduados adquieren competencias integrales para diseñar, auditar, modelar y
+                        ejecutar proyectos ambientales en los sectores público, privado, minero, agroindustrial y
+                        organismos de cooperación internacional:
+                    </p>
+
+                    <!-- Ámbitos Laborales -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-6">
+                        <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 flex items-start gap-3">
+                            <div
+                                class="w-8 h-8 rounded-lg bg-green-100 text-green-700 flex items-center justify-center shrink-0 text-sm">
+                                <i class="fa-solid fa-industry"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-800 text-xs sm:text-sm">Minería e Industria</h4>
+                                <p class="text-[11px] text-slate-500">Gestión de efluentes, EIA, cierre de minas y
+                                    auditorías ISO 14001.</p>
+                            </div>
+                        </div>
+
+                        <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 flex items-start gap-3">
+                            <div
+                                class="w-8 h-8 rounded-lg bg-blue-100 text-blue-700 flex items-center justify-center shrink-0 text-sm">
+                                <i class="fa-solid fa-building-ngo"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-800 text-xs sm:text-sm">Sector Público y OEFA</h4>
+                                <p class="text-[11px] text-slate-500">Fiscalización ambiental, MINAM, ANA, SERFOR y
+                                    gobiernos locales.</p>
+                            </div>
+                        </div>
+
+                        <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 flex items-start gap-3">
+                            <div
+                                class="w-8 h-8 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center shrink-0 text-sm">
+                                <i class="fa-solid fa-water"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-800 text-xs sm:text-sm">Recursos Hídricos y PTAR</h4>
+                                <p class="text-[11px] text-slate-500">Diseño y optimización de plantas potabilizadoras y
+                                    de aguas residuales.</p>
+                            </div>
+                        </div>
+
+                        <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 flex items-start gap-3">
+                            <div
+                                class="w-8 h-8 rounded-lg bg-purple-100 text-purple-700 flex items-center justify-center shrink-0 text-sm">
+                                <i class="fa-solid fa-seedling"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-800 text-xs sm:text-sm">Consultoría y Biorremediación
+                                </h4>
+                                <p class="text-[11px] text-slate-500">Recuperación de suelos degradados, biochar y
+                                    economía circular.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bloque Oficial: Objetivos Educacionales del Programa -->
+                    <div class="bg-slate-50 p-4 sm:p-6 rounded-2xl border border-slate-200">
+                        <div
+                            class="flex flex-col sm:flex-row sm:items-center justify-between mb-3 border-b border-slate-200 pb-2 gap-1">
+                            <div>
+                                <span
+                                    class="text-[10px] font-black uppercase tracking-wider text-epiam-primary bg-green-100 px-2.5 py-0.5 rounded-full">
+                                    Oficial • UNAJMA
+                                </span>
+                                <h3 class="font-heading font-extrabold text-slate-900 text-sm sm:text-base mt-1">
+                                    Objetivos Educacionales del Programa (OE)
+                                </h3>
+                            </div>
+                            <span class="text-[10px] text-slate-500 font-medium">Andahuaylas, 30 dic. 2025</span>
+                        </div>
+                        <p class="text-xs text-slate-500 mb-4 italic">
+                            "Año de la recuperación y consolidación de la economía peruana"
+                        </p>
+
+                        <ul class="space-y-3 text-xs text-slate-700">
+                            <li class="flex items-start gap-2.5">
+                                <span
+                                    class="w-5 h-5 rounded-md bg-green-100 text-green-700 flex items-center justify-center shrink-0 text-[10px] font-bold mt-0.5">1</span>
+                                <p><strong>Tecnologías Limpias:</strong> Aplica soluciones innovadoras que prevengan
+                                    y remedien impactos ambientales mediante tecnologías limpias, para mejorar la
+                                    calidad ambiental.</p>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span
+                                    class="w-5 h-5 rounded-md bg-amber-100 text-amber-700 flex items-center justify-center shrink-0 text-[10px] font-bold mt-0.5">2</span>
+                                <p><strong>Sostenibilidad y Resiliencia:</strong> Lidera proyectos de sostenibilidad
+                                    que promuevan prácticas ecoeficientes y gestionen riesgos asociados a fenómenos
+                                    naturales, para contribuir a un futuro más resiliente.</p>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span
+                                    class="w-5 h-5 rounded-md bg-blue-100 text-blue-700 flex items-center justify-center shrink-0 text-[10px] font-bold mt-0.5">3</span>
+                                <p><strong>Investigación Aplicada:</strong> Desarrolla investigaciones aplicadas que
+                                    generen soluciones tecnológicas mediante enfoques innovadores, para resolver
+                                    problemas ambientales como la deforestación, el calentamiento global y la
+                                    contaminación.</p>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span
+                                    class="w-5 h-5 rounded-md bg-purple-100 text-purple-700 flex items-center justify-center shrink-0 text-[10px] font-bold mt-0.5">4</span>
+                                <p><strong>Monitoreo y Control:</strong> Implementa programas de monitoreo y control
+                                    que evalúen la calidad del aire, agua y suelos, para facilitar la toma de
+                                    decisiones en la gestión de recursos naturales.</p>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span
+                                    class="w-5 h-5 rounded-md bg-rose-100 text-rose-700 flex items-center justify-center shrink-0 text-[10px] font-bold mt-0.5">5</span>
+                                <p><strong>Ética y Bienestar Social:</strong> Aplica principios éticos que guíen
+                                    decisiones responsables considerando aspectos técnicos, sociales y culturales,
+                                    para proteger el medio ambiente y promover el bienestar social.</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="relative mt-4 lg:mt-0">
+                    <div class="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
+                        <img src="assets/imagenes/FOTOS/IMAGEN 3.jpg"
+                            alt="Investigación de campo en ingeniería ambiental"
+                            class="w-full h-64 sm:h-96 object-cover transform hover:scale-105 transition-transform duration-700">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent flex items-end p-4 sm:p-6">
+                            <div class="text-white">
+                                <span
+                                    class="bg-epiam-primary text-[10px] sm:text-xs font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">
+                                    Campus Santa Rosa
+                                </span>
+                                <p class="font-bold text-sm sm:text-lg mt-1">Prácticas de Monitoreo Ambiental de Alta
+                                    Precisión</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Tarjeta flotante con datos de titulación -->
+                    <div
+                        class="absolute -bottom-6 -left-6 bg-white p-4 rounded-xl shadow-xl border border-slate-200 hidden sm:flex items-center gap-3">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center text-xl font-bold">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <div>
+                            <div class="text-xs font-bold text-slate-900">Colegiatura CIP</div>
+                            <div class="text-[11px] text-slate-500">Colegio de Ingenieros del Perú</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section
+            class="bg-white rounded-3xl p-5 sm:p-8 md:p-10 border border-slate-200 shadow-sm relative overflow-hidden">
+            <div class="text-center max-w-3xl mx-auto mb-8 sm:mb-10">
+                <span
+                    class="inline-flex items-center gap-2 text-epiam-primary font-bold uppercase tracking-wider text-xs bg-green-100 px-3.5 py-1.5 rounded-full border border-green-200">
+                    <i class="fa-solid fa-star"></i> Perfil de Egreso Oficial
+                </span>
+                <h2 class="font-heading text-2xl sm:text-4xl font-extrabold text-slate-900 mt-3 sm:mt-4 mb-3">
+                    Los 11 Atributos del Graduado
+                </h2>
+                <p class="text-slate-600 text-xs sm:text-base leading-relaxed">
+                    Competencias profesionales exigidas bajo estándares internacionales que aseguran la capacidad
+                    resolutiva, ética, científica y tecnológica de nuestros egresados. Haz clic en cualquiera para ver
+                    su detalle:
+                </p>
+
+
+                <!-- Grid de tarjetas de Atributos renderizado por JS -->
+                <div id="ag-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4 sm:gap-5"></div>
+        </section>
+
+        <!-- BANNER DE CONTINUIDAD ACADÉMICA -->
+        <div
+            class="bg-gradient-to-r from-slate-900 to-epiam-primary-dark text-white p-5 sm:p-8 rounded-3xl shadow-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-5 sm:gap-6">
+            <div class="max-w-xl">
+                <span class="text-xs uppercase font-bold text-amber-400 tracking-wider">Ruta de Formación</span>
+                <h3 class="font-heading text-xl sm:text-2xl font-bold mt-1 mb-2">¿Cómo se desarrollan estos atributos en
+                    el aula?</h3>
+                <p class="text-slate-300 text-xs sm:text-sm">
+                    Revisa las 60 asignaturas de la Malla Curricular Oficial de 10 semestres o explora los 6
+                    laboratorios especializados donde se realizan las prácticas formativas.
+                </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-3 shrink-0">
+                <a href="malla.html"
+                    class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold px-5 py-2.5 rounded-xl text-xs transition-all flex items-center gap-2 shadow-md">
+                    <i class="fa-solid fa-graduation-cap"></i> Ver Malla (10 Ciclos)
+                </a>
+                <a href="laboratorios.html"
+                    class="bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold px-5 py-2.5 rounded-xl text-xs transition-all flex items-center gap-2">
+                    <i class="fa-solid fa-microscope text-green-400"></i> Ver Laboratorios
+                </a>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- CUADRO FLOTANTE / MODAL DE ATRIBUTO DEL GRADUADO -->
+    <div id="ag-modal"
+        class="fixed inset-0 z-50 bg-black/75 backdrop-blur-sm hidden flex items-center justify-center p-4 sm:p-6 animate-fade-in"
+        onclick="closeAgModal(event)" role="dialog" aria-modal="true" aria-labelledby="ag-detail-title">
+        <div class="bg-slate-900 text-white rounded-3xl max-w-xl w-full p-5 sm:p-8 shadow-2xl border border-slate-700 relative transform transition-all"
+            onclick="event.stopPropagation()">
+            <!-- Botón de Cierre -->
+            <button onclick="closeAgModalDirect()" aria-label="Cerrar cuadro"
+                class="absolute top-4 sm:top-5 right-4 sm:right-5 w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-colors">
+                <i class="fa-solid fa-xmark text-base sm:text-lg"></i>
+            </button>
+
+            <div class="flex items-center gap-3 mb-4">
+                <div id="ag-modal-icon-wrap"
+                    class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-green-500/20 text-green-400 flex items-center justify-center text-xl sm:text-2xl border border-green-500/30 shrink-0">
+                    <i id="ag-modal-icon" class="fa-solid fa-globe"></i>
+                </div>
+            </div>
+
+            <h3 id="ag-detail-title"
+                class="font-heading text-xl sm:text-2xl font-extrabold text-white mb-3 leading-snug">
+                Título del Atributo
+            </h3>
+            <div class="w-14 h-1 bg-gradient-to-r from-epiam-primary to-green-400 mb-4 rounded-full"></div>
+            <div class="bg-slate-800/70 p-4 sm:p-5 rounded-2xl border border-slate-700/60 mb-5">
+                <p id="ag-detail-desc" class="text-slate-200 text-xs sm:text-sm leading-relaxed">
+                    Descripción detallada de la competencia.
+                </p>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
+                <span class="text-[11px] text-slate-400 flex items-center gap-1.5">
+                    <i class="fa-solid fa-certificate text-amber-400"></i> Perfil de Egreso EPIAM-UNAJMA
+                </span>
+                <button onclick="closeAgModalDirect()"
+                    class="bg-epiam-primary hover:bg-epiam-primary-dark text-white font-bold px-5 py-2 rounded-full text-xs transition-colors shadow-md">
+                    Cerrar Detalle
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER INSTITUCIONAL -->
+    <footer class="bg-slate-950 text-slate-400 pt-12 pb-8 border-t-4 border-epiam-primary mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row justify-between items-center text-xs text-slate-400 gap-4">
+                <p>&copy; 2026 Escuela Profesional de Ingeniería Ambiental (EPIAM) - UNAJMA.</p>
+                <div class="flex items-center space-x-4">
+                    <a href="index.html" class="hover:text-white transition-colors">Volver al Inicio</a>
+                    <span>&bull;</span>
+                    <a href="malla.html" class="hover:text-white transition-colors">Malla Curricular</a>
+                    <span>&bull;</span>
+                    <a href="laboratorios.html" class="hover:text-white transition-colors">Laboratorios</a>
+                    <span>&bull;</span>
+                    <a href="https://siga.unajma.edu.pe/" target="_blank" rel="noopener"
+                        class="text-green-400 hover:underline">SIGA U</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPT DE ATRIBUTOS DEL GRADUADO -->
+    <script>
+        const atributosGraduado = [
+            {
+                code: "AG-I01",
+                title: "El Profesional y el Mundo",
+                icon: "fa-globe",
+                color: "green",
+                desc: "Analiza y evalúa el impacto de las soluciones a problemas complejos de ingeniería en el desarrollo sostenible de la sociedad, la economía, la sostenibilidad, la salud y la seguridad, los marcos legales y el medio ambiente."
+            },
+            {
+                code: "AG-I02",
+                title: "Ética",
+                icon: "fa-scale-balanced",
+                color: "amber",
+                desc: "Aplica los principios éticos, la ética profesional y las normas de la práctica de la ingeniería, se adhiere al marco legal pertinente y respeta la diversidad de los grupos humanos."
+            },
+            {
+                code: "AG-I03",
+                title: "Trabajo Individual y en Equipo",
+                icon: "fa-people-group",
+                color: "blue",
+                desc: "Se desempeña efectivamente como individuo y como parte de un equipo, en un entorno multidisciplinar, colaborativo e inclusivo, empleando mecanismos de interacción presenciales, remotos y sus combinaciones, estableciendo metas y estrategias para cumplir sus objetivos."
+            },
+            {
+                code: "AG-I04",
+                title: "Comunicación",
+                icon: "fa-comments",
+                color: "purple",
+                desc: "Se comunica de forma efectiva en actividades complejas de ingeniería con la comunidad de ingeniería y la sociedad en general, a través de la elaboración y comprensión de informes y documentación de diseño, y a través de la elaboración y realización de presentaciones efectivas, según el público objetivo."
+            },
+            {
+                code: "AG-I05",
+                title: "Gestión de Proyectos",
+                icon: "fa-diagram-project",
+                color: "rose",
+                desc: "Aplica los principios de gestión en ingeniería y la toma de decisiones económicas considerando eventuales riesgos, como miembro y líder de un equipo, para gestionar proyectos en entornos multidisciplinarios."
+            },
+            {
+                code: "AG-I06",
+                title: "Aprendizaje a lo largo de la vida",
+                icon: "fa-book-open-reader",
+                color: "teal",
+                desc: "Reconoce la necesidad y está preparado para: i) aprender de forma independiente y continua, ii) adaptarse a tecnologías nuevas y emergentes, y iii) aplicar el pensamiento crítico en el contexto más amplio de los cambios tecnológicos."
+            },
+            {
+                code: "AG-I07",
+                title: "Conocimientos de Ingeniería",
+                icon: "fa-atom",
+                color: "green",
+                desc: "Aplica conocimientos de matemáticas, ciencias naturales, computación, y conocimientos fundamentales y especializados de ingeniería para desarrollar soluciones a problemas complejos de ingeniería."
+            },
+            {
+                code: "AG-I08",
+                title: "Análisis de Problemas",
+                icon: "fa-magnifying-glass-chart",
+                color: "amber",
+                desc: "Identifica, busca información, caracteriza y analiza problemas complejos de ingeniería y su contexto, llegando a conclusiones fundamentadas usando conocimientos de matemáticas, ciencias naturales y ciencias de la ingeniería desde una perspectiva holística para el desarrollo sostenible."
+            },
+            {
+                code: "AG-I09",
+                title: "Diseño y Desarrollo de Soluciones",
+                icon: "fa-pencil-ruler",
+                color: "blue",
+                desc: "Diseña soluciones creativas para problemas complejos de ingeniería y diseña sistemas, componentes o procesos para satisfacer necesidades identificadas dentro de restricciones realistas, según se requiera, de salud y seguridad pública, el costo del ciclo de vida, el cero carbono neto, de recursos, culturales, sociales, económicas y ambientales."
+            },
+            {
+                code: "AG-I10",
+                title: "Indagación",
+                icon: "fa-flask",
+                color: "purple",
+                desc: "Conduce indagaciones de problemas complejos de ingeniería usando métodos de investigación incluyendo conocimiento basado en investigación, diseño y conducción de experimentos, análisis e interpretación de datos y síntesis de información para producir conclusiones válidas."
+            },
+            {
+                code: "AG-I11",
+                title: "Uso de Herramientas",
+                icon: "fa-screwdriver-wrench",
+                color: "rose",
+                desc: "Crea, selecciona, aplica, y reconoce las limitaciones de las técnicas, recursos y herramientas modernas apropiadas de ingeniería y tecnologías de la información, incluyendo la predicción y el modelado, en problemas complejos de ingeniería."
+            }
+        ];
+
+        const colorMap = {
+            green: { bg: "bg-green-50", text: "text-green-700", border: "border-green-200", iconBg: "bg-green-100", badge: "bg-green-600" },
+            amber: { bg: "bg-amber-50", text: "text-amber-700", border: "border-amber-200", iconBg: "bg-amber-100", badge: "bg-amber-600" },
+            blue: { bg: "bg-blue-50", text: "text-blue-700", border: "border-blue-200", iconBg: "bg-blue-100", badge: "bg-blue-600" },
+            purple: { bg: "bg-purple-50", text: "text-purple-700", border: "border-purple-200", iconBg: "bg-purple-100", badge: "bg-purple-600" },
+            rose: { bg: "bg-rose-50", text: "text-rose-700", border: "border-rose-200", iconBg: "bg-rose-100", badge: "bg-rose-600" },
+            teal: { bg: "bg-teal-50", text: "text-teal-700", border: "border-teal-200", iconBg: "bg-teal-100", badge: "bg-teal-600" }
+        };
+
+        function renderAtributos() {
+            const grid = document.getElementById('ag-grid');
+            if (!grid) return;
+            grid.innerHTML = atributosGraduado.map((ag, i) => {
+                const c = colorMap[ag.color];
+                return `
+                <div
+                    id="ag-card-${i}"
+                    onclick="openAgDetail(${i})"
+                    class="ag-card group cursor-pointer bg-white border ${c.border} rounded-2xl p-4 sm:p-6 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between gap-3 sm:gap-4"
+                    role="button"
+                    tabindex="0"
+                    onkeydown="if(event.key==='Enter') openAgDetail(${i})"
+                    aria-label="Ver detalle de ${ag.title}"
+                >
+                    <div>
+                        <div class="flex items-start justify-between mb-3">
+                            <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl ${c.iconBg} ${c.text} flex items-center justify-center text-lg sm:text-xl shadow-sm group-hover:scale-110 transition-transform">
+                                <i class="fa-solid ${ag.icon}"></i>
+                            </div>
+                            <span class="${c.badge} text-white text-[10px] font-black px-2 py-0.5 rounded-full tracking-widest">${ag.code}</span>
+                        </div>
+                        <h3 class="font-heading font-bold text-slate-900 text-sm sm:text-base group-hover:${c.text} transition-colors mb-1 leading-snug">${ag.title}</h3>
+                        <p class="text-xs text-slate-500 leading-relaxed line-clamp-3 sm:line-clamp-2">${ag.desc}</p>
+                    </div>
+                    <div class="pt-3 border-t border-slate-100 flex items-center gap-1.5 ${c.text} text-xs font-bold">
+                        <i class="fa-solid fa-arrow-right text-[10px]"></i> Ver competencia completa
+                    </div>
+                </div>`;
+            }).join('');
+        }
+
+        function openAgDetail(index) {
+            const ag = atributosGraduado[index];
+            const modal = document.getElementById('ag-modal');
+
+            document.getElementById('ag-detail-code').textContent = ag.code;
+            document.getElementById('ag-detail-title').textContent = ag.title;
+            document.getElementById('ag-detail-desc').textContent = ag.desc;
+
+            const iconEl = document.getElementById('ag-modal-icon');
+            if (iconEl) {
+                iconEl.className = `fa-solid ${ag.icon}`;
+            }
+
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeAgModalDirect() {
+            const modal = document.getElementById('ag-modal');
+            if (modal) modal.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        function closeAgModal(e) {
+            if (e.target.id === 'ag-modal') {
+                closeAgModalDirect();
+            }
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeAgModalDirect();
+        });
+
+        // Menú móvil
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        if (menuBtn) {
+            menuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+                if (mobileMenu.classList.contains('hidden')) {
+                    menuIcon.classList.remove('fa-xmark');
+                    menuIcon.classList.add('fa-bars');
+                } else {
+                    menuIcon.classList.remove('fa-bars');
+                    menuIcon.classList.add('fa-xmark');
+                }
+            });
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            renderAtributos();
+        });
+    </script>
+
+    <!-- Chatbot Script -->
+    <script src="chatbot/chatbot.js"></script>
+</body>
+
+</html>

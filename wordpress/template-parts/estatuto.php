@@ -119,25 +119,7 @@
                     </a>
                 </div>
             </div>
-
-            <!-- Tarjeta 5: Acreditación Institucional SINEACE -->
             <div class="bg-[#F0F5FA] rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition-all flex flex-col justify-between hover:border-[#00459a] group">
-                <div>
-                    <div class="flex items-center justify-between mb-4">
-                        <span class="w-12 h-12 rounded-xl bg-white text-emerald-700 flex items-center justify-center text-xl group-hover:bg-emerald-600 group-hover:text-white transition-colors shadow-sm">
-                            <i class="fa-solid fa-award"></i>
-                        </span>
-                        <span class="text-[11px] font-bold text-emerald-800 bg-emerald-100 px-2.5 py-1 rounded-full border border-emerald-300">
-                            Acreditada SINEACE
-                        </span>
-                    </div>
-                    <h3 class="font-heading font-bold text-lg text-slate-900 group-hover:text-[#00459a] transition-colors mb-2">
-                        Resolución de Acreditación de Calidad
-                    </h3>
-                    <p class="text-xs text-slate-600 leading-relaxed mb-4">
-                        Reconocimiento oficial emitido por el Sistema Nacional de Evaluación, Acreditación y Certificación de la Calidad Educativa (SINEACE) como la primera carrera acreditada en Apurímac.
-                    </p>
-                </div>
                 <div class="pt-4 border-t border-slate-200 flex items-center justify-between">
                     <span class="text-[11px] text-slate-500 font-medium"><i class="fa-regular fa-file-pdf mr-1 text-red-500"></i> Certificado Oficial</span>
                     <a href="https://unajma.edu.pe/" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 text-xs font-bold text-[#00459a] hover:text-[#f58634] transition-colors">
